@@ -35,7 +35,7 @@
   "refs": [],
   "adult": false,
   "sold_out": false,
-  "end_of_sale": false,
+  "end_of_sale": true,
   "published_at": "2023-02-19T23:48:14.000+09:00",
   "likes_history": [
     {
@@ -177,7 +177,11 @@
     {
       "date": "2026-11-29",
       "count": 209
+    },
+    {
+      "date": "2026-11-30",
+      "count": 209
     }
   ],
-  "fetched_at": "2026-11-29"
+  "fetched_at": "2026-11-30"
 }
