@@ -104,7 +104,7 @@ def verify_pending_partition(backend,metadata,prior_backend,retained,negative,ov
     for key,count in [('backend_products',len(backend)),('metadata_products',len(metadata)),('missing_metadata_products',len(missing)),('pending_metadata_products',len(u)),('prior_pending_metadata_products',len(previous)),('resolved_pending_metadata_products',len(resolved)),('public_hidden_products',len(hidden)),('exclusion_union',len(h))]:require(type(receipt.get(key)) is int and receipt[key]==count,'Prepared count differs: '+key)
     return u
 
-def audit(source_root, completion_sha, candidate, prior, prior_sha, require_runtime_guard=False, quarantine_proof=None, latest_negative_proof=None, run_bindings_path=None, run_bindings_sha256=None, source_receipt_path=None):
+def audit(source_root, completion_sha, candidate, prior, prior_sha, require_runtime_guard=False, quarantine_proof=None, latest_negative_proof=None, run_bindings_path=None, run_bindings_sha256=None, source_receipt_path=None, approval_dir=None, approval_pins=None):
     from saved_snapshot_policy import RunBindings
     require(run_bindings_path is not None and run_bindings_sha256 is not None,'Explicit r2 bindings required')
     bindings=RunBindings(run_bindings_path,run_bindings_sha256)
@@ -321,12 +321,28 @@ def audit(source_root, completion_sha, candidate, prior, prior_sha, require_runt
         source.finish()
     # The previously approved relation assets are a narrow byte-identical
     # exception; IDs/relations are not new raw product-body exports.
+    # An asset may also match the owner-approved bundle exactly: the
+    # approval files (whose sha256 run_pipeline.py pins) authorize a bundle
+    # change, so prior-or-approved bytes are accepted. Anything matching
+    # neither prior nor the pinned approval still fails.
+    approved={}
+    if approval_dir is not None or approval_pins is not None:
+        require(approval_dir is not None and approval_pins is not None,'Approval dir and pins must be supplied together')
+        for bundle,approval_name in {'relation-bundle':'relation.json','relation-search-bundle':'relation-search.json','relation-supplement-bundle':'supplement.json'}.items():
+            approval_path=Path(approval_dir)/approval_name
+            require(approval_path.is_file() and not approval_path.is_symlink(),'Missing pinned relation approval')
+            approval_raw=approval_path.read_bytes()
+            require(digest(approval_raw)==approval_pins[approval_name],'Pinned relation approval changed')
+            approval=json.loads(approval_raw)
+            require(approval.get('schema')==1 and approval.get('status')=='approved','Relation approval not approved')
+            approved[bundle]=approval['files']
     inherited={}
     for bundle in ('relation-bundle','relation-search-bundle','relation-supplement-bundle'):
         for path in (ASSETS/bundle).rglob('*'):
             if not path.is_file():continue
             name=path.relative_to(ASSETS/bundle).as_posix();sha=digest(path.read_bytes())
-            require(snapshot['files'].get(name)==sha==prior_manifest['files'].get(name),'Inherited relation asset changed')
+            require(snapshot['files'].get(name)==sha,'Inherited relation asset differs from candidate')
+            require(sha==prior_manifest['files'].get(name) or sha==approved.get(bundle,{}).get(name),'Inherited relation asset changed')
             inherited[name]=sha
     def no_hidden_body(obj):
         if isinstance(obj,dict):
@@ -418,10 +434,10 @@ def audit(source_root, completion_sha, candidate, prior, prior_sha, require_runt
     try:verify_artifact_directory(fd,inventory)
     finally:os.close(fd)
     require(read_retained_exclusions(prior,prior_sha)==retained,'Prior candidate changed')
-    return {'schema':'boopa-new-saved-semantic-audit-r1','status':'passed-declared-semantic-scope','fixture':snapshot['fixture'],'candidate_snapshot_sha256':snapshot_sha,'completion_sha256':completion_sha,'script_sha256':digest(Path(__file__).read_bytes()),'counts':dict(counts),'statistics':expected_stats,'checks':['exact_final_output_closure','source_per_read_hashes_and_final_inventory','exact_source_negative_prior_floor_latest_overlay_and_pending_partition','no_retained_success_reclassified_as_current_negative','exact_quarantine_actual_price_metadata_counts_and_consumption','latest_negative_vs_saved_history_consistency','all_backend_search_prices_against_fixed_source','representative_variation_and_lowest_semantics','five_complete_list_populations_prices_dates_and_order','three_curated_list_populations_fields_and_order','all_list_metadata_against_exact_cutoff','aggregate_statistics_from_source','daily_provisional_count_from_source','all_15_initial_page_unions','all_15_actual_runtime_programs','runtime_addition_no_restoration_and_frozen_stats','generated_list_shop_bootstrap_exclusion','89_inherited_relation_assets_exact_prior_bytes','prior_pin_unchanged'],'runtime_guard_bound':runtime_guard is not None,'runtime_pages':runtime_pages,'inherited_asset_count':len(inherited),'sample_5826600_check':average_status,'sample_5826600_source_averages':sample,'sample_5826600_emitted_js_and_display_averages':average_result,'full_legacy_17_supplement_reproduced':False,'browser_qa_accepted':False,'authenticated_transport_verified':False,'publication_eligible':False}
+    return {'schema':'boopa-new-saved-semantic-audit-r1','status':'passed-declared-semantic-scope','fixture':snapshot['fixture'],'candidate_snapshot_sha256':snapshot_sha,'completion_sha256':completion_sha,'script_sha256':digest(Path(__file__).read_bytes()),'counts':dict(counts),'statistics':expected_stats,'checks':['exact_final_output_closure','source_per_read_hashes_and_final_inventory','exact_source_negative_prior_floor_latest_overlay_and_pending_partition','no_retained_success_reclassified_as_current_negative','exact_quarantine_actual_price_metadata_counts_and_consumption','latest_negative_vs_saved_history_consistency','all_backend_search_prices_against_fixed_source','representative_variation_and_lowest_semantics','five_complete_list_populations_prices_dates_and_order','three_curated_list_populations_fields_and_order','all_list_metadata_against_exact_cutoff','aggregate_statistics_from_source','daily_provisional_count_from_source','all_15_initial_page_unions','all_15_actual_runtime_programs','runtime_addition_no_restoration_and_frozen_stats','generated_list_shop_bootstrap_exclusion','89_inherited_relation_assets_exact_prior_or_approved_bytes','prior_pin_unchanged'],'runtime_guard_bound':runtime_guard is not None,'runtime_pages':runtime_pages,'inherited_asset_count':len(inherited),'sample_5826600_check':average_status,'sample_5826600_source_averages':sample,'sample_5826600_emitted_js_and_display_averages':average_result,'full_legacy_17_supplement_reproduced':False,'browser_qa_accepted':False,'authenticated_transport_verified':False,'publication_eligible':False}
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--source',required=True);p.add_argument('--completion-sha256',required=True);p.add_argument('--candidate',required=True);p.add_argument('--prior',required=True);p.add_argument('--prior-sha256',required=True);p.add_argument('--output',required=True);p.add_argument('--require-runtime-guard',action='store_true');p.add_argument('--quarantine-proof',required=True);p.add_argument('--latest-negative-proof',required=True);p.add_argument('--run-bindings',required=True);p.add_argument('--run-bindings-sha256',required=True);p.add_argument('--source-receipt');a=p.parse_args()
-    result=audit(a.source,a.completion_sha256,a.candidate,a.prior,a.prior_sha256,a.require_runtime_guard,a.quarantine_proof,a.latest_negative_proof,a.run_bindings,a.run_bindings_sha256,a.source_receipt)
+    p=argparse.ArgumentParser();p.add_argument('--source',required=True);p.add_argument('--completion-sha256',required=True);p.add_argument('--candidate',required=True);p.add_argument('--prior',required=True);p.add_argument('--prior-sha256',required=True);p.add_argument('--output',required=True);p.add_argument('--require-runtime-guard',action='store_true');p.add_argument('--quarantine-proof',required=True);p.add_argument('--latest-negative-proof',required=True);p.add_argument('--run-bindings',required=True);p.add_argument('--run-bindings-sha256',required=True);p.add_argument('--source-receipt');p.add_argument('--approval-dir');p.add_argument('--approval-pins');a=p.parse_args()
+    result=audit(a.source,a.completion_sha256,a.candidate,a.prior,a.prior_sha256,a.require_runtime_guard,a.quarantine_proof,a.latest_negative_proof,a.run_bindings,a.run_bindings_sha256,a.source_receipt,approval_dir=a.approval_dir,approval_pins=json.loads(a.approval_pins) if a.approval_pins else None)
     with open(a.output,'x') as f:json.dump(result,f,sort_keys=True,indent=2);f.write('\n')
     print(json.dumps({'status':result['status'],'candidate_snapshot_sha256':result['candidate_snapshot_sha256'],'counts':result['counts']},sort_keys=True))
