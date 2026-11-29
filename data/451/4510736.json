@@ -917,6 +917,11 @@
         "date": "2026-11-28",
         "price": 1700,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 790,
+        "is_sale": true
       }
     ],
     "Selestia": [
@@ -1834,6 +1839,11 @@
         "date": "2026-11-28",
         "price": 1700,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 790,
+        "is_sale": true
       }
     ],
     "YugiMiyo": [
@@ -2751,6 +2761,11 @@
         "date": "2026-11-28",
         "price": 1700,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 790,
+        "is_sale": true
       }
     ],
     "Rindo": [
@@ -3668,6 +3683,18 @@
         "date": "2026-11-28",
         "price": 1700,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 790,
+        "is_sale": true
+      }
+    ],
+    "Full Pack": [
+      {
+        "date": "2026-11-30",
+        "price": 1490,
+        "is_sale": false
       }
     ]
   },
@@ -3675,6 +3702,7 @@
     "7554335": "Kikyo",
     "7556850": "Selestia",
     "7556851": "YugiMiyo",
-    "7556852": "Rindo"
+    "7556852": "Rindo",
+    "15426581": "Full Pack"
   }
 }
