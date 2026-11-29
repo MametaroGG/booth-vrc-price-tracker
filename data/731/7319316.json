@@ -957,6 +957,11 @@
         "date": "2026-11-27",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-29",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "Eyes Only": [
@@ -1912,6 +1917,11 @@
       },
       {
         "date": "2026-11-27",
+        "price": 300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-11-29",
         "price": 300,
         "is_sale": false
       }
@@ -2871,12 +2881,41 @@
         "date": "2026-11-27",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-29",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "【半額sale】Eyes ＆ Makeup (forSuara)": [
+      {
+        "date": "2026-11-29",
+        "price": 250,
+        "is_sale": false
+      }
+    ],
+    "【半額sale】Eyes Only (forSuara)": [
+      {
+        "date": "2026-11-29",
+        "price": 150,
+        "is_sale": false
+      }
+    ],
+    "【半額sale】MakeUp Only (forSuara)": [
+      {
+        "date": "2026-11-29",
+        "price": 150,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "12257452": "Eyes ＆ Makeup",
     "12411395": "Eyes Only",
-    "12411396": "MakeUp Only"
+    "12411396": "MakeUp Only",
+    "15396757": "【半額sale】Eyes ＆ Makeup (forSuara)",
+    "15396758": "【半額sale】Eyes Only (forSuara)",
+    "15396759": "【半額sale】MakeUp Only (forSuara)"
   }
 }
