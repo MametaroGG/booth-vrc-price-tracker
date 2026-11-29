@@ -1,6 +1,6 @@
 {
   "id": "9218005",
-  "name": "【MA対応】星占のおみくじ筒（引くと札がポン・結果はまわりにも見える）【VRChat想定】",
+  "name": "【VRChat・MA対応】引くと札がポンと出るおみくじ筒「星占」（結果はまわりにも見える）",
   "shop": {
     "name": "アストリノ",
     "subdomain": "astrino",
@@ -28,7 +28,9 @@
     "parent": "3Dモデル"
   },
   "likes": 1,
-  "refs": [],
+  "refs": [
+    "9238698"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -41,7 +43,11 @@
     {
       "date": "2026-11-28",
       "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1
     }
   ],
-  "fetched_at": "2026-11-28"
+  "fetched_at": "2026-11-29"
 }

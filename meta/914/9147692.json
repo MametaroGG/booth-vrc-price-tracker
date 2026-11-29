@@ -102,7 +102,7 @@
   ],
   "adult": false,
   "sold_out": false,
-  "end_of_sale": false,
+  "end_of_sale": true,
   "published_at": "2026-11-16T16:27:35.000+09:00",
   "likes_history": [
     {
@@ -152,7 +152,11 @@
     {
       "date": "2026-11-28",
       "count": 121
+    },
+    {
+      "date": "2026-11-29",
+      "count": 121
     }
   ],
-  "fetched_at": "2026-11-28"
+  "fetched_at": "2026-11-29"
 }
