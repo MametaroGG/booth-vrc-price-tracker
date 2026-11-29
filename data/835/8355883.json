@@ -541,6 +541,11 @@
         "date": "2026-11-27",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-29",
+        "price": 1500,
+        "is_sale": false
       }
     ],
     "通常版": [
@@ -1053,11 +1058,48 @@
         "date": "2026-11-27",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-29",
+        "price": 1200,
+        "is_sale": false
+      }
+    ],
+    "キーワード解説HUD / HUD Reading Tool": [
+      {
+        "date": "2026-11-29",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Spread Master / スプレッド展開ツール": [
+      {
+        "date": "2026-11-29",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "アドオンまとめ買いパック / Addon Bundle Pack": [
+      {
+        "date": "2026-11-29",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "全部同梱支援版 / All-in-One Support Edition": [
+      {
+        "date": "2026-11-29",
+        "price": 2000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "13959266": "通常版",
-    "14012897": "支援版（内容は一緒です）"
+    "14012897": "支援版（内容は一緒です）",
+    "15406511": "全部同梱支援版 / All-in-One Support Edition",
+    "15406512": "キーワード解説HUD / HUD Reading Tool",
+    "15406513": "Spread Master / スプレッド展開ツール",
+    "15408094": "アドオンまとめ買いパック / Addon Bundle Pack"
   }
 }
