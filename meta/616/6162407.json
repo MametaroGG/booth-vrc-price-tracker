@@ -40,7 +40,7 @@
   "refs": [],
   "adult": false,
   "sold_out": false,
-  "end_of_sale": false,
+  "end_of_sale": true,
   "published_at": "2024-10-05T21:24:44.000+09:00",
   "likes_history": [
     {
@@ -70,7 +70,11 @@
     {
       "date": "2026-11-29",
       "count": 77
+    },
+    {
+      "date": "2026-11-30",
+      "count": 77
     }
   ],
-  "fetched_at": "2026-11-29"
+  "fetched_at": "2026-11-30"
 }
