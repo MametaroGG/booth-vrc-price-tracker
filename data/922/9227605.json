@@ -7,10 +7,23 @@
         "date": "2026-11-29",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 200,
+        "is_sale": true
+      }
+    ],
+    "お菓子代（中身は同じです）": [
+      {
+        "date": "2026-11-30",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15383850": "default"
+    "15383850": "default",
+    "15418605": "お菓子代（中身は同じです）"
   }
 }

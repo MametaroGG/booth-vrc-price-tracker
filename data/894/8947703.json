@@ -207,6 +207,11 @@
         "date": "2026-11-29",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "イルネル対応": [
@@ -357,6 +362,11 @@
       },
       {
         "date": "2026-11-29",
+        "price": 300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
         "price": 300,
         "is_sale": false
       }
@@ -511,12 +521,25 @@
         "date": "2026-11-29",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "Lapwing対応": [
+      {
+        "date": "2026-11-30",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "14952467": "default",
     "15066610": "イルネル対応",
-    "15066611": "ハスティー対応"
+    "15066611": "ハスティー対応",
+    "15429777": "Lapwing対応"
   }
 }

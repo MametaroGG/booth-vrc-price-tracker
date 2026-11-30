@@ -7,10 +7,31 @@
         "date": "2026-11-29",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "Lapwing": [
+      {
+        "date": "2026-11-30",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "SIUSIU": [
+      {
+        "date": "2026-11-30",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15392303": "default"
+    "15392303": "default",
+    "15424999": "Lapwing",
+    "15425000": "SIUSIU"
   }
 }

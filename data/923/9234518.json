@@ -7,11 +7,21 @@
         "date": "2026-11-29",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "Make texture": [
       {
         "date": "2026-11-29",
+        "price": 500,
+        "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
         "price": 500,
         "is_sale": false
       }
@@ -21,8 +31,17 @@
         "date": "2026-11-29",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-11-30",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15395185": "Fullset",
+    "15395308": "Make texture",
+    "15395309": "Eye texture"
+  }
 }
