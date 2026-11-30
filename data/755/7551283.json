@@ -962,10 +962,23 @@
         "date": "2026-11-29",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-01",
+        "price": 500,
+        "is_sale": true
+      }
+    ],
+    "いえもちちゃん　通常版": [
+      {
+        "date": "2026-12-01",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "12702849": "default"
+    "12702849": "default",
+    "15423811": "いえもちちゃん　通常版"
   }
 }
