@@ -729,6 +729,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   .cshop[data-shop]:hover,.pp-shop[data-shop]:hover{text-decoration:underline}
   button.srow{background:none;border:none;padding:0;font:inherit;cursor:pointer;text-align:left}
   .pp-tag{background:#1d1d22;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit}
+  .pp-meta:not(.open) .pp-tag.x{display:none}
   .pp-tag.cat{position:relative;background:linear-gradient(90deg,#4a6f92,#5b7f5e);border:1px solid rgba(255,255,255,.55);color:#fff;border-radius:6px;padding:4px 11px 4px 18px;font-weight:800;letter-spacing:.05em}
   .pp-tag.cat::before{content:"";position:absolute;left:5px;top:50%;transform:translateY(-50%);width:6px;height:6px;border-radius:50%;background:var(--bg);border:1.5px solid rgba(255,255,255,.8)}
   html[data-theme="light"] .pp-tag{background:#ececf1}
@@ -4724,7 +4725,8 @@ async function fillSameShop(x, initialCount){
 function ppMetaHTML(src){
   const likes = src && typeof src.likes === "number" ? `<span class="pp-likes">${HEART_SVG}<span>${src.likes.toLocaleString()}</span></span>` : "";
   const cat = src && src.category ? `<button type="button" class="pp-tag cat" data-cat="${esc(src.category)}">${esc(catNameL(src.category))}</button>` : "";
-  const tags = src && Array.isArray(src.tags) && src.tags.length ? src.tags.map(t => `<button type="button" class="pp-tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("") : "";
+  const TG_LIMIT = 10;
+  const tags = src && Array.isArray(src.tags) && src.tags.length ? src.tags.map((t, i) => `<button type="button" class="pp-tag${i >= TG_LIMIT ? " x" : ""}" data-tag="${esc(t)}">${esc(t)}</button>`).join("") + (src.tags.length > TG_LIMIT ? `<button type="button" class="pp-tag tgmore" data-tgmore data-n="${src.tags.length - TG_LIMIT}">${tr("cmp_more", {n: src.tags.length - TG_LIMIT})}</button>` : "") : "";
   return likes + cat + tags;
 }
 function bumpCatAff(cat){
@@ -4918,6 +4920,8 @@ document.getElementById("spImgBtn").addEventListener("click", () => { location.h
 
 document.addEventListener("click", e => {
   if (!e.target.closest) return;
+  const tm = e.target.closest("#ppMeta [data-tgmore]");
+  if (tm) { const m = document.getElementById("ppMeta"); const open = m.classList.toggle("open"); tm.textContent = open ? tr("al_close") : tr("cmp_more", {n: tm.dataset.n}); return; }
   const tg = e.target.closest("#ppMeta [data-tag]");
   if (tg) { openSearchTag(tg.dataset.tag); return; }
   const ct = e.target.closest("#ppMeta [data-cat]");
