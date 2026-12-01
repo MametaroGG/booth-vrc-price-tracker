@@ -30,13 +30,13 @@
     "name": "3D衣装",
     "parent": "3Dモデル"
   },
-  "likes": 941,
+  "likes": 945,
   "refs": [
     "8962830"
   ],
   "adult": false,
   "sold_out": false,
-  "end_of_sale": false,
+  "end_of_sale": true,
   "published_at": "2026-11-01T06:54:07.000+09:00",
   "likes_history": [
     {
@@ -154,7 +154,11 @@
     {
       "date": "2026-11-30",
       "count": 941
+    },
+    {
+      "date": "2026-12-01",
+      "count": 945
     }
   ],
-  "fetched_at": "2026-11-30"
+  "fetched_at": "2026-12-01"
 }
