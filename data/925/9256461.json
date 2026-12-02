@@ -7,10 +7,23 @@
         "date": "2026-11-30",
         "price": 100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-02",
+        "price": 100,
+        "is_sale": false
+      }
+    ],
+    "玉簪": [
+      {
+        "date": "2026-12-02",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15431774": "default"
+    "15431774": "default",
+    "15448224": "玉簪"
   }
 }

@@ -374,10 +374,23 @@
         "date": "2026-11-30",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-02",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "1.25.0 (Free)": [
+      {
+        "date": "2026-12-02",
+        "price": 0,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15017010": "Support (same content)"
+    "15017010": "Support (same content)",
+    "15446827": "Support (same content)"
   }
 }
