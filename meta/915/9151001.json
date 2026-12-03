@@ -1,6 +1,6 @@
 {
   "id": "9151001",
-  "name": "【無料】Build Report - アップロード前チェック｜パフォーマンスランク【NDMF・Modular Avatar・VRCFury 適用後】",
+  "name": "【無料】Build Report - アップロード前チェック｜パフォーマンスランク【NDMF・Modular Avatar・VRCFury 適用後】 Upload check & performance rank report",
   "shop": {
     "name": "Carnalia",
     "subdomain": "carnalia",
@@ -32,8 +32,11 @@
     "AvatarOptimizer",
     "AAO",
     "非破壊",
+    "optimization",
     "パフォーマンスランク",
-    "アップロード前チェック"
+    "PerformanceRank",
+    "アップロード前チェック",
+    "UploadCheck"
   ],
   "category": {
     "id": 215,
@@ -42,10 +45,12 @@
   },
   "likes": 11,
   "refs": [
+    "9212473",
     "9145864",
     "9150972",
     "9150990",
-    "9227670"
+    "9227670",
+    "9282449"
   ],
   "adult": false,
   "sold_out": false,
@@ -119,7 +124,11 @@
     {
       "date": "2026-12-02",
       "count": 11
+    },
+    {
+      "date": "2026-12-04",
+      "count": 11
     }
   ],
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-04"
 }
