@@ -11,7 +11,7 @@
     "mode": "unlimited",
     "limit": null,
     "used": 0,
-    "completed": false
+    "completed": true
   },
   "recoveryHistory": [
     {
@@ -81,6 +81,42 @@
         ],
         "maximumKnownBlockedUntil": 1795754423934,
         "note": "Close only the abandoned price reservation under owner-approved maintenance. Final responses remain unknown. Scraper died mid-run (runner boopa-sg-d-1-0 lost communication); no data was saved. No collection or publication is initiated by this repair."
+      },
+      "accounting": "incomplete-observation-no-refund",
+      "collectionSucceeded": false
+    },
+    {
+      "type": "abandoned-reservation-closed",
+      "originalBudgetSha256": "01fcb330fcb5182d4944f6c1eef42b344d17a278a19f73f815f46c5207b83063",
+      "originalReservation": {
+        "id": "46909413013-1",
+        "mode": "unlimited",
+        "limit": null,
+        "used": 0,
+        "completed": false
+      },
+      "originalDate": "2026-12-03",
+      "originalRequests": 0,
+      "originalBlockedUntil": 1795754423934,
+      "review": {
+        "reservationId": "46909413013-1",
+        "expectedBudgetSha256": "01fcb330fcb5182d4944f6c1eef42b344d17a278a19f73f815f46c5207b83063",
+        "priorRunStatus": "completed",
+        "activeWriters": 0,
+        "responseEvidence": "unknown",
+        "decision": "close-abandoned-reservation-with-unknown-outcome",
+        "acknowledgeLostResponseRisk": true,
+        "preserveAccounting": true,
+        "approvedBy": "repository owner",
+        "approvedAt": "2026-12-03T13:16:29.145Z",
+        "approvalTimestampMeaning": "time the prior owner approval was recorded for application, not original message time",
+        "evidenceRefs": [
+          "https://github.com/MametaroGG/booth-vrc-price-tracker/actions/runs/46909413013",
+          "https://github.com/MametaroGG/booth-vrc-price-tracker/actions/runs/47061266655",
+          "https://github.com/MametaroGG/booth-vrc-price-tracker/actions/runs/47092384203"
+        ],
+        "maximumKnownBlockedUntil": 1795754423934,
+        "note": "Close only the abandoned price reservation under owner-approved maintenance. Final responses remain unknown. Scraper completed locally but the data push failed (runner DNS resolution failure); no data was saved. No collection or publication is initiated by this repair."
       },
       "accounting": "incomplete-observation-no-refund",
       "collectionSucceeded": false
