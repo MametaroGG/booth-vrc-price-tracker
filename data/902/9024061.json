@@ -157,10 +157,23 @@
         "date": "2026-12-02",
         "price": 1100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 800,
+        "is_sale": true
+      }
+    ],
+    "Complete (+ ProRes PNG)": [
+      {
+        "date": "2026-12-04",
+        "price": 1100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15074776": "default"
+    "15074776": "default",
+    "15468343": "Complete (+ ProRes PNG)"
   }
 }

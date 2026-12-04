@@ -32,6 +32,11 @@
         "date": "2026-12-02",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "応援版": [
@@ -45,10 +50,26 @@
         "price": 1200,
         "is_sale": false
       }
+    ],
+    "イチゴ Ichigo": [
+      {
+        "date": "2026-12-04",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "しなの Shinano": [
+      {
+        "date": "2026-12-04",
+        "price": 600,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "15343356": "通常版",
-    "15343536": "応援版"
+    "15343536": "応援版",
+    "15466019": "イチゴ Ichigo",
+    "15466020": "しなの Shinano"
   }
 }

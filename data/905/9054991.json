@@ -127,6 +127,11 @@
         "date": "2026-12-02",
         "price": 390,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 390,
+        "is_sale": false
       }
     ],
     "Yue-ユエ-": [
@@ -199,11 +204,32 @@
         "date": "2026-12-02",
         "price": 350,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 350,
+        "is_sale": false
+      }
+    ],
+    "FullPack -フルパック-": [
+      {
+        "date": "2026-12-04",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "KU Re- クー -": [
+      {
+        "date": "2026-12-04",
+        "price": 350,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15122140": "default",
-    "15245003": "Yue-ユエ-"
+    "15245003": "Yue-ユエ-",
+    "15480183": "FullPack -フルパック-",
+    "15480184": "KU Re- クー -"
   }
 }

@@ -232,10 +232,23 @@
         "date": "2026-12-02",
         "price": 3500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 3500,
+        "is_sale": false
+      }
+    ],
+    "Commercial": [
+      {
+        "date": "2026-12-04",
+        "price": 7000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14939696": "default"
+    "14939696": "default",
+    "15487862": "Commercial"
   }
 }

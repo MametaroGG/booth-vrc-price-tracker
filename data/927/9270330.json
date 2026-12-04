@@ -7,11 +7,21 @@
         "date": "2026-12-02",
         "price": 1800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1800,
+        "is_sale": false
       }
     ],
     "彼方・はるか・悠莉対応": [
       {
         "date": "2026-12-02",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
         "price": 1000,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-02",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "斑霞対応": [
       {
         "date": "2026-12-02",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
         "price": 1000,
         "is_sale": false
       }
@@ -35,11 +55,21 @@
         "date": "2026-12-02",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "くうた対応": [
       {
         "date": "2026-12-02",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
         "price": 1000,
         "is_sale": false
       }
@@ -49,8 +79,21 @@
         "date": "2026-12-02",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-04",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15452315": "彼方・はるか・悠莉対応",
+    "15452836": "フルセット",
+    "15452837": "ソルト対応",
+    "15452838": "斑霞対応",
+    "15452839": "狛乃対応",
+    "15452840": "くうた対応",
+    "15452841": "アルエ対応（PlusHead）"
+  }
 }
