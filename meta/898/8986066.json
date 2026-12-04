@@ -1,6 +1,6 @@
 {
   "id": "8986066",
-  "name": "ぴたっとてのひら - 撫でる手も、壁につく手も、表面でぴたっと止まる【JA,EN,KO】",
+  "name": "ぴたっとてのひら - 撫でる手・壁につく手のめり込みを、表面でぴたっと止める【JA,EN,KO】",
   "shop": {
     "name": "ADVRHAT館",
     "subdomain": "talcoewer",
@@ -35,7 +35,9 @@
     "Blender不要",
     "元に戻せる",
     "めり込み防止",
-    "ModularAvatar不要"
+    "ModularAvatar不要",
+    "手のめり込み",
+    "なでなで貫通"
   ],
   "category": {
     "id": 215,
@@ -43,7 +45,10 @@
     "parent": "3Dモデル"
   },
   "likes": 38,
-  "refs": [],
+  "refs": [
+    "8930327",
+    "8970043"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -160,7 +165,11 @@
     {
       "date": "2026-12-02",
       "count": 38
+    },
+    {
+      "date": "2026-12-04",
+      "count": 38
     }
   ],
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-04"
 }

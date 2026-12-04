@@ -1,6 +1,6 @@
 {
   "id": "8937085",
-  "name": "ゆらりボーン - 骨が無くて揺れないリボン・髪の房に、骨を作って揺らす【JA,EN,KO】",
+  "name": "ゆらりボーン - 骨の無いリボン・髪の房に、揺れボーンを自動で入れて揺らす【JA,EN,KO】",
   "shop": {
     "name": "ADVRHAT館",
     "subdomain": "talcoewer",
@@ -27,10 +27,13 @@
     "髪",
     "VRChat",
     "アバター改変",
+    "揺れない",
     "揺れもの",
     "PhysBone",
     "自動設定",
-    "Blender不要"
+    "Blender不要",
+    "ボーン追加",
+    "揺れボーン"
   ],
   "category": {
     "id": 215,
@@ -38,7 +41,10 @@
     "parent": "3Dモデル"
   },
   "likes": 15,
-  "refs": [],
+  "refs": [
+    "8930403",
+    "8913803"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -151,7 +157,11 @@
     {
       "date": "2026-12-02",
       "count": 15
+    },
+    {
+      "date": "2026-12-04",
+      "count": 15
     }
   ],
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-04"
 }

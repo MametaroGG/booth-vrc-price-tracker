@@ -1,6 +1,6 @@
 {
   "id": "8930473",
-  "name": "よせあげライン - 胸を中心へ寄せて上げる BlendShape を足す【JA,EN,KO】",
+  "name": "よせあげライン - 胸を中心へ寄せて上げる形を、服ごと足す【JA,EN,KO】",
   "shop": {
     "name": "ADVRHAT館",
     "subdomain": "talcoewer",
@@ -26,12 +26,14 @@
     "胸",
     "谷間",
     "VRChat",
+    "胸寄せ",
     "バスト",
     "アバター改変",
     "シェイプキー",
     "むね",
     "Blender不要",
-    "寄せ"
+    "寄せ",
+    "よせあげ"
   ],
   "category": {
     "id": 215,
@@ -39,7 +41,10 @@
     "parent": "3Dモデル"
   },
   "likes": 13,
-  "refs": [],
+  "refs": [
+    "8929937",
+    "8930414"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -152,7 +157,11 @@
     {
       "date": "2026-12-02",
       "count": 13
+    },
+    {
+      "date": "2026-12-04",
+      "count": 13
     }
   ],
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-04"
 }
