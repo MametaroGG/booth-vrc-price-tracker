@@ -8,7 +8,23 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "Product/製品": [
+      {
+        "date": "2026-12-06",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "Donation/寄付": [
+      {
+        "date": "2026-12-06",
+        "price": 150,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15498306": "Donation/寄付"
+  }
 }
