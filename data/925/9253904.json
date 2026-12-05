@@ -12,6 +12,11 @@
         "date": "2026-12-04",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 400,
+        "is_sale": false
       }
     ],
     "支援版": [
@@ -24,8 +29,16 @@
         "date": "2026-12-04",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15427919": "だぼすうぇっと",
+    "15428119": "支援版"
+  }
 }

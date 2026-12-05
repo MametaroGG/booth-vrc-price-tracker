@@ -22,10 +22,23 @@
         "date": "2026-12-04",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 600,
+        "is_sale": true
+      }
+    ],
+    "Support Edition (same as normal version)": [
+      {
+        "date": "2026-12-06",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15415630": "default"
+    "15415630": "default",
+    "15496003": "Support Edition (same as normal version)"
   }
 }

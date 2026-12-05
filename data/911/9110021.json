@@ -7,6 +7,11 @@
         "date": "2026-12-04",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "支援代(中身は変わりません）": [
@@ -14,8 +19,16 @@
         "date": "2026-12-04",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 600,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15206279": "雪の結晶テクスチャ",
+    "15206313": "支援代(中身は変わりません）"
+  }
 }

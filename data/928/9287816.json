@@ -8,9 +8,24 @@
         "price": 300,
         "is_sale": false
       }
+    ],
+    "無料体験版(liltoon変換なし、10秒制限)": [
+      {
+        "date": "2026-12-06",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "通常版": [
+      {
+        "date": "2026-12-06",
+        "price": 300,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
-    "15479287": "default"
+    "15479287": "default",
+    "15502778": "通常版"
   }
 }

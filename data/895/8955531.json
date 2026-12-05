@@ -366,6 +366,11 @@
         "date": "2026-12-04",
         "price": 500,
         "is_sale": true
+      },
+      {
+        "date": "2026-12-06",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "子供におやつをあげる（内容はVer.2.0.0と同様）": [
@@ -408,6 +413,11 @@
       },
       {
         "date": "2026-12-04",
+        "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
         "price": 0,
         "is_sale": false
       }

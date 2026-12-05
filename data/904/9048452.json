@@ -109,11 +109,21 @@
         "date": "2026-12-04",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "マフラー": [
       {
         "date": "2026-12-04",
+        "price": 300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
         "price": 300,
         "is_sale": false
       }
@@ -123,8 +133,17 @@
         "date": "2026-12-04",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15112059": "ヘッドライト",
+    "15393923": "マフラー",
+    "15393924": "セット（ヘッドライト／マフラー）"
+  }
 }

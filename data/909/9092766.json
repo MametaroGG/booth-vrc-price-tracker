@@ -12,6 +12,11 @@
         "date": "2026-12-04",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "ベース": [
@@ -24,8 +29,16 @@
         "date": "2026-12-04",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15179911": "エレキギター",
+    "15179976": "ベース"
+  }
 }

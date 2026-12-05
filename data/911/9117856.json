@@ -17,6 +17,11 @@
         "date": "2026-12-04",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "LAU-7/138": [
@@ -32,6 +37,11 @@
       },
       {
         "date": "2026-12-04",
+        "price": 300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
         "price": 300,
         "is_sale": false
       }
@@ -51,11 +61,24 @@
         "date": "2026-12-04",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "AIM-9L/M LAU-7/138 セット": [
+      {
+        "date": "2026-12-06",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15217807": "AIM-9L/M",
-    "15409962": "LAU-7/138"
+    "15409962": "LAU-7/138",
+    "15495777": "AIM-9L/M LAU-7/138 セット"
   }
 }

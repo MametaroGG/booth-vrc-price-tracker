@@ -262,6 +262,11 @@
         "date": "2026-12-04",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 800,
+        "is_sale": true
       }
     ],
     "まよ -Mayo-": [
@@ -524,6 +529,11 @@
         "date": "2026-12-04",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "シロア -Shiroa-": [
@@ -776,12 +786,25 @@
         "date": "2026-12-04",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "【SALE】ソルト -Salt-": [
+      {
+        "date": "2026-12-06",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "14739122": "[OPEN記念セール] フルセット -Full Set-",
     "14751610": "まよ -Mayo-",
-    "14823228": "シロア -Shiroa-"
+    "14823228": "シロア -Shiroa-",
+    "15499154": "【SALE】ソルト -Salt-"
   }
 }

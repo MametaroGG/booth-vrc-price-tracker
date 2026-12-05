@@ -17,6 +17,11 @@
         "date": "2026-12-04",
         "price": 350,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "NIGHTFALL": [
@@ -34,11 +39,24 @@
         "date": "2026-12-04",
         "price": 350,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-06",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "DAYBREAK＆NIGHTFALL Set": [
+      {
+        "date": "2026-12-06",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15388073": "DAYBREAK",
-    "15396506": "NIGHTFALL"
+    "15396506": "NIGHTFALL",
+    "15495943": "DAYBREAK＆NIGHTFALL Set"
   }
 }
