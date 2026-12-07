@@ -72,10 +72,31 @@
         "date": "2026-12-06",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "クマリ": [
+      {
+        "date": "2026-12-07",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "ミルティナ": [
+      {
+        "date": "2026-12-07",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15216077": "default"
+    "15216077": "default",
+    "15520995": "クマリ",
+    "15520996": "ミルティナ"
   }
 }

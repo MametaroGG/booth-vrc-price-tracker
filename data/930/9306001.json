@@ -7,11 +7,21 @@
         "date": "2026-12-06",
         "price": 1600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 1600,
+        "is_sale": false
       }
     ],
     "キプフェル": [
       {
         "date": "2026-12-06",
+        "price": 800,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
         "price": 800,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-06",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "コロネ": [
       {
         "date": "2026-12-06",
+        "price": 800,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
         "price": 800,
         "is_sale": false
       }
@@ -35,11 +55,21 @@
         "date": "2026-12-06",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "エルシオン": [
       {
         "date": "2026-12-06",
+        "price": 800,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
         "price": 800,
         "is_sale": false
       }
@@ -49,8 +79,21 @@
         "date": "2026-12-06",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15504980": "FULLPACK",
+    "15505377": "キプフェル",
+    "15505378": "みみのこ",
+    "15505379": "コロネ",
+    "15505380": "ひかるん",
+    "15505381": "エルシオン",
+    "15505382": "うささき"
+  }
 }

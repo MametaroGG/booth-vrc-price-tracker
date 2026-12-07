@@ -12,10 +12,23 @@
         "date": "2026-12-06",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "応援版（手数料分こみ）": [
+      {
+        "date": "2026-12-07",
+        "price": 896,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15467020": "default"
+    "15467020": "default",
+    "15522566": "応援版（手数料分こみ）"
   }
 }

@@ -107,6 +107,11 @@
         "date": "2026-12-06",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "期間限定価格　個人利用版/Personal use version": [
@@ -311,6 +316,11 @@
         "date": "2026-12-06",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 1200,
+        "is_sale": false
       }
     ],
     "商用利用ライセンス/Commercial Use License": [
@@ -418,12 +428,25 @@
         "date": "2026-12-06",
         "price": 2500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-07",
+        "price": 2500,
+        "is_sale": false
+      }
+    ],
+    "法人利用ライセンス": [
+      {
+        "date": "2026-12-07",
+        "price": 5000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15186982": "期間限定価格　個人利用版/Personal use version",
     "15187402": "個人利用版/Personal use version",
-    "15187403": "商用利用ライセンス/Commercial Use License"
+    "15187403": "商用利用ライセンス/Commercial Use License",
+    "15525763": "法人利用ライセンス"
   }
 }
