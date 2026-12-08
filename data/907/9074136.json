@@ -12,10 +12,23 @@
         "date": "2026-12-07",
         "price": 650,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-08",
+        "price": 650,
+        "is_sale": false
+      }
+    ],
+    "Vketセール": [
+      {
+        "date": "2026-12-08",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15151743": "default"
+    "15151743": "default",
+    "15542732": "Vketセール"
   }
 }
