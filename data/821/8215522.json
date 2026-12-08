@@ -657,6 +657,11 @@
         "date": "2026-12-07",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-08",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "Luchika対応": [
@@ -1312,6 +1317,11 @@
       },
       {
         "date": "2026-12-07",
+        "price": 300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-08",
         "price": 300,
         "is_sale": false
       }
@@ -1971,6 +1981,11 @@
         "date": "2026-12-07",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-08",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "Linne対応": [
@@ -2468,12 +2483,25 @@
         "date": "2026-12-07",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-08",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "Enshika対応": [
+      {
+        "date": "2026-12-08",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "13747799": "Luchika対応",
     "13748185": "mao対応",
-    "14211810": "Linne対応"
+    "14211810": "Linne対応",
+    "15537372": "Enshika対応"
   }
 }
