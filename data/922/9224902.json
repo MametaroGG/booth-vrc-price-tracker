@@ -1,0 +1,38 @@
+{
+  "id": "9224902",
+  "name": "AvatarRebuildManager",
+  "variations": {
+    "Personal版(個人利用)": [
+      {
+        "date": "2026-12-10",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Commercial版(商用利用可)": [
+      {
+        "date": "2026-12-10",
+        "price": 3000,
+        "is_sale": false
+      }
+    ],
+    "Receiver版(受け取り専用無料版)": [
+      {
+        "date": "2026-12-10",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "利用規約とマニュアル": [
+      {
+        "date": "2026-12-10",
+        "price": 0,
+        "is_sale": false
+      }
+    ]
+  },
+  "variation_keys": {
+    "15379332": "Personal版(個人利用)",
+    "15539814": "Commercial版(商用利用可)"
+  }
+}

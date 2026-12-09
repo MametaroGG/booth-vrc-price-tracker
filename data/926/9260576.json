@@ -49,6 +49,11 @@
         "date": "2026-12-08",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "vol.1:Initium": [
@@ -74,6 +79,11 @@
       },
       {
         "date": "2026-12-08",
+        "price": 400,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
         "price": 400,
         "is_sale": false
       }
@@ -103,6 +113,11 @@
         "date": "2026-12-08",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "vol.3:DivinusLux": [
@@ -130,12 +145,29 @@
         "date": "2026-12-08",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
+        "price": 400,
+        "is_sale": false
       }
     ],
     "【無料配布期間終了の跡地】Vol.0": [
       {
         "date": "2026-12-08",
         "price": 7777,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
+        "price": 7777,
+        "is_sale": false
+      }
+    ],
+    "vol.0+:StellarTakt(ForWorld)": [
+      {
+        "date": "2026-12-10",
+        "price": 200,
         "is_sale": false
       }
     ]
@@ -145,6 +177,7 @@
     "15438514": "フルパック(vol.1~3)",
     "15438515": "vol.1:Initium",
     "15438516": "vol.2:Stellar[Eku's]calibur",
-    "15438517": "vol.3:DivinusLux"
+    "15438517": "vol.3:DivinusLux",
+    "15543952": "vol.0+:StellarTakt(ForWorld)"
   }
 }

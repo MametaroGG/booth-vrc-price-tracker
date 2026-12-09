@@ -22,6 +22,11 @@
         "date": "2026-12-08",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "投げ銭版": [
@@ -44,8 +49,16 @@
         "date": "2026-12-08",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15469034": "通常版【リリース記念セール 12/16まで】",
+    "15480360": "投げ銭版"
+  }
 }
