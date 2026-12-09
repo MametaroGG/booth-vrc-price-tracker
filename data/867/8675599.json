@@ -108,9 +108,24 @@
         "price": 500,
         "is_sale": false
       }
+    ],
+    "無料版": [
+      {
+        "date": "2026-12-10",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "応援版": [
+      {
+        "date": "2026-12-10",
+        "price": 500,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
-    "14487049": "default"
+    "14487049": "default",
+    "15551408": "応援版"
   }
 }
