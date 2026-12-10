@@ -28,7 +28,7 @@
     "name": "3Dテクスチャ",
     "parent": "3Dモデル"
   },
-  "likes": 15,
+  "likes": 16,
   "refs": [
     "8538208",
     "9200642"
@@ -39,7 +39,7 @@
   ],
   "adult": false,
   "sold_out": false,
-  "end_of_sale": false,
+  "end_of_sale": true,
   "published_at": "2026-11-26T23:10:31.000+09:00",
   "likes_history": [
     {
@@ -85,7 +85,11 @@
     {
       "date": "2026-12-09",
       "count": 15
+    },
+    {
+      "date": "2026-12-10",
+      "count": 16
     }
   ],
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-10"
 }

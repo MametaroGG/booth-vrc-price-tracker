@@ -1,6 +1,6 @@
 {
   "id": "6550646",
-  "name": "3Dモデル「9mx v1.0」カラバリ7色有",
+  "name": "3Dモデル「9mx v2.0」MA対応　カラバリ7色有り",
   "shop": {
     "name": "山姥の息子の道具屋",
     "subdomain": "unc-no-snc-shop",
@@ -30,17 +30,21 @@
     "Unity",
     "3Dモデル",
     "リボルバー",
+    "カラバリ",
+    "ギミック",
     "VRChat",
     "UnityPackage",
-    "liltoon"
+    "liltoon",
+    "ModularAvatar対応"
   ],
   "category": {
     "id": 210,
     "name": "3D小道具",
     "parent": "3Dモデル"
   },
-  "likes": 598,
+  "likes": 621,
   "refs": [
+    "9326617",
     "3087170",
     "3449661"
   ],
@@ -236,7 +240,11 @@
     {
       "date": "2026-12-09",
       "count": 598
+    },
+    {
+      "date": "2026-12-10",
+      "count": 621
     }
   ],
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-10"
 }
