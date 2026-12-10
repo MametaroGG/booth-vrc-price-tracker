@@ -982,10 +982,31 @@
         "date": "2026-12-09",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-10",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Hikarun ‧ Ryumii": [
+      {
+        "date": "2026-12-10",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "FullPack": [
+      {
+        "date": "2026-12-10",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "11220767": "default"
+    "11220767": "default",
+    "15565170": "Hikarun ‧ Ryumii",
+    "15565171": "FullPack"
   }
 }
