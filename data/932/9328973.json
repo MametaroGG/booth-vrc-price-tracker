@@ -12,6 +12,11 @@
         "date": "2026-12-10",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-11",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "Kaguya eye tex": [
@@ -24,8 +29,16 @@
         "date": "2026-12-10",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-11",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15541511": "Manuka eye tex",
+    "15541570": "Kaguya eye tex"
+  }
 }

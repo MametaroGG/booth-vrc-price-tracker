@@ -18,7 +18,23 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "無料版": [
+      {
+        "date": "2026-12-11",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "支援用（中身は無料版と同じ）": [
+      {
+        "date": "2026-12-11",
+        "price": 100,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15560315": "支援用（中身は無料版と同じ）"
+  }
 }
