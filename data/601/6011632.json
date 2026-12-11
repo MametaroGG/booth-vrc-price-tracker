@@ -982,10 +982,23 @@
         "date": "2026-12-10",
         "price": 3000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 3000,
+        "is_sale": false
+      }
+    ],
+    "BAMi Body 2用MochiFitterプロファイル（BAMi購入者は追加購入不要）": [
+      {
+        "date": "2026-12-12",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "10157074": "default"
+    "10157074": "default",
+    "15579418": "BAMi Body 2用MochiFitterプロファイル（BAMi購入者は追加購入不要）"
   }
 }
