@@ -1,6 +1,6 @@
 {
   "id": "6564497",
-  "name": "【喫煙ギミック付3Dモデル】吸える葉巻～アバター追従型（MA設定済み）&ワールド設置型～",
+  "name": "【VRChat・アバターギミック】吸える葉巻～煙エフェクト付き・MA設定済み／ワールド設置型あり～",
   "shop": {
     "name": "kuron",
     "subdomain": "kuron-tec",
@@ -38,7 +38,9 @@
     "parent": "3Dモデル"
   },
   "likes": 150,
-  "refs": [],
+  "refs": [
+    "6647007"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -207,7 +209,11 @@
     {
       "date": "2026-12-09",
       "count": 150
+    },
+    {
+      "date": "2026-12-11",
+      "count": 150
     }
   ],
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-11"
 }
