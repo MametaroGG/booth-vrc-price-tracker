@@ -297,6 +297,11 @@
         "date": "2026-12-11",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "LG-S02-ROKUSHOUGE": [
@@ -509,6 +514,11 @@
         "date": "2026-12-11",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "R/LAW-39-HIRUKO (EN-BladeRifle)": [
@@ -631,12 +641,33 @@
         "date": "2026-12-11",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "CR-S03-KAKUSEI": [
+      {
+        "date": "2026-12-12",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "LG-S04-NIBIGANE": [
+      {
+        "date": "2026-12-12",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "14697987": "default",
     "15032957": "LG-S02-ROKUSHOUGE",
-    "15200516": "R/LAW-39-HIRUKO (EN-BladeRifle)"
+    "15200516": "R/LAW-39-HIRUKO (EN-BladeRifle)",
+    "15579597": "CR-S03-KAKUSEI",
+    "15579598": "LG-S04-NIBIGANE"
   }
 }

@@ -7,8 +7,15 @@
         "date": "2026-12-11",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 300,
+        "is_sale": true
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15573326": "default"
+  }
 }

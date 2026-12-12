@@ -12,6 +12,11 @@
         "date": "2026-12-11",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "支援代（中身は変わりません）": [
@@ -24,8 +29,16 @@
         "date": "2026-12-11",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15206344": "金魚のテクスチャ",
+    "15206362": "支援代（中身は変わりません）"
+  }
 }

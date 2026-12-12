@@ -47,10 +47,23 @@
         "date": "2026-12-11",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "和風の棺と棺の台だけ": [
+      {
+        "date": "2026-12-12",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15405067": "default"
+    "15405067": "default",
+    "15587338": "和風の棺と棺の台だけ"
   }
 }

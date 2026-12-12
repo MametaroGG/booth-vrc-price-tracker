@@ -289,6 +289,11 @@
         "date": "2026-12-11",
         "price": 2000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
+        "price": 2000,
+        "is_sale": false
       }
     ],
     "Full Set !! （通常料金）": [
@@ -569,6 +574,11 @@
       },
       {
         "date": "2026-12-11",
+        "price": 2300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-12",
         "price": 2300,
         "is_sale": false
       }
@@ -1700,6 +1710,13 @@
         "price": 1500,
         "is_sale": false
       }
+    ],
+    "SAO_Addon": [
+      {
+        "date": "2026-12-12",
+        "price": 500,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
@@ -1708,6 +1725,7 @@
     "14813796": "AirBorne avater UI （単品 お茶代兼次回開発費）",
     "14813797": "AirBorne avater UI （通常価格）",
     "14813798": "AirBorne companion (OSC) （単品 お茶代兼次回開発費）",
-    "14813799": "AirBorne companion (OSC) （通常価格）"
+    "14813799": "AirBorne companion (OSC) （通常価格）",
+    "15579986": "SAO_Addon"
   }
 }
