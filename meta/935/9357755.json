@@ -39,8 +39,10 @@
     "name": "3D装飾品",
     "parent": "3Dモデル"
   },
-  "likes": 0,
-  "refs": [],
+  "likes": 1,
+  "refs": [
+    "9357800"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -49,7 +51,11 @@
     {
       "date": "2026-12-13",
       "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1
     }
   ],
-  "fetched_at": "2026-12-13"
+  "fetched_at": "2026-12-14"
 }
