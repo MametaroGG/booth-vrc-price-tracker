@@ -7,12 +7,22 @@
         "date": "2026-12-12",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 1200,
+        "is_sale": false
       }
     ],
     "トキカゼ": [
       {
         "date": "2026-12-12",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
         "is_sale": false
       }
     ],
@@ -21,12 +31,22 @@
         "date": "2026-12-12",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "plushead": [
       {
         "date": "2026-12-12",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
         "is_sale": false
       }
     ],
@@ -35,6 +55,11 @@
         "date": "2026-12-12",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "獏": [
@@ -42,8 +67,20 @@
         "date": "2026-12-12",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15570570": "fullset",
+    "15570571": "トキカゼ",
+    "15570572": "泣夜",
+    "15570573": "plushead",
+    "15570574": "悠莉",
+    "15570575": "獏"
+  }
 }

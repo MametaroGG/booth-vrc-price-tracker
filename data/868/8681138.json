@@ -392,10 +392,23 @@
         "date": "2026-12-12",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 400,
+        "is_sale": false
+      }
+    ],
+    "Classroom_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14496559": "default"
+    "14496559": "default",
+    "15615419": "Classroom_complete Extended"
   }
 }

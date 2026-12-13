@@ -8,9 +8,24 @@
         "price": 300,
         "is_sale": false
       }
+    ],
+    "Free": [
+      {
+        "date": "2026-12-14",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "応援プラン（中身は同じ）": [
+      {
+        "date": "2026-12-14",
+        "price": 100,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
-    "15583118": "default"
+    "15583118": "default",
+    "15605511": "応援プラン（中身は同じ）"
   }
 }

@@ -362,6 +362,11 @@
         "date": "2026-12-12",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "Attic room_unbaked texture": [
@@ -425,10 +430,26 @@
         "price": 300,
         "is_sale": false
       }
+    ],
+    "Attic_room_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2100,
+        "is_sale": false
+      }
+    ],
+    "Attic_room unbaked texture": [
+      {
+        "date": "2026-12-14",
+        "price": 300,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "14557321": "default",
-    "15363377": "Attic room_unbaked texture"
+    "15363377": "Attic room_unbaked texture",
+    "15615233": "Attic_room_complete Extended",
+    "15615234": "Attic_room unbaked texture"
   }
 }

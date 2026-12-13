@@ -372,10 +372,23 @@
         "date": "2026-12-12",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "Basketball Court_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 1800,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14538248": "default"
+    "14538248": "default",
+    "15615289": "Basketball Court_complete Extended"
   }
 }

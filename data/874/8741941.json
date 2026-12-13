@@ -332,6 +332,11 @@
         "date": "2026-12-12",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "Afterschool_unbaked_texture": [
@@ -390,10 +395,26 @@
         "price": 300,
         "is_sale": false
       }
+    ],
+    "Afterschool_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2100,
+        "is_sale": false
+      }
+    ],
+    "Afterschool_unbaked texture": [
+      {
+        "date": "2026-12-14",
+        "price": 300,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "14597884": "default",
-    "15369379": "Afterschool_unbaked_texture"
+    "15369379": "Afterschool_unbaked_texture",
+    "15615133": "Afterschool_complete Extended",
+    "15615134": "Afterschool_unbaked texture"
   }
 }

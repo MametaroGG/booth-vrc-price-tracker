@@ -262,10 +262,23 @@
         "date": "2026-12-12",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "Spa lounge_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14960938": "default"
+    "14960938": "default",
+    "15614766": "Spa lounge_complete Extended"
   }
 }

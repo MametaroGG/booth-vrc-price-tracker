@@ -67,6 +67,11 @@
         "date": "2026-12-12",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "Nocturne_unbaked texture": [
@@ -134,11 +139,25 @@
         "date": "2026-12-12",
         "price": 200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "Nocturne_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 1500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15346102": "Nocturne_complete version",
-    "15348615": "Nocturne_unbaked texture"
+    "15348615": "Nocturne_unbaked texture",
+    "15614630": "Nocturne_complete Extended",
+    "15614631": "Nocturne_unbaked texture"
   }
 }

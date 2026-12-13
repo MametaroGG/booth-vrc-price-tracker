@@ -152,6 +152,11 @@
         "date": "2026-12-12",
         "price": 900,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 900,
+        "is_sale": false
       }
     ],
     "Observatory_unbaked_texture": [
@@ -215,10 +220,26 @@
         "price": 400,
         "is_sale": false
       }
+    ],
+    "Observatory_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2700,
+        "is_sale": false
+      }
+    ],
+    "Observatory_unbaked texture": [
+      {
+        "date": "2026-12-14",
+        "price": 400,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "15146258": "default",
-    "15350817": "Observatory_unbaked_texture"
+    "15350817": "Observatory_unbaked_texture",
+    "15614686": "Observatory_complete Extended",
+    "15614687": "Observatory_unbaked texture"
   }
 }

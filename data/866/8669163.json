@@ -402,6 +402,11 @@
         "date": "2026-12-13",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "Schoolroof_unbaked_texture": [
@@ -460,10 +465,26 @@
         "price": 200,
         "is_sale": false
       }
+    ],
+    "Schoolroof_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2400,
+        "is_sale": false
+      }
+    ],
+    "Schoolroof_unbaked texture": [
+      {
+        "date": "2026-12-14",
+        "price": 200,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "14475582": "default",
-    "15386825": "Schoolroof_unbaked_texture"
+    "15386825": "Schoolroof_unbaked_texture",
+    "15615436": "Schoolroof_complete Extended",
+    "15615437": "Schoolroof_unbaked texture"
   }
 }

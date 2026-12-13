@@ -17,6 +17,11 @@
         "date": "2026-12-12",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "warehouse2_unbaked texture": [
@@ -34,11 +39,25 @@
         "date": "2026-12-12",
         "price": 200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "warehouse2_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 1500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15547337": "warehouse2_complete version",
-    "15547390": "warehouse2_unbaked texture"
+    "15547390": "warehouse2_unbaked texture",
+    "15614374": "warehouse2_complete Extended",
+    "15614381": "warehouse2_unbaked texture"
   }
 }

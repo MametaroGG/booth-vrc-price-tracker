@@ -102,6 +102,11 @@
         "date": "2026-12-12",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "Cabin_unbaked_texture": [
@@ -160,10 +165,26 @@
         "price": 150,
         "is_sale": false
       }
+    ],
+    "Cabin_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 900,
+        "is_sale": false
+      }
+    ],
+    "Cabin_unbaked texture": [
+      {
+        "date": "2026-12-14",
+        "price": 150,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "15247765": "default",
-    "15367952": "Cabin_unbaked_texture"
+    "15367952": "Cabin_unbaked_texture",
+    "15614649": "Cabin_complete Extended",
+    "15614650": "Cabin_unbaked texture"
   }
 }

@@ -37,6 +37,11 @@
         "date": "2026-12-12",
         "price": 1100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 1100,
+        "is_sale": false
       }
     ],
     "carousel_unbaked_texture": [
@@ -74,11 +79,25 @@
         "date": "2026-12-12",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 400,
+        "is_sale": false
+      }
+    ],
+    "carousel_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 3300,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15465282": "carousel_complete version",
-    "15465406": "carousel_unbaked_texture"
+    "15465406": "carousel_unbaked_texture",
+    "15614605": "carousel_complete Extended",
+    "15614606": "carousel_unbaked_texture"
   }
 }

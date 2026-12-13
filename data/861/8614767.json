@@ -442,10 +442,23 @@
         "date": "2026-12-13",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "Atelier_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14378736": "default"
+    "14378736": "default",
+    "15615566": "Atelier_complete Extended"
   }
 }

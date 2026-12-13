@@ -22,6 +22,11 @@
         "date": "2026-12-12",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "hideout2_unbaked_texture": [
@@ -45,10 +50,26 @@
         "price": 200,
         "is_sale": false
       }
+    ],
+    "Hideout2_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 1800,
+        "is_sale": false
+      }
+    ],
+    "Hideout2_unbaked texture": [
+      {
+        "date": "2026-12-14",
+        "price": 200,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "15533833": "hideout2_complete version",
-    "15533976": "hideout2_unbaked_texture"
+    "15533976": "hideout2_unbaked_texture",
+    "15614487": "Hideout2_complete Extended",
+    "15614488": "Hideout2_unbaked texture"
   }
 }

@@ -482,10 +482,23 @@
         "date": "2026-12-13",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "Clubroom_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 1800,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14303933": "default"
+    "14303933": "default",
+    "15615632": "Clubroom_complete Extended"
   }
 }

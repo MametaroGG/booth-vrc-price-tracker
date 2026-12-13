@@ -192,6 +192,11 @@
         "date": "2026-12-12",
         "price": 900,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 900,
+        "is_sale": false
       }
     ],
     "Vinyl lounge_unbaked texture": [
@@ -254,11 +259,25 @@
         "date": "2026-12-12",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 400,
+        "is_sale": false
+      }
+    ],
+    "Vinyl lounge_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2700,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15077390": "default",
-    "15353868": "Vinyl lounge_unbaked texture"
+    "15353868": "Vinyl lounge_unbaked texture",
+    "15614714": "Vinyl lounge_complete Extended",
+    "15614715": "Vinyl lounge_unbaked texture"
   }
 }

@@ -297,6 +297,11 @@
         "date": "2026-12-12",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "Hideout_unbaked texture": [
@@ -359,11 +364,25 @@
         "date": "2026-12-12",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "Hideout_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 2400,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "14736245": "default",
-    "15357810": "Hideout_unbaked texture"
+    "15357810": "Hideout_unbaked texture",
+    "15614990": "Hideout_complete Extended",
+    "15614991": "Hideout_unbaked texture"
   }
 }

@@ -13,7 +13,24 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "Fullpack (Makeup + Eyes)": [
+      {
+        "date": "2026-12-14",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Makeup only": [
+      {
+        "date": "2026-12-14",
+        "price": 300,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15572752": "Fullpack (Makeup + Eyes)",
+    "15603225": "Makeup only"
+  }
 }

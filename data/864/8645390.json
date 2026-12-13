@@ -422,10 +422,23 @@
         "date": "2026-12-13",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-14",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Billiards_complete Extended": [
+      {
+        "date": "2026-12-14",
+        "price": 1500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14433290": "default"
+    "14433290": "default",
+    "15615525": "Billiards_complete Extended"
   }
 }
