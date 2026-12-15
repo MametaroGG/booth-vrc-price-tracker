@@ -12,10 +12,31 @@
         "date": "2026-12-14",
         "price": 150,
         "is_sale": true
+      },
+      {
+        "date": "2026-12-15",
+        "price": 150,
+        "is_sale": false
+      }
+    ],
+    "【SALE~12/18】helvetica": [
+      {
+        "date": "2026-12-15",
+        "price": 150,
+        "is_sale": false
+      }
+    ],
+    "【SALE~12/18】milfy": [
+      {
+        "date": "2026-12-15",
+        "price": 150,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15581424": "default"
+    "15581424": "default",
+    "15615426": "【SALE~12/18】helvetica",
+    "15615549": "【SALE~12/18】milfy"
   }
 }

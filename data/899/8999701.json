@@ -222,10 +222,23 @@
         "date": "2026-12-14",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-15",
+        "price": 400,
+        "is_sale": false
+      }
+    ],
+    "Lite / お試し版": [
+      {
+        "date": "2026-12-15",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15035379": "default"
+    "15035379": "default",
+    "15635257": "Lite / お試し版"
   }
 }

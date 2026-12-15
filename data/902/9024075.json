@@ -197,6 +197,11 @@
         "date": "2026-12-14",
         "price": 1900,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-15",
+        "price": 1900,
+        "is_sale": false
       }
     ],
     "Complete (+ ProRes PNG)": [
@@ -239,6 +244,11 @@
         "date": "2026-12-14",
         "price": 2900,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-15",
+        "price": 2000,
+        "is_sale": true
       }
     ],
     "Lite (Free)": [
@@ -282,10 +292,18 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "Lite / お試し版": [
+      {
+        "date": "2026-12-15",
+        "price": 100,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "15074797": "default",
-    "15468158": "Complete (+ ProRes PNG)"
+    "15468158": "Complete (+ ProRes PNG)",
+    "15468159": "Lite / お試し版"
   }
 }

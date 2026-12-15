@@ -202,10 +202,31 @@
         "date": "2026-12-14",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-15",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Complete (+ ProRes PNG)": [
+      {
+        "date": "2026-12-15",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "Lite / お試し版": [
+      {
+        "date": "2026-12-15",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15028573": "default"
+    "15028573": "default",
+    "15635221": "Complete (+ ProRes PNG)",
+    "15635222": "Lite / お試し版"
   }
 }
