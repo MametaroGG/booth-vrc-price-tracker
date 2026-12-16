@@ -22,6 +22,11 @@
         "date": "2026-12-15",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-16",
+        "price": 150,
+        "is_sale": false
       }
     ],
     "星のみ": [
@@ -43,6 +48,11 @@
       {
         "date": "2026-12-15",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-16",
+        "price": 150,
         "is_sale": false
       }
     ],
@@ -66,8 +76,17 @@
         "date": "2026-12-15",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-16",
+        "price": 250,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15496039": "雪の結晶のみ",
+    "15496047": "星のみ",
+    "15496048": "雪の結晶＋星 セット"
+  }
 }
