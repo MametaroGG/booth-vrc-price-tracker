@@ -347,6 +347,11 @@
         "date": "2026-04-20",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-17",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "高いおやつ代": [
@@ -694,7 +699,15 @@
         "date": "2026-04-20",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-17",
+        "price": 300,
+        "is_sale": false
       }
     ]
+  },
+  "variation_keys": {
+    "12032071": "高いおやつ代"
   }
 }
