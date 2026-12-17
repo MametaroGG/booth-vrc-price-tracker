@@ -37,10 +37,23 @@
         "date": "2026-12-16",
         "price": 350,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-18",
+        "price": 350,
+        "is_sale": false
+      }
+    ],
+    "おやつ代": [
+      {
+        "date": "2026-12-18",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15495228": "default"
+    "15495228": "default",
+    "15672204": "おやつ代"
   }
 }

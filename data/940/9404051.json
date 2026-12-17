@@ -7,10 +7,31 @@
         "date": "2026-12-16",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-18",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "English": [
+      {
+        "date": "2026-12-18",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "한국어": [
+      {
+        "date": "2026-12-18",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15650305": "default"
+    "15650305": "default",
+    "15667187": "English",
+    "15667188": "한국어"
   }
 }

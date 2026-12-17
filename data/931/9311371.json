@@ -37,6 +37,11 @@
         "date": "2026-12-16",
         "price": 950,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-18",
+        "price": 950,
+        "is_sale": false
       }
     ],
     "全対応セット": [
@@ -47,6 +52,11 @@
       },
       {
         "date": "2026-12-16",
+        "price": 1500,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-18",
         "price": 1500,
         "is_sale": false
       }
@@ -61,12 +71,25 @@
         "date": "2026-12-16",
         "price": 950,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-18",
+        "price": 950,
+        "is_sale": false
+      }
+    ],
+    "狛乃／Komano": [
+      {
+        "date": "2026-12-18",
+        "price": 950,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15514759": "default",
     "15634865": "全対応セット",
-    "15634866": "斑霞／Hanka"
+    "15634866": "斑霞／Hanka",
+    "15661604": "狛乃／Komano"
   }
 }

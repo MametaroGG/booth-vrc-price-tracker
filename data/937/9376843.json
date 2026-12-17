@@ -17,6 +17,11 @@
         "date": "2026-12-16",
         "price": 3000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-18",
+        "price": 1000,
+        "is_sale": true
       }
     ],
     "導入ガイド・利用規約のみ / Guides Only（モデルなし）": [
@@ -44,9 +49,25 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "English": [
+      {
+        "date": "2026-12-18",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "한국어": [
+      {
+        "date": "2026-12-18",
+        "price": 1000,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
-    "15608530": "りんか 100cm｜PC＋Quest・Mobile β / Full Avatar"
+    "15608530": "りんか 100cm｜PC＋Quest・Mobile β / Full Avatar",
+    "15667511": "English",
+    "15667512": "한국어"
   }
 }

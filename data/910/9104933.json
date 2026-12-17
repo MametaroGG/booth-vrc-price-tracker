@@ -138,7 +138,39 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "YPN_利用規約__2026_10_12.pdf": [
+      {
+        "date": "2026-12-18",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "個人利用版/Personal use version": [
+      {
+        "date": "2026-12-18",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "商用利用ライセンス/Commercial Use License": [
+      {
+        "date": "2026-12-18",
+        "price": 980,
+        "is_sale": false
+      }
+    ],
+    "法人利用ライセンス": [
+      {
+        "date": "2026-12-18",
+        "price": 5000,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15672369": "個人利用版/Personal use version",
+    "15672370": "商用利用ライセンス/Commercial Use License",
+    "15672371": "法人利用ライセンス"
+  }
 }
