@@ -1017,10 +1017,31 @@
         "date": "2026-12-17",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-18",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "Digital Glass": [
+      {
+        "date": "2026-12-18",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Digital Glass Mk.II": [
+      {
+        "date": "2026-12-18",
+        "price": 600,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "11429528": "default"
+    "11429528": "default",
+    "15673537": "Digital Glass",
+    "15673538": "Digital Glass Mk.II"
   }
 }
