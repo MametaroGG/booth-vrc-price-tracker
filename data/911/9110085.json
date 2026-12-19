@@ -7,11 +7,21 @@
         "date": "2026-12-18",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-19",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "鍵のテクスチャ": [
       {
         "date": "2026-12-18",
+        "price": 800,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-19",
         "price": 800,
         "is_sale": false
       }
@@ -21,8 +31,17 @@
         "date": "2026-12-18",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-19",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15206365": "鍵と鍵穴両方のテクスチャ",
+    "15206426": "鍵のテクスチャ",
+    "15206427": "鍵穴のテクスチャ"
+  }
 }

@@ -22,10 +22,31 @@
         "date": "2026-12-18",
         "price": 200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-19",
+        "price": 450,
+        "is_sale": false
+      }
+    ],
+    "Makeup only": [
+      {
+        "date": "2026-12-19",
+        "price": 350,
+        "is_sale": false
+      }
+    ],
+    "Eyes only": [
+      {
+        "date": "2026-12-19",
+        "price": 150,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15593703": "default"
+    "15593703": "default",
+    "15680162": "Makeup only",
+    "15680163": "Eyes only"
   }
 }
