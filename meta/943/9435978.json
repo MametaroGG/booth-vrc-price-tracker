@@ -1,6 +1,6 @@
 {
   "id": "9435978",
-  "name": "出品前チェッカー｜混入・依存漏れ・Blueprint IDをワンクリック検出",
+  "name": "出品前チェッカー｜BOOTH販売者向け 混入・依存漏れ・Blueprint ID検出",
   "shop": {
     "name": "クローバー投稿帖",
     "subdomain": "clover-toukou",
@@ -10,7 +10,7 @@
   "image_resized": "https://booth.pximg.net/c/620x620/4ff29b3c-d811-46db-b670-80be462d9596/i/9435978/b5fc8a8a-777d-4d98-9267-e9a8d63ccd33_base_resized.jpg",
   "images": [
     "https://booth.pximg.net/c/620x620/4ff29b3c-d811-46db-b670-80be462d9596/i/9435978/b5fc8a8a-777d-4d98-9267-e9a8d63ccd33_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/4ff29b3c-d811-46db-b670-80be462d9596/i/9435978/ae55a586-71b0-4a06-8c51-c02712b7f4aa_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/4ff29b3c-d811-46db-b670-80be462d9596/i/9435978/2728b863-58a4-467c-b623-b5fd380beac1_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/4ff29b3c-d811-46db-b670-80be462d9596/i/9435978/6b959141-b087-445a-9ddd-494aad0765fd_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/4ff29b3c-d811-46db-b670-80be462d9596/i/9435978/69393fce-5901-4ed4-b69c-5fa02dcc3ee8_base_resized.jpg"
   ],
@@ -31,9 +31,11 @@
     "name": "ソフトウェア",
     "parent": "ソフトウェア・ハードウェア"
   },
-  "likes": 0,
+  "likes": 1,
   "refs": [
-    "9435989"
+    "9435989",
+    "9436085",
+    "9436166"
   ],
   "adult": false,
   "sold_out": false,
@@ -43,7 +45,11 @@
     {
       "date": "2026-12-19",
       "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1
     }
   ],
-  "fetched_at": "2026-12-19"
+  "fetched_at": "2026-12-20"
 }
