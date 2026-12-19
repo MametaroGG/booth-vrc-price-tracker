@@ -2539,6 +2539,11 @@
         "date": "2026-12-18",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-19",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "Marycia": [
@@ -2979,6 +2984,11 @@
       },
       {
         "date": "2026-12-18",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-19",
         "price": 1000,
         "is_sale": false
       }
@@ -3423,6 +3433,18 @@
         "date": "2026-12-18",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-19",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "Full Pack": [
+      {
+        "date": "2026-12-19",
+        "price": 2000,
+        "is_sale": false
       }
     ]
   },
@@ -3430,6 +3452,7 @@
     "12628707": "default",
     "14440885": "Shinano",
     "14440886": "Marycia",
-    "14440887": "Lumina"
+    "14440887": "Lumina",
+    "15691587": "Full Pack"
   }
 }
