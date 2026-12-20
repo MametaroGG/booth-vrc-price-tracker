@@ -87,9 +87,24 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "製品版 (Pro / リリース記念)": [
+      {
+        "date": "2026-12-20",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "お試し体験版 (¥0)": [
+      {
+        "date": "2026-12-20",
+        "price": 0,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
+    "15549318": "製品版 (Pro / リリース記念)",
     "15549323": "製品版 Pro V3.0 (Blender 4.2-5.2 フル機能)"
   }
 }

@@ -28,7 +28,23 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "無料版(1回5個・256px)": [
+      {
+        "date": "2026-12-20",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "完全版(メニュー自動設定・個数無制限)": [
+      {
+        "date": "2026-12-20",
+        "price": 500,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15701982": "完全版(メニュー自動設定・個数無制限)"
+  }
 }

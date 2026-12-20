@@ -312,10 +312,23 @@
         "date": "2026-12-19",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-20",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "おこずかい": [
+      {
+        "date": "2026-12-20",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14813062": "default"
+    "14813062": "default",
+    "15710750": "おこずかい"
   }
 }

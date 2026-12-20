@@ -12,10 +12,23 @@
         "date": "2026-12-19",
         "price": 1400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-20",
+        "price": 1400,
+        "is_sale": false
+      }
+    ],
+    "Classic Edition": [
+      {
+        "date": "2026-12-20",
+        "price": 550,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15662243": "default"
+    "15662243": "default",
+    "15712665": "Classic Edition"
   }
 }

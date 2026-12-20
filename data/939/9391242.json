@@ -22,6 +22,11 @@
         "date": "2026-12-19",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-20",
+        "price": 1200,
+        "is_sale": true
       }
     ],
     "Envers-手持ち窓-": [
@@ -44,6 +49,11 @@
         "date": "2026-12-19",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-20",
+        "price": 800,
+        "is_sale": true
       }
     ],
     "Envers-輪の窓-": [
@@ -66,8 +76,17 @@
         "date": "2026-12-19",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-20",
+        "price": 800,
+        "is_sale": true
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15631236": "Envers-セット-",
+    "15631737": "Envers-手持ち窓-",
+    "15631738": "Envers-輪の窓-"
+  }
 }

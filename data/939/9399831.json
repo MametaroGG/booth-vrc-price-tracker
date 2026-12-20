@@ -12,6 +12,11 @@
         "date": "2026-12-19",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2026-12-20",
+        "price": 200,
+        "is_sale": false
       }
     ],
     "Melt makeup&eye": [
@@ -22,6 +27,11 @@
       },
       {
         "date": "2026-12-19",
+        "price": 400,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-20",
         "price": 400,
         "is_sale": false
       }
@@ -36,11 +46,17 @@
         "date": "2026-12-19",
         "price": 250,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-20",
+        "price": 250,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15643977": "Melt makeup&eye",
+    "15673080": "Melt eye",
     "15673081": "Melt makeup"
   }
 }
