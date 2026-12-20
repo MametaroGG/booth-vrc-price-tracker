@@ -528,7 +528,23 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "Free Version / 無料版": [
+      {
+        "date": "2026-12-21",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "Support / ご支援版": [
+      {
+        "date": "2026-12-21",
+        "price": 100,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15706628": "Support / ご支援版"
+  }
 }
