@@ -1,6 +1,6 @@
 {
   "id": "8477788",
-  "name": "VRChatアップロード前チェッカー VRC PreCheck v7.0｜テクスチャ地雷診断（巨大画像・NPOT・重複読み込み）＋シェーダー地雷診断＋色そろえ＋地雷18種を一括安全修正・軽量化ランク判定（Blenderアドオン）",
+  "name": "VRChatアップロード前チェッカー VRC PreCheck｜テクスチャ地雷診断（巨大画像・NPOT・重複読み込み）＋シェーダー地雷診断＋色そろえ＋地雷18種を診断・8種を一括安全修正・軽量化ランク判定（Blenderアドオン）",
   "shop": {
     "name": "幸せツール販売所",
     "subdomain": "shiawasetool553",
@@ -10,16 +10,16 @@
   "image_resized": "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/03499178-d78f-428e-a544-d6a2d89a8d59_base_resized.jpg",
   "images": [
     "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/03499178-d78f-428e-a544-d6a2d89a8d59_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/985d62ef-a7af-46f5-aff3-9838d87dc818_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/6aa109b2-c14c-4ace-98a9-d185d0a4c806_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/248d40ec-a891-4966-bf36-b18c89a264cf_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/a550793d-bce9-42ef-9ed8-670126d410bf_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/daf04450-a49c-41e0-a163-74e7954c0a1d_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/6122196c-3fe7-4dc2-a231-3f14d7307229_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/09859cd1-d870-4aa5-97f6-4c8cdefdbfcb_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/b8ac8b3f-3951-410c-ab23-d3b6a9fdb5b1_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/8c5b1392-dbc6-4965-a346-385875caa94f_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/c5092b97-aee7-432b-83b8-ffd436a399b0_base_resized.jpg"
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/343e0b9a-fe8d-4f20-8f12-baf66c8b1bd9_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/bb67c302-0fa0-404d-9baf-676e905d8716_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/29e7dd0e-c502-46c4-bc86-a03fb74e2d21_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/ca147f0c-5b74-4607-8984-1f0dade32788_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/c0a5fcea-2663-460b-a2da-5e5a726c8ecb_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/dac3e6de-bc44-495d-851e-0897f907653a_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/5a967dff-9573-44c4-ab2a-f2652a2ae453_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/fb6a92c9-08e3-44cf-968c-00c778473750_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/af9c198a-afa6-4376-b13a-9c8a98df2602_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/ff1e8af5-fbb6-4c7a-9276-51bb88dcd1ba_base_resized.jpg"
   ],
   "tags": [
     "Blender",
@@ -224,7 +224,11 @@
     {
       "date": "2026-12-20",
       "count": 10
+    },
+    {
+      "date": "2026-12-21",
+      "count": 10
     }
   ],
-  "fetched_at": "2026-12-20"
+  "fetched_at": "2026-12-21"
 }
