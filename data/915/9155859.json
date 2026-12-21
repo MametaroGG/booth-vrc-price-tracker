@@ -127,6 +127,11 @@
         "date": "2026-12-20",
         "price": 3000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 3000,
+        "is_sale": false
       }
     ],
     "ビール追加パック（本体が必要）/ Beer Add-on": [
@@ -252,6 +257,11 @@
       },
       {
         "date": "2026-12-20",
+        "price": 500,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
         "price": 500,
         "is_sale": false
       }
@@ -381,6 +391,11 @@
         "date": "2026-12-20",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "FULLSET": [
@@ -508,6 +523,25 @@
         "date": "2026-12-20",
         "price": 3800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 4500,
+        "is_sale": false
+      }
+    ],
+    "バーテンダーズ・リザーブ（本体が必要） / Bartender's Reserve": [
+      {
+        "date": "2026-12-22",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "クラシックセット（本体＋ビール＋ウィスキー） / Classic Set": [
+      {
+        "date": "2026-12-22",
+        "price": 3800,
+        "is_sale": false
       }
     ]
   },
@@ -515,6 +549,8 @@
     "15274757": "本体 / Base Kit",
     "15275254": "ビール追加パック（本体が必要）/ Beer Add-on",
     "15275255": "ウイスキー追加パック（本体が必要）/ Whiskey Add-on",
-    "15275256": "FULLSET"
+    "15275256": "FULLSET",
+    "15742001": "バーテンダーズ・リザーブ（本体が必要） / Bartender's Reserve",
+    "15742002": "クラシックセット（本体＋ビール＋ウィスキー） / Classic Set"
   }
 }

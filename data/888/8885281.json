@@ -308,7 +308,23 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "通常版": [
+      {
+        "date": "2026-12-22",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "無料版【2026フォトコン参加賞】": [
+      {
+        "date": "2026-12-22",
+        "price": 0,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "14848271": "通常版"
+  }
 }

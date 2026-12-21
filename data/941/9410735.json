@@ -17,6 +17,11 @@
         "date": "2026-12-20",
         "price": 1600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1600,
+        "is_sale": false
       }
     ],
     "[ルミナ] Lumina": [
@@ -34,6 +39,11 @@
         "date": "2026-12-20",
         "price": 1600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1600,
+        "is_sale": false
       }
     ],
     "[マヌカ] Manuka": [
@@ -49,6 +59,11 @@
       },
       {
         "date": "2026-12-20",
+        "price": 1600,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
         "price": 1600,
         "is_sale": false
       }
@@ -85,6 +100,11 @@
         "date": "2026-12-20",
         "price": 1600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1600,
+        "is_sale": false
       }
     ],
     "[海咲] Misaki": [
@@ -100,6 +120,11 @@
       },
       {
         "date": "2026-12-20",
+        "price": 1600,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
         "price": 1600,
         "is_sale": false
       }
@@ -119,6 +144,11 @@
         "date": "2026-12-20",
         "price": 1600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1600,
+        "is_sale": false
       }
     ],
     "[森羅] Shinra": [
@@ -134,6 +164,11 @@
       },
       {
         "date": "2026-12-20",
+        "price": 1600,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
         "price": 1600,
         "is_sale": false
       }
@@ -153,8 +188,30 @@
         "date": "2026-12-20",
         "price": 3300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 3300,
+        "is_sale": false
+      }
+    ],
+    "[マリシア] Marycia (Aポーズ対応)": [
+      {
+        "date": "2026-12-22",
+        "price": 1600,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15659187": "[ルミナ] Lumina",
+    "15659292": "[マヌカ] Manuka",
+    "15659293": "[マリシア] Marycia (Aポーズ対応)",
+    "15659294": "[まよ] Mayo",
+    "15659295": "[海咲] Misaki",
+    "15659296": "[しなの] Shinano",
+    "15659297": "[森羅] Shinra",
+    "15659298": "[フルパック] Full package",
+    "15673429": "[ラップウィング] Lapwing"
+  }
 }
