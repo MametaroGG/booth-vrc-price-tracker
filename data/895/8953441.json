@@ -282,6 +282,11 @@
         "date": "2026-12-20",
         "price": 1990,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1990,
+        "is_sale": false
       }
     ],
     "Pro": [
@@ -562,6 +567,11 @@
       },
       {
         "date": "2026-12-20",
+        "price": 6990,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
         "price": 6990,
         "is_sale": false
       }
@@ -846,6 +856,11 @@
         "date": "2026-12-20",
         "price": 5000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 5000,
+        "is_sale": false
       }
     ],
     "Tester Download (License Code Required)": [
@@ -1128,12 +1143,25 @@
         "date": "2026-12-20",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "Pro (Additional PC)": [
+      {
+        "date": "2026-12-22",
+        "price": 3490,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "14961211": "Basic",
     "14967585": "Pro",
-    "14970656": "Upgrade"
+    "14970656": "Upgrade",
+    "15741360": "Pro (Additional PC)"
   }
 }
