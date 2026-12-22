@@ -417,6 +417,11 @@
         "date": "2026-05-12",
         "price": 2000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 2000,
+        "is_sale": false
       }
     ],
     "Manuka": [
@@ -832,6 +837,11 @@
       },
       {
         "date": "2026-05-12",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
         "price": 1000,
         "is_sale": false
       }
@@ -1251,7 +1261,17 @@
         "date": "2026-05-12",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1000,
+        "is_sale": false
       }
     ]
+  },
+  "variation_keys": {
+    "11763484": "FullPack",
+    "12022646": "Manuka",
+    "12022647": "Selestia"
   }
 }

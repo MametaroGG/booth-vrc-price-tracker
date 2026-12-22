@@ -1027,6 +1027,11 @@
         "date": "2026-12-21",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1200,
+        "is_sale": false
       }
     ],
     "Full pack": [
@@ -1592,6 +1597,11 @@
       },
       {
         "date": "2026-12-21",
+        "price": 1600,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
         "price": 1600,
         "is_sale": false
       }
@@ -2161,12 +2171,25 @@
         "date": "2026-12-21",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "酒井シホ Autre": [
+      {
+        "date": "2026-12-22",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "11307481": "default",
     "14143462": "Full pack",
-    "14143463": "Alumy -アルミィ-"
+    "14143463": "Alumy -アルミィ-",
+    "15742722": "酒井シホ Autre"
   }
 }
