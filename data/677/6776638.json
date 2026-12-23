@@ -1032,10 +1032,55 @@
         "date": "2026-12-22",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Creator": [
+      {
+        "date": "2026-12-24",
+        "price": 1500,
+        "is_sale": false
+      }
+    ],
+    "Studio": [
+      {
+        "date": "2026-12-24",
+        "price": 5000,
+        "is_sale": false
+      }
+    ],
+    "アップグレード：Personal → Creator": [
+      {
+        "date": "2026-12-24",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "アップグレード：Creator → Studio": [
+      {
+        "date": "2026-12-24",
+        "price": 3500,
+        "is_sale": false
+      }
+    ],
+    "アップグレード：Personal → Studio": [
+      {
+        "date": "2026-12-24",
+        "price": 4500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "11398374": "default"
+    "11398374": "default",
+    "15755680": "Creator",
+    "15755681": "Studio",
+    "15755682": "アップグレード：Personal → Creator",
+    "15755683": "アップグレード：Creator → Studio",
+    "15755684": "アップグレード：Personal → Studio"
   }
 }
