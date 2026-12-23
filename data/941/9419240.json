@@ -22,6 +22,11 @@
         "date": "2026-12-22",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "ODI研究開発支援版（内容物は同一です）": [
@@ -44,8 +49,16 @@
         "date": "2026-12-22",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15671339": "M.E.L. 通常版",
+    "15671340": "ODI研究開発支援版（内容物は同一です）"
+  }
 }

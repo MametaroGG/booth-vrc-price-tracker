@@ -27,6 +27,11 @@
         "date": "2026-12-22",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "lilToon版 製品版": [
@@ -52,6 +57,11 @@
       },
       {
         "date": "2026-12-22",
+        "price": 200,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
         "price": 200,
         "is_sale": false
       }
@@ -81,6 +91,11 @@
         "date": "2026-12-22",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "Poiyomi版 製品版": [
@@ -106,6 +121,11 @@
       },
       {
         "date": "2026-12-22",
+        "price": 200,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
         "price": 200,
         "is_sale": false
       }
@@ -135,12 +155,19 @@
         "date": "2026-12-22",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15642849": "lilToon版 製品版",
     "15642851": "Poiyomi版 製品版",
-    "15642852": "lilToon・Poiyomi両方セット"
+    "15642852": "lilToon・Poiyomi両方セット",
+    "15753741": "Poiyomi版 製品版",
+    "15753742": "lilToon・Poiyomi両方セット"
   }
 }
