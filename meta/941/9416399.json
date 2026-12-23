@@ -1,6 +1,6 @@
 {
   "id": "9416399",
-  "name": "【VRChat】ゆらめき十彩オーラ｜10色切り替え・パワー解放で立ち昇る【MA対応】",
+  "name": "【VRChat】ゆらめき十彩オーラ｜10色の炎エフェクト・パワー解放ギミック【MA対応】",
   "shop": {
     "name": "Mugen Works",
     "subdomain": "kai-works",
@@ -17,14 +17,19 @@
     "https://booth.pximg.net/c/620x620/f3479164-7b00-4b32-9452-10f5d12314ab/i/9416399/f27aa1a4-1a28-44b8-8772-3faf60b0e823_base_resized.jpg"
   ],
   "tags": [
+    "魔法",
+    "光",
     "エフェクト",
+    "炎",
     "オーラ",
+    "ギミック",
     "パーティクル",
     "VRChat",
     "VRChat想定モデル",
     "オリジナル3Dモデル",
     "アバターギミック",
-    "MA対応"
+    "MA対応",
+    "ModularAvatar対応"
   ],
   "category": {
     "id": 217,
@@ -32,7 +37,11 @@
     "parent": "3Dモデル"
   },
   "likes": 3,
-  "refs": [],
+  "refs": [
+    "9405873",
+    "9409059",
+    "9409106"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -45,7 +54,11 @@
     {
       "date": "2026-12-23",
       "count": 3
+    },
+    {
+      "date": "2026-12-24",
+      "count": 3
     }
   ],
-  "fetched_at": "2026-12-23"
+  "fetched_at": "2026-12-24"
 }
