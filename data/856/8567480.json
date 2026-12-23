@@ -512,10 +512,31 @@
         "date": "2026-12-22",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1200,
+        "is_sale": false
+      }
+    ],
+    "Commercial License for Personal": [
+      {
+        "date": "2026-12-23",
+        "price": 1500,
+        "is_sale": false
+      }
+    ],
+    "Commercial License for Business": [
+      {
+        "date": "2026-12-23",
+        "price": 15000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14298439": "default"
+    "14298439": "default",
+    "15758847": "Commercial License for Personal",
+    "15758848": "Commercial License for Business"
   }
 }
