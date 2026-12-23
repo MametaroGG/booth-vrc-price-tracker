@@ -1,6 +1,6 @@
 {
   "id": "7927057",
-  "name": "【16アバター対応アイテクスチャ】FAINT STAR-EYE TEXTUR",
+  "name": "【18アバター対応アイテクスチャ】FAINT STAR-EYE TEXTUR",
   "shop": {
     "name": "VOIDSTQR",
     "subdomain": "voidstqr",
@@ -11,7 +11,9 @@
   "images": [
     "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/599e8add-dd05-4fae-ac97-f76cb593182e_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/a89711ae-bf73-47af-aa05-c3f43934116c_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/4b52cc89-9c1c-419f-8aa4-9c55bb421a9b_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/2c5db341-b168-4ed2-90a1-d7bc0a504d18_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/d6c6e9e2-a975-43bb-addd-849574c1ef9d_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/bcebea1a-7e0d-46a3-9a3f-80a38c8a1d04_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/10f1f487-79f2-4d9a-8be7-aeb3b1a8761a_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/d9c5f9d3-177c-4d22-a8b7-69b4ba78fea6/i/7927057/7180ef23-d725-4b98-9e9c-25d9608b5b78_base_resized.jpg",
@@ -67,7 +69,6 @@
     "kuuta texture",
     "シフォン対応",
     "Chiffon texture",
-    "Chiffon専用",
     "デルタフレア用",
     "ゾメちゃん  ゾメ専用",
     "デルタフレアちゃん",
@@ -76,12 +77,10 @@
     "Zome対応",
     "マリシア",
     "マリシア対応",
-    "マリシア専用",
     "Marycia対応",
     "マリシア瞳",
     "ミルティナ",
     "ミルティナ対応",
-    "Milltina専用",
     "Milltina eye",
     "milltina対応",
     "Milfy",
@@ -92,8 +91,6 @@
     "クマリ",
     "ラムネ(えも研)",
     "ramune対応",
-    "ramune texture",
-    "ramune eye texture",
     "ゾメちゃん ゾメ専用",
     "kumaly texture",
     "クマリ用",
@@ -108,10 +105,10 @@
     "Kumaly テクスチャ",
     "Kumaly アイテク",
     "Kumaly アイ",
+    "Mayo",
+    "まよ対応",
     "海咲",
     "Misaki eye",
-    "Miriam専用",
-    "ミリアム専用",
     "ミリアム3D",
     "Miriam3D",
     "ミリアム対応",
@@ -119,7 +116,6 @@
     "コマネ",
     "Komane",
     "Komane3D",
-    "コマネ専用",
     "コマネ対応",
     "輝夜対応",
     "輝夜専用",
@@ -128,16 +124,19 @@
     "Kaguya eye",
     "Kaguya eye texture",
     "Kaguya texture",
-    "輝夜アイテク",
-    "komane eye"
+    "komane eye",
+    "Squrel",
+    "スクロル"
   ],
   "category": {
     "id": 214,
     "name": "3Dテクスチャ",
     "parent": "3Dモデル"
   },
-  "likes": 94,
+  "likes": 96,
   "refs": [
+    "9065069",
+    "8122803",
     "8562330",
     "8503652",
     "8339077",
@@ -156,6 +155,8 @@
     "7699667"
   ],
   "base_refs": [
+    "9065069",
+    "8122803",
     "8562330",
     "8503652",
     "8339077",
@@ -385,7 +386,11 @@
     {
       "date": "2026-12-22",
       "count": 94
+    },
+    {
+      "date": "2026-12-23",
+      "count": 96
     }
   ],
-  "fetched_at": "2026-12-22"
+  "fetched_at": "2026-12-23"
 }
