@@ -1002,10 +1002,23 @@
         "date": "2026-12-23",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "Corporate Ver.(企業版)": [
+      {
+        "date": "2026-12-24",
+        "price": 900,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "7687085": "default"
+    "7687085": "default",
+    "15759483": "Corporate Ver.(企業版)"
   }
 }

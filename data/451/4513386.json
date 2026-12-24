@@ -1002,6 +1002,11 @@
         "date": "2026-12-23",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 400,
+        "is_sale": false
       }
     ],
     "Full body": [
@@ -2004,11 +2009,32 @@
         "date": "2026-12-23",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "Corporate Ver.(企業版) Hair": [
+      {
+        "date": "2026-12-24",
+        "price": 1200,
+        "is_sale": false
+      }
+    ],
+    "Corporate Ver.(企業版) Full body": [
+      {
+        "date": "2026-12-24",
+        "price": 2100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "7558950": "Hair",
-    "7559388": "Full body"
+    "7559388": "Full body",
+    "15759449": "Corporate Ver.(企業版) Hair",
+    "15759450": "Corporate Ver.(企業版) Full body"
   }
 }
