@@ -32,6 +32,11 @@
         "date": "2026-12-23",
         "price": 750,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 750,
+        "is_sale": false
       }
     ],
     "ワールド用 小物 - World Prop": [
@@ -64,11 +69,24 @@
         "date": "2026-12-23",
         "price": 250,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 250,
+        "is_sale": false
+      }
+    ],
+    "FULLSET": [
+      {
+        "date": "2026-12-24",
+        "price": 900,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15640928": "アバター用ギミック - Avatar Version",
-    "15642354": "ワールド用 小物 - World Prop"
+    "15642354": "ワールド用 小物 - World Prop",
+    "15776865": "FULLSET"
   }
 }

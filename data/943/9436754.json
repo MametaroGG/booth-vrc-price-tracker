@@ -12,6 +12,11 @@
         "date": "2026-12-23",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 900,
+        "is_sale": true
       }
     ],
     "しなの(Shinano)": [
@@ -24,6 +29,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "エク(Eku) / ミルフィ(Milfy)": [
@@ -36,6 +46,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "ライム(Lime) / シフォン(Chiffon) / ショコラ(Chocolat) / プラム(Plum) / ソルト(Salt)": [
@@ -48,6 +63,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "セレナ(Selena)": [
@@ -60,6 +80,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "ゆめか(Yumeka)": [
@@ -72,6 +97,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "イチゴ(Ichigo)": [
@@ -84,6 +114,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "ルルネ(Rurune) / 瑞希(Mizuki) / 輝夜(Kaguya)": [
@@ -96,6 +131,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "ねる(Neru)": [
@@ -108,6 +148,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "コロネ(Cornet) / クララ(Clara) / アズキ(Azuki)": [
@@ -120,6 +165,11 @@
         "date": "2026-12-23",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "利用規約": [
@@ -132,8 +182,32 @@
         "date": "2026-12-23",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-24",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "シアン(Cian) / 真冬(Mafuyu)": [
+      {
+        "date": "2026-12-24",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15728734": "フルセット(Full Set)",
+    "15729995": "しなの(Shinano)",
+    "15729996": "エク(Eku) / ミルフィ(Milfy)",
+    "15729997": "ライム(Lime) / シフォン(Chiffon) / ショコラ(Chocolat) / プラム(Plum) / ソルト(Salt)",
+    "15729998": "セレナ(Selena)",
+    "15729999": "ゆめか(Yumeka)",
+    "15730000": "イチゴ(Ichigo)",
+    "15730001": "ルルネ(Rurune) / 瑞希(Mizuki) / 輝夜(Kaguya)",
+    "15730002": "ねる(Neru)",
+    "15730003": "コロネ(Cornet) / クララ(Clara) / アズキ(Azuki)",
+    "15765634": "シアン(Cian) / 真冬(Mafuyu)"
+  }
 }
