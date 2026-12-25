@@ -1,6 +1,6 @@
 {
   "id": "7727203",
-  "name": "【無料】Minamo Chair（視点の高さを自動調整）",
+  "name": "【無料】Minamo Chair（視点を自動調整する Sit 判定）",
   "shop": {
     "name": "ちゅーちゅーギミック",
     "subdomain": "chu-chu-gimmicks",
@@ -37,12 +37,8 @@
     "name": "3D環境・ワールド",
     "parent": "3Dモデル"
   },
-  "likes": 2559,
-  "refs": [
-    "5813187",
-    "7928592",
-    "6813995"
-  ],
+  "likes": 2560,
+  "refs": [],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -291,7 +287,11 @@
     {
       "date": "2026-12-24",
       "count": 2559
+    },
+    {
+      "date": "2026-12-25",
+      "count": 2560
     }
   ],
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
 }
