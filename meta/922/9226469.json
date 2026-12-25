@@ -1,14 +1,15 @@
 {
   "id": "9226469",
-  "name": "GroupFix｜頂点グループの整理と、左右ミラー対応のボーン名。VRoid・Mixamo・MMD対応【Blenderアドオン】",
+  "name": "【頂点グループ整理・ボーン名変換】GroupFix｜空のグループを削除、左右ミラー対応の名前にリネーム【VRoid・Mixamo・MMD・Blenderアドオン】",
   "shop": {
     "name": "Meshwright",
     "subdomain": "zemia",
     "url": "https://zemia.booth.pm/"
   },
-  "image": "https://booth.pximg.net/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/79bee778-8129-4ec3-97f9-0eadd8ad2b69_base_resized.jpg",
-  "image_resized": "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/79bee778-8129-4ec3-97f9-0eadd8ad2b69_base_resized.jpg",
+  "image": "https://booth.pximg.net/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/fac550ba-5add-4688-ad44-b2abf4b794e9_base_resized.jpg",
+  "image_resized": "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/fac550ba-5add-4688-ad44-b2abf4b794e9_base_resized.jpg",
   "images": [
+    "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/fac550ba-5add-4688-ad44-b2abf4b794e9_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/79bee778-8129-4ec3-97f9-0eadd8ad2b69_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/f863f207-2e82-421e-8d58-c0a030cebf53_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/a89aad3a-e877-4ab8-86c9-bd8c9c2243cd_base_resized.jpg",
@@ -20,16 +21,24 @@
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9226469/2e55e9cc-1602-41fb-ad6a-5e1abd12a47d_base_resized.jpg"
   ],
   "tags": [
+    "ツール",
     "Blender",
     "ミラー",
     "MMD",
+    "アドオン",
+    "VRM",
     "VRChat",
     "リギング",
     "VRoid",
     "ウェイト",
+    "リネーム",
+    "アバター改変",
     "Mixamo",
     "Blenderアドオン",
-    "頂点グループ"
+    "改変ツール",
+    "頂点グループ",
+    "ボーン名変換",
+    "ボーンリネーム"
   ],
   "category": {
     "id": 215,
@@ -134,7 +143,11 @@
     {
       "date": "2026-12-24",
       "count": 2
+    },
+    {
+      "date": "2026-12-25",
+      "count": 2
     }
   ],
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
 }
