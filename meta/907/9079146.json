@@ -1,6 +1,6 @@
 {
   "id": "9079146",
-  "name": "【VRChat標準顔トラ・パーフェクトシンク対応】FaceKeys 4.0｜表情シェイプキー自動生成【フェリス・ゆめか・RadDollV3で動作確認】",
+  "name": "【VRChat標準顔トラ・フェイストラッキング対応】FaceKeys｜表情シェイプキー自動生成・パーフェクトシンク【Blenderアドオン】",
   "shop": {
     "name": "Meshwright",
     "subdomain": "zemia",
@@ -10,6 +10,8 @@
   "image_resized": "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9079146/499d2fba-8d57-4d69-83d3-34b31bd6a14c_base_resized.jpg",
   "images": [
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9079146/499d2fba-8d57-4d69-83d3-34b31bd6a14c_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9079146/7de01165-72da-4cd8-965e-ed1a1f90f2b7_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9079146/8f726b72-e4ad-4a5b-994c-1385c4aea7d6_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9079146/f153c685-7c61-4e4e-a69a-d013c7d2d120_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9079146/300439c2-3bfe-4d42-9fe5-379508477847_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/95e14f20-636b-4a8d-943e-d4bd67569d8e/i/9079146/fbaad900-ce02-430f-a7ff-7803cd11fb5e_base_resized.jpg",
@@ -32,9 +34,11 @@
     "Blender",
     "商用利用可",
     "アドオン",
+    "表情",
     "フェリス",
     "ARKit",
     "VTuber",
+    "無料版あり",
     "VRM",
     "VRChat",
     "VRoid",
@@ -56,7 +60,9 @@
     "メディア掲載OK",
     "顔改変",
     "UnifiedExpressions",
-    "ビセーム"
+    "ビセーム",
+    "ネイティブフェイストラッキング",
+    "SelfieExpression"
   ],
   "category": {
     "id": 215,
@@ -285,7 +291,11 @@
     {
       "date": "2026-12-24",
       "count": 69
+    },
+    {
+      "date": "2026-12-25",
+      "count": 69
     }
   ],
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
 }
