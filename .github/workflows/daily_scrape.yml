@@ -225,7 +225,7 @@ jobs:
           import hashlib, importlib.util, json, os, pathlib, re, shutil, subprocess, sys
           root = pathlib.Path('.github/boopa').resolve(strict=True)
           manifest = root / 'DEPLOYMENT-CODE-INVENTORY.json'
-          if manifest.is_symlink() or hashlib.sha256(manifest.read_bytes()).hexdigest() != '3d58256cd6ec3e98d6d0af48ca0a3bc7e1d214364c32899a381f6dfbf1772024':
+          if manifest.is_symlink() or hashlib.sha256(manifest.read_bytes()).hexdigest() != '3097a1e878edfee718e8013afc066e99ad029ed15417bcaa0e7b6617c6b179fa':
               raise SystemExit('Deployment inventory differs; stop')
           for name, entry in json.loads(manifest.read_bytes())['files'].items():
               path = root / name
