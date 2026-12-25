@@ -404,6 +404,11 @@
         "date": "2026-05-31",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-25",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "fullpack(今後増えます。対応予定アバターは商品紹介文にあります。)": [
@@ -794,6 +799,11 @@
       },
       {
         "date": "2026-05-31",
+        "price": 800,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-25",
         "price": 800,
         "is_sale": false
       }
@@ -1188,12 +1198,57 @@
         "date": "2026-05-31",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-25",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "【Hanka】": [
+      {
+        "date": "2026-12-25",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "【Rei】": [
+      {
+        "date": "2026-12-25",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "【Shinra】": [
+      {
+        "date": "2026-12-25",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "【Komano】": [
+      {
+        "date": "2026-12-25",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "【Alué】": [
+      {
+        "date": "2026-12-25",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "13282810": "【Minase】",
     "13282844": "❥支援boost(EyeTexture fullpack+1type postprocess)",
-    "13295412": "fullpack(今後増えます。対応予定アバターは商品紹介文にあります。)"
+    "13295412": "fullpack(今後増えます。対応予定アバターは商品紹介文にあります。)",
+    "15792412": "【Hanka】",
+    "15792413": "【Rei】",
+    "15792414": "【Shinra】",
+    "15792415": "【Komano】",
+    "15792416": "【Alué】"
   }
 }
