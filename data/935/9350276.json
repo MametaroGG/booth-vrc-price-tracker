@@ -7,11 +7,21 @@
         "date": "2026-12-24",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 1500,
+        "is_sale": false
       }
     ],
     "瑞希": [
       {
         "date": "2026-12-24",
+        "price": 500,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
         "price": 500,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-24",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "真央": [
       {
         "date": "2026-12-24",
+        "price": 500,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
         "price": 500,
         "is_sale": false
       }
@@ -35,11 +55,21 @@
         "date": "2026-12-24",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "トネール": [
       {
         "date": "2026-12-24",
+        "price": 500,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
         "price": 500,
         "is_sale": false
       }
@@ -49,6 +79,11 @@
         "date": "2026-12-24",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "ハオラン": [
@@ -56,8 +91,22 @@
         "date": "2026-12-24",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15571758": "瑞希",
+    "15572240": "フルセット",
+    "15572241": "ルルネ",
+    "15572242": "真央",
+    "15572243": "輝夜",
+    "15572244": "トネール",
+    "15572245": "ハオラン",
+    "15572246": "RadDollV3"
+  }
 }

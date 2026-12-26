@@ -342,10 +342,23 @@
         "date": "2026-12-25",
         "price": 999,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 999,
+        "is_sale": false
+      }
+    ],
+    "+Corporate license": [
+      {
+        "date": "2026-12-26",
+        "price": 2999,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14735887": "default"
+    "14735887": "default",
+    "15809747": "+Corporate license"
   }
 }

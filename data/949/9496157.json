@@ -8,7 +8,23 @@
         "price": 0,
         "is_sale": true
       }
+    ],
+    "通常ver": [
+      {
+        "date": "2026-12-26",
+        "price": 400,
+        "is_sale": false
+      }
+    ],
+    "見た目確認用": [
+      {
+        "date": "2026-12-26",
+        "price": 0,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15780179": "通常ver"
+  }
 }

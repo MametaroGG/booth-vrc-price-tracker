@@ -87,6 +87,11 @@
         "date": "2026-12-24",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "Built-in 法人・チーム版 / Commercial & Team (Up to 5 Seats)": [
@@ -174,11 +179,48 @@
         "date": "2026-12-24",
         "price": 3000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 3000,
+        "is_sale": false
+      }
+    ],
+    "URP 個人版 / Personal (1 Seat)": [
+      {
+        "date": "2026-12-26",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "URP 法人・チーム版 / Commercial & Team (Up to 5 Seats)": [
+      {
+        "date": "2026-12-26",
+        "price": 3000,
+        "is_sale": false
+      }
+    ],
+    "HDRP 個人版 / Personal (1 Seat)": [
+      {
+        "date": "2026-12-26",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "HDRP 法人・チーム版 / Commercial & Team (Up to 5 Seats)": [
+      {
+        "date": "2026-12-26",
+        "price": 3000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15233034": "Built-in 個人版 / Personal (1 Seat)",
-    "15437719": "Built-in 法人・チーム版 / Commercial & Team (Up to 5 Seats)"
+    "15437719": "Built-in 法人・チーム版 / Commercial & Team (Up to 5 Seats)",
+    "15802402": "URP 個人版 / Personal (1 Seat)",
+    "15802403": "URP 法人・チーム版 / Commercial & Team (Up to 5 Seats)",
+    "15802404": "HDRP 個人版 / Personal (1 Seat)",
+    "15802405": "HDRP 法人・チーム版 / Commercial & Team (Up to 5 Seats)"
   }
 }

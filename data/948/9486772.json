@@ -7,6 +7,11 @@
         "date": "2026-12-24",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "ODI研究開発支援版「OVERDRIVE」（追加機能・限定演出付き）": [
@@ -14,8 +19,16 @@
         "date": "2026-12-24",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15766137": "P.I.N. 通常版",
+    "15766309": "ODI研究開発支援版「OVERDRIVE」（追加機能・限定演出付き）"
+  }
 }

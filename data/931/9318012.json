@@ -17,10 +17,31 @@
         "date": "2026-12-24",
         "price": 100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 100,
+        "is_sale": false
+      }
+    ],
+    "モミジ": [
+      {
+        "date": "2026-12-26",
+        "price": 100,
+        "is_sale": false
+      }
+    ],
+    "Alue": [
+      {
+        "date": "2026-12-26",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15525908": "default"
+    "15525908": "default",
+    "15804842": "モミジ",
+    "15804843": "Alue"
   }
 }

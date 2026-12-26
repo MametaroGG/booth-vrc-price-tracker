@@ -12,6 +12,11 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 450,
+        "is_sale": false
       }
     ],
     "耳": [
@@ -23,6 +28,11 @@
       {
         "date": "2026-12-24",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 250,
         "is_sale": false
       }
     ],
@@ -36,8 +46,17 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 550,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15741500": "尻尾（カール＋ふさふさ＋スリム）",
+    "15741545": "耳",
+    "15741546": "耳＋尻尾セット"
+  }
 }

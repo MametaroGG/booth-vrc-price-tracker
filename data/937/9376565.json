@@ -7,11 +7,21 @@
         "date": "2026-12-24",
         "price": 5000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 5000,
+        "is_sale": false
       }
     ],
     "通常版 -Nomal-": [
       {
         "date": "2026-12-24",
+        "price": 6500,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
         "price": 6500,
         "is_sale": false
       }
@@ -21,8 +31,17 @@
         "date": "2026-12-24",
         "price": 7000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 7000,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15608130": "通常版 -Nomal-",
+    "15757438": "～2026/12/31 初回セール価格 -Launch sale price-",
+    "15757439": "おひねり込み（※中身は同じです） -supportpack-"
+  }
 }

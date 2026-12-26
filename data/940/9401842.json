@@ -32,10 +32,23 @@
         "date": "2026-12-24",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
+        "is_sale": true
+      }
+    ],
+    "通常価格": [
+      {
+        "date": "2026-12-26",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15662626": "default"
+    "15662626": "default",
+    "15801216": "通常価格"
   }
 }

@@ -7,12 +7,22 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 1200,
+        "is_sale": false
       }
     ],
     "Siu Siu (シウシウ)": [
       {
         "date": "2026-12-24",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
         "is_sale": false
       }
     ],
@@ -21,12 +31,22 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "愛莉 (Airi)": [
       {
         "date": "2026-12-24",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
         "is_sale": false
       }
     ],
@@ -35,12 +55,22 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "しなの (Shinano)": [
       {
         "date": "2026-12-24",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
         "is_sale": false
       }
     ],
@@ -49,12 +79,22 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "Chocolat (ショコラ)": [
       {
         "date": "2026-12-24",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
         "is_sale": false
       }
     ],
@@ -63,6 +103,11 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
+        "is_sale": false
       }
     ],
     "瑞希 (Mizuki)": [
@@ -70,8 +115,24 @@
         "date": "2026-12-24",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 600,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15785089": "full set フルセット",
+    "15785909": "Siu Siu (シウシウ)",
+    "15785910": "Miltina ミルティナ",
+    "15785911": "愛莉 (Airi)",
+    "15785912": "ミルフィ (Milfy)",
+    "15785913": "しなの (Shinano)",
+    "15785914": "しお (Sio)",
+    "15785915": "Chocolat (ショコラ)",
+    "15785916": "萌 (Moe)",
+    "15785917": "瑞希 (Mizuki)"
+  }
 }
