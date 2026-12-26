@@ -542,6 +542,11 @@
         "date": "2026-12-25",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-26",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "ショコラ Chocolat用": [
@@ -1085,10 +1090,58 @@
         "price": 300,
         "is_sale": false
       }
+    ],
+    "ミルフィ・エク Milfy/Eku用": [
+      {
+        "date": "2026-12-26",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "ショコラ・プラム Chocolat/Plum用": [
+      {
+        "date": "2026-12-26",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "マヌカ Manuka用": [
+      {
+        "date": "2026-12-26",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "サフィー Sapphy用": [
+      {
+        "date": "2026-12-26",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "ミレド Miredo用": [
+      {
+        "date": "2026-12-26",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "ぷまちゃん Pmma用": [
+      {
+        "date": "2026-12-26",
+        "price": 200,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
     "14230142": "ショコラ Chocolat用",
-    "14230279": "ミルフィ Milfy用"
+    "14230279": "ミルフィ Milfy用",
+    "15801660": "ミルフィ・エク Milfy/Eku用",
+    "15801661": "ショコラ・プラム Chocolat/Plum用",
+    "15801662": "マヌカ Manuka用",
+    "15801663": "サフィー Sapphy用",
+    "15801664": "ミレド Miredo用",
+    "15801665": "ぷまちゃん Pmma用"
   }
 }
