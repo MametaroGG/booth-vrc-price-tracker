@@ -12,6 +12,11 @@
         "date": "2026-12-26",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 400,
+        "is_sale": false
       }
     ],
     "杏藤-Ando": [
@@ -23,6 +28,11 @@
       {
         "date": "2026-12-26",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 400,
         "is_sale": false
       }
     ],
@@ -36,6 +46,11 @@
         "date": "2026-12-26",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 400,
+        "is_sale": false
       }
     ],
     "クマリ-Kumaly": [
@@ -47,6 +62,11 @@
       {
         "date": "2026-12-26",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 400,
         "is_sale": false
       }
     ],
@@ -60,8 +80,27 @@
         "date": "2026-12-26",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 400,
+        "is_sale": false
+      }
+    ],
+    "フルセット-Full Set": [
+      {
+        "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15774840": "イチゴ-Ichigo",
+    "15775156": "くうた-Kuuta",
+    "15775157": "杏藤-Ando",
+    "15775158": "しお-Sio",
+    "15775159": "クマリ-Kumaly",
+    "15811425": "フルセット-Full Set"
+  }
 }

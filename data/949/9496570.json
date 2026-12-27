@@ -12,6 +12,11 @@
         "date": "2026-12-26",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 1500,
+        "is_sale": false
       }
     ],
     "【準備中】VRChat対応版": [
@@ -25,9 +30,25 @@
         "price": 0,
         "is_sale": false
       }
+    ],
+    "VRChat対応版": [
+      {
+        "date": "2026-12-27",
+        "price": 2500,
+        "is_sale": false
+      }
+    ],
+    "VRM/VRChat同梱版": [
+      {
+        "date": "2026-12-27",
+        "price": 3500,
+        "is_sale": false
+      }
     ]
   },
   "variation_keys": {
-    "15780684": "VRM版"
+    "15780684": "VRM版",
+    "15780895": "VRChat対応版",
+    "15819234": "VRM/VRChat同梱版"
   }
 }

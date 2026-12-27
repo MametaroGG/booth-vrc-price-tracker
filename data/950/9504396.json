@@ -7,10 +7,23 @@
         "date": "2026-12-26",
         "price": 200,
         "is_sale": true
+      },
+      {
+        "date": "2026-12-27",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "通常版": [
+      {
+        "date": "2026-12-27",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15792262": "default"
+    "15792262": "default",
+    "15827719": "通常版"
   }
 }

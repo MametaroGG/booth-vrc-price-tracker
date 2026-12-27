@@ -12,10 +12,23 @@
         "date": "2026-12-24",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "デルタフレア用": [
+      {
+        "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15721143": "default"
+    "15721143": "default",
+    "15815529": "デルタフレア用"
   }
 }

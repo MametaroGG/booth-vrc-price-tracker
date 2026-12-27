@@ -111,10 +111,23 @@
         "date": "2026-12-26",
         "price": 200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "通常版 / Standard Edition": [
+      {
+        "date": "2026-12-27",
+        "price": 200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
+    "15552661": "通常版 / Standard Edition",
     "15600760": "応援版 / Support Edition（同じ内容 / Same Content）"
   }
 }

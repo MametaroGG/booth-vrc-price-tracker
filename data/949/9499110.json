@@ -12,10 +12,23 @@
         "date": "2026-12-26",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "支援版（内容は同じ）": [
+      {
+        "date": "2026-12-27",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15784113": "default"
+    "15784113": "default",
+    "15834318": "支援版（内容は同じ）"
   }
 }

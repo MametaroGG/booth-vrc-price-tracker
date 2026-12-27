@@ -17,6 +17,11 @@
         "date": "2026-12-26",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "Salt Makeup & Eyes set (+ OMAKE)": [
@@ -32,6 +37,11 @@
       },
       {
         "date": "2026-12-26",
+        "price": 450,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
         "price": 450,
         "is_sale": false
       }
@@ -51,6 +61,11 @@
         "date": "2026-12-26",
         "price": 350,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 350,
+        "is_sale": false
       }
     ],
     "Salt Eyes Only": [
@@ -68,6 +83,11 @@
         "date": "2026-12-26",
         "price": 100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 0,
+        "is_sale": true
       }
     ],
     "Rusk Makeup & Eyes set (+ OMAKE)": [
@@ -83,6 +103,11 @@
       },
       {
         "date": "2026-12-26",
+        "price": 450,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
         "price": 450,
         "is_sale": false
       }
@@ -102,6 +127,11 @@
         "date": "2026-12-26",
         "price": 350,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 350,
+        "is_sale": false
       }
     ],
     "Rusk Eyes Only": [
@@ -119,8 +149,19 @@
         "date": "2026-12-26",
         "price": 100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 0,
+        "is_sale": true
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15748841": "💙Full Pack💙",
+    "15749084": "Salt Makeup & Eyes set (+ OMAKE)",
+    "15749085": "Salt Makeup Only",
+    "15749087": "Rusk Makeup & Eyes set (+ OMAKE)",
+    "15749088": "Rusk Makeup Only"
+  }
 }

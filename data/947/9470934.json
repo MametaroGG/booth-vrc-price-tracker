@@ -18,7 +18,40 @@
         "price": 0,
         "is_sale": true
       }
+    ],
+    "フルセット(おまけ)": [
+      {
+        "date": "2026-12-27",
+        "price": 750,
+        "is_sale": false
+      }
+    ],
+    "Pattern": [
+      {
+        "date": "2026-12-27",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Pottery": [
+      {
+        "date": "2026-12-27",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "Wood": [
+      {
+        "date": "2026-12-27",
+        "price": 500,
+        "is_sale": false
+      }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15743568": "Pattern",
+    "15825446": "フルセット(おまけ)",
+    "15825447": "Pottery",
+    "15825448": "Wood"
+  }
 }

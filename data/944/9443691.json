@@ -27,6 +27,11 @@
         "date": "2026-12-26",
         "price": 3500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 1750,
+        "is_sale": true
       }
     ],
     "Shinano": [
@@ -54,6 +59,11 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ],
     "Fyuett": [
@@ -81,6 +91,11 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ],
     "Milfy": [
@@ -108,6 +123,11 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ],
     "Manuka": [
@@ -135,6 +155,11 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ],
     "Kipfel": [
@@ -162,6 +187,11 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ],
     "Ellel": [
@@ -189,6 +219,11 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ],
     "Miredo": [
@@ -216,6 +251,11 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ],
     "Chocolat": [
@@ -228,8 +268,23 @@
         "date": "2026-12-26",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 600,
+        "is_sale": true
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15705618": "Full Pack",
+    "15710615": "Shinano",
+    "15710616": "Fyuett",
+    "15710617": "Milfy",
+    "15710618": "Kipfel",
+    "15710619": "Ellel",
+    "15710620": "Miredo",
+    "15710679": "Manuka",
+    "15780389": "Chocolat"
+  }
 }

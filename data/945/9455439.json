@@ -22,6 +22,11 @@
         "date": "2026-12-26",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "支援枠 ¥1,000": [
@@ -42,6 +47,11 @@
       },
       {
         "date": "2026-12-26",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
       }
@@ -66,6 +76,11 @@
         "date": "2026-12-26",
         "price": 2000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 2000,
+        "is_sale": false
       }
     ],
     "支援枠 ¥5,000": [
@@ -87,6 +102,18 @@
       {
         "date": "2026-12-26",
         "price": 5000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-27",
+        "price": 5000,
+        "is_sale": false
+      }
+    ],
+    "旧版": [
+      {
+        "date": "2026-12-27",
+        "price": 0,
         "is_sale": false
       }
     ]
