@@ -35,7 +35,10 @@
     "3D衣装",
     "lilToon",
     "Modular Avatar",
-    "マヌカ"
+    "マヌカ",
+    "マヌカ対応",
+    "マヌカ用",
+    "マヌカ専用"
   ],
   "category": {
     "id": 209,
@@ -43,7 +46,9 @@
     "parent": "3Dモデル"
   },
   "likes": 11,
-  "refs": [],
+  "refs": [
+    "9042297"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -220,7 +225,11 @@
     {
       "date": "2026-12-26",
       "count": 11
+    },
+    {
+      "date": "2026-12-27",
+      "count": 11
     }
   ],
-  "fetched_at": "2026-12-26"
+  "fetched_at": "2026-12-27"
 }
