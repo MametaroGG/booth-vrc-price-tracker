@@ -1,6 +1,6 @@
 {
   "id": "8477788",
-  "name": "VRChatアップロード前チェッカー VRC PreCheck｜テクスチャ地雷診断（巨大画像・NPOT・重複読み込み）＋シェーダー地雷診断＋色そろえ＋地雷18種を診断・8種を一括安全修正・軽量化ランク判定（Blenderアドオン）",
+  "name": "VRChat アップロード前チェック Blenderアドオン｜総合ランク判定・巨大テクスチャ・スケール未適用など18種を診断、8種を一括修正 VRC PreCheck",
   "shop": {
     "name": "幸せツール販売所",
     "subdomain": "shiawasetool553",
@@ -16,10 +16,10 @@
     "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/ca147f0c-5b74-4607-8984-1f0dade32788_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/c0a5fcea-2663-460b-a2da-5e5a726c8ecb_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/dac3e6de-bc44-495d-851e-0897f907653a_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/5a967dff-9573-44c4-ab2a-f2652a2ae453_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/fb6a92c9-08e3-44cf-968c-00c778473750_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/af9c198a-afa6-4376-b13a-9c8a98df2602_base_resized.jpg",
-    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/ff1e8af5-fbb6-4c7a-9276-51bb88dcd1ba_base_resized.jpg"
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/3f4cc270-44d1-4e88-9ee2-46fababccc91_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/c529b1f1-07ba-4980-ad9c-6f65ca270732_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/1f3b3eb8-86ff-4c5c-a7a5-190e774440a2_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/69f5b616-8830-4c11-82f4-0c99425e0237/i/8477788/dee03005-d5d7-4000-a660-ac3273bf2db4_base_resized.jpg"
   ],
   "tags": [
     "Blender",
@@ -39,7 +39,12 @@
     "parent": "ソフトウェア・ハードウェア"
   },
   "likes": 10,
-  "refs": [],
+  "refs": [
+    "8494069",
+    "8494269",
+    "8509264",
+    "8468201"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -248,7 +253,11 @@
     {
       "date": "2026-12-26",
       "count": 10
+    },
+    {
+      "date": "2026-12-27",
+      "count": 10
     }
   ],
-  "fetched_at": "2026-12-26"
+  "fetched_at": "2026-12-27"
 }

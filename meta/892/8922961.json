@@ -1,6 +1,6 @@
 {
   "id": "8922961",
-  "name": "【VRChat想定】花蔓の角（ツノ）｜Modular Avatar 対応",
+  "name": "【VRChat想定】花蔓の角（ツノ）｜マヌカ・シャペル対応｜Modular Avatar 対応",
   "shop": {
     "name": "Walkaround",
     "subdomain": "walkaround",
@@ -24,7 +24,12 @@
     "VRChat",
     "lilToon",
     "Modular Avatar",
-    "マヌカ"
+    "マヌカ",
+    "マヌカ対応",
+    "マヌカ用",
+    "Shapell",
+    "シャペル",
+    "シャペル対応"
   ],
   "category": {
     "id": 217,
@@ -32,7 +37,10 @@
     "parent": "3Dモデル"
   },
   "likes": 10,
-  "refs": [],
+  "refs": [
+    "8953452",
+    "9178658"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -213,7 +221,11 @@
     {
       "date": "2026-12-26",
       "count": 10
+    },
+    {
+      "date": "2026-12-27",
+      "count": 10
     }
   ],
-  "fetched_at": "2026-12-26"
+  "fetched_at": "2026-12-27"
 }
