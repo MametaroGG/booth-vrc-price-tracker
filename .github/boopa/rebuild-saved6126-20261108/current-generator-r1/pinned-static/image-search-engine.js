@@ -29,7 +29,7 @@ function imageResultCard(x, saved, detailUrl){
 }
 
 const imageResultMetadata=new Map(), imageResultPending=new Map();
-const IMAGE_ITEM_BASE='https://mametarogg.github.io/booth-vrc-price-tracker/';
+const IMAGE_ITEM_BASE='https://mametaro.link/booth-vrc-price-tracker/';
 const IMAGE_INFO_TEXT={
  ja:['商品情報を読み込み中…','商品情報を取得できませんでした','再試行'],
  en:['Loading product details…','Product details unavailable','Retry'],

@@ -241,12 +241,12 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta property="og:site_name" content="BoopaDB">
 <meta property="og:title" content="BoopaDB — BOOTHのVRChat向け価格データベース（プロトタイプ）">
 <meta property="og:description" content="BOOTHのVRChat向け商品の価格推移・セール・値下げを追えるデータベース">
-<meta property="og:url" content="https://mametarogg.github.io/boopadb/">
-<meta property="og:image" content="https://mametarogg.github.io/boopadb/ogp-16x9.png">
+<meta property="og:url" content="https://boopadb.com/">
+<meta property="og:image" content="https://boopadb.com/ogp-16x9.png">
 <meta property="og:image:width" content="1920">
 <meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mametarogg.github.io/boopadb/ogp-16x9.png">
+<meta name="twitter:image" content="https://boopadb.com/ogp-16x9.png">
 <link rel="icon" href="favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" href="favicon-192.png?v=3" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -2321,7 +2321,7 @@ function recordFromItem(d){
     pct: base > cur ? Math.round((1 - cur / base) * 100) : 0, at_lowest: allLow,
     sale: !!s[s.length - 1].is_sale, spark, variations: thinVarsJS(d)};
 }
-const DATA_BASE = "https://mametarogg.github.io/booth-vrc-price-tracker/data/";
+const DATA_BASE = "https://mametaro.link/booth-vrc-price-tracker/data/";
 async function fetchItemRecord(id){
   id = String(id);
   if (hiddenItem(id)) return null;
@@ -2346,7 +2346,7 @@ async function fetchItemRecord(id){
   }
   return rec;
 }
-const META_BASE = "https://mametarogg.github.io/booth-vrc-price-tracker/meta/";
+const META_BASE = "https://mametaro.link/booth-vrc-price-tracker/meta/";
 // Image-only correction; not a refresh of prices, names, variants or availability.
 // Source: https://booth.pm/ja/items/5846349; verified 2026-10-30T14:12:49Z.
 // JPEG SHA256: 642d34b389c4cbef6105d5f2a750fb69f723cf35e5cad2b33cc32692b401da10

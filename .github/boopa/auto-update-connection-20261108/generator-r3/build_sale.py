@@ -19,12 +19,12 @@ SALE_TEMPLATE = r"""<!DOCTYPE html>
 <meta property="og:site_name" content="BoopaDB">
 <meta property="og:title" content="セール中の商品 | BoopaDB">
 <meta property="og:description" content="BOOTHのVRChat向け商品の価格推移・セール・値下げを追えるデータベース">
-<meta property="og:url" content="https://mametarogg.github.io/boopadb/sale.html">
-<meta property="og:image" content="https://mametarogg.github.io/boopadb/ogp-16x9.png">
+<meta property="og:url" content="https://boopadb.com/sale.html">
+<meta property="og:image" content="https://boopadb.com/ogp-16x9.png">
 <meta property="og:image:width" content="1920">
 <meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mametarogg.github.io/boopadb/ogp-16x9.png">
+<meta name="twitter:image" content="https://boopadb.com/ogp-16x9.png">
 <link rel="icon" href="favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" href="favicon-192.png?v=3" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -288,7 +288,7 @@ async function loadFull(){
 
 const PH_ICON = '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M3 16l5-4 4 3 3-2 6 4"/></svg>';
 function imgPh(el, cls){ var s = document.createElement('span'); s.className = cls; s.innerHTML = PH_ICON; el.replaceWith(s); }
-const META_BASE = "https://mametarogg.github.io/booth-vrc-price-tracker/meta/";
+const META_BASE = "https://mametaro.link/booth-vrc-price-tracker/meta/";
 const _metaCache = new Map();
 function fetchMeta(id){ id = String(id); if (hiddenItem(id)) return Promise.resolve(null); if (!_metaCache.has(id)) _metaCache.set(id, fetch(META_BASE + id.slice(0, 3) + "/" + id + ".json").then(r => r.ok ? r.json() : null).catch(() => null).then(meta => acceptVisibilityMeta(id, meta))); return _metaCache.get(id); }
 async function fillImgs(){
