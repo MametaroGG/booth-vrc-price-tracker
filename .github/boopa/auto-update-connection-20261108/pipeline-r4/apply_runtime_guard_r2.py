@@ -120,7 +120,11 @@ def run(base,base_pin,prior,prior_pin,dest):
     blobs['catalog-cache.js']=cache;cache_version=sha(cache)[:16]
     engine=blobs['image-search-engine.js'].decode()
     engine=replace(engine,'function initImageLens(){\n','function initImageLens(){\nwindow.addEventListener("boopa:visibility",()=>{ lvRefreshCatalog(); });\n')
-    need(engine.encode()==old_blobs['image-search-engine.js'],'Rebuilt image runtime differs from exact prior guarded engine')
+    prior_engine=old_blobs['image-search-engine.js'].decode()
+    need(engine.count('https://mametaro.link/booth-vrc-price-tracker/')==1 and 'mametarogg.github.io' not in engine,'Image runtime domain migration mismatch')
+    need(prior_engine.count('https://mametarogg.github.io/booth-vrc-price-tracker/') in (0,1),'Prior image runtime domain mismatch')
+    prior_engine=prior_engine.replace('https://mametarogg.github.io/booth-vrc-price-tracker/','https://mametaro.link/booth-vrc-price-tracker/')
+    need(engine==prior_engine,'Rebuilt image runtime differs from exact prior guarded engine')
     blobs['image-search-engine.js']=engine.encode();engine_version=sha(blobs['image-search-engine.js'])
     pages=[];replacements={}
     for name,raw in list(blobs.items()):
