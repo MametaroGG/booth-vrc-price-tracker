@@ -1,0 +1,168 @@
+name: BoopaDB Build Only
+
+# Maintenance route: generate a BoopaDB candidate from an existing saved
+# collection receipt (no scrape). Inputs come from a previous Daily Scrape
+# run whose scrape job uploaded boopadb-collector-<run>-<attempt>.
+on:
+  workflow_dispatch:
+    inputs:
+      saved_commit:
+        description: Saved collection commit SHA (40 hex)
+        required: true
+        type: string
+      artifact_id:
+        description: Collector receipt artifact ID
+        required: true
+        type: string
+      artifact_digest:
+        description: Collector receipt artifact SHA-256 digest
+        required: true
+        type: string
+
+concurrency:
+  group: scrape-group
+  cancel-in-progress: false
+
+jobs:
+  boopadb_handoff:
+    name: Verify and generate BoopaDB candidate (publication off)
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Checkout pinned workflow code
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.workflow_sha }}
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            .github/boopa
+            .github/workflows
+      - name: Acquire, generate and validate privately on runner
+        id: generate_candidate
+        timeout-minutes: 70
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BOOPA_SCRAPE_RESULT: success
+          BOOPA_SAVED_COMMIT: ${{ inputs.saved_commit }}
+          BOOPA_ARTIFACT_ID: ${{ inputs.artifact_id }}
+          BOOPA_ARTIFACT_DIGEST: ${{ inputs.artifact_digest }}
+        run: |
+          python3 -I - <<'PY_BOOT'
+          import hashlib, importlib.util, json, os, pathlib, re, shutil, subprocess, sys
+          root = pathlib.Path('.github/boopa').resolve(strict=True)
+          manifest = root / 'DEPLOYMENT-CODE-INVENTORY.json'
+          if manifest.is_symlink() or hashlib.sha256(manifest.read_bytes()).hexdigest() != 'b72ca458b694a04343f58bc38e82350d39e34f4484d5a3c4955a6b665b0bb374':
+              raise SystemExit('Deployment inventory differs; stop')
+          for name, entry in json.loads(manifest.read_bytes())['files'].items():
+              path = root / name
+              if path.is_symlink() or not path.resolve().is_relative_to(root) or not path.is_file():
+                  raise SystemExit('Invalid deployment member; stop')
+              raw = path.read_bytes()
+              if len(raw) != entry['bytes'] or hashlib.sha256(raw).hexdigest() != entry['sha256']:
+                  raise SystemExit('Deployment code differs; stop')
+          recovery_root = root / 'capacity-recovery-r2'
+          recovery_manifest = recovery_root / 'CODE-INVENTORY.json'
+          if recovery_manifest.is_symlink() or hashlib.sha256(recovery_manifest.read_bytes()).hexdigest() != 'eddff02a56eb875b8dcdfc71f734fb4a187c45731d442a4cd383244f0b84b2d8':
+              raise SystemExit('Recovery code inventory differs; stop')
+          for name, entry in json.loads(recovery_manifest.read_bytes())['files'].items():
+              path = recovery_root / name
+              if path.is_symlink() or not path.resolve().is_relative_to(recovery_root) or not path.is_file():
+                  raise SystemExit('Invalid recovery code member; stop')
+              raw = path.read_bytes()
+              if len(raw) != entry['bytes'] or hashlib.sha256(raw).hexdigest() != entry['sha256']:
+                  raise SystemExit('Recovery code differs; stop')
+          temp = pathlib.Path(os.environ['RUNNER_TEMP']).resolve(strict=True)
+          available = shutil.disk_usage(temp).free
+          print(json.dumps({'capacity_free_bytes': available, 'capacity_required_free_bytes': 20 * 1024**3}), flush=True)
+          if available < 20 * 1024**3:
+              names = ('GITHUB_ACTIONS','RUNNER_ENVIRONMENT','RUNNER_OS','GITHUB_REPOSITORY','ImageOS','ImageVersion','RUNNER_TEMP','GITHUB_WORKSPACE')
+              subprocess.run(['sudo','env',*[name+'='+os.environ[name] for name in names],sys.executable,'-I',str(recovery_root/'capacity_preflight.py'),'--cleanup-preinstalled-sdks'],check=True,timeout=310)
+              available = shutil.disk_usage(temp).free
+              print('capacity_free_bytes_after_cleanup=' + str(available), flush=True)
+          if available < 20 * 1024**3:
+              raise SystemExit('Need 20 GiB free after allowlisted SDK cleanup; stop')
+          digest = os.environ['BOOPA_ARTIFACT_DIGEST']
+          if re.fullmatch(r'[0-9a-f]{64}', digest):
+              os.environ['BOOPA_ARTIFACT_DIGEST'] = 'sha256:' + digest
+          elif not re.fullmatch(r'sha256:[0-9a-f]{64}', digest):
+              raise SystemExit('Invalid upload-artifact SHA-256 output; stop')
+          maker = root / 'make_runtime_plan.py'
+          spec = importlib.util.spec_from_file_location('make_generation_plan', maker)
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          plan = module.make(pathlib.Path('.github/workflows/daily_scrape.yml').resolve(strict=True), temp / 'boopa-generation-plan')
+          entry = root / 'auto-update-connection-20261108/runtime-entry-r1/run_generation_entry.py'
+          subprocess.run([sys.executable, '-I', str(entry), '--plan', plan['path'], '--plan-sha256', plan['sha256'], '--output', str(temp / 'boopa-generated')], check=True)
+          print('Saved input and local candidate validated. Publication remains OFF; no publishing token used.')
+          PY_BOOT
+
+      - name: Preserve failed candidate context (not a validated candidate)
+        id: failure_context
+        if: ${{ failure() && steps.generate_candidate.outcome == 'failure' }}
+        timeout-minutes: 1
+        env:
+          BOOPA_WORKFLOW_COMMIT: ${{ github.workflow_sha }}
+          BOOPA_SAVED_COMMIT: ${{ inputs.saved_commit }}
+          BOOPA_ARTIFACT_ID: ${{ inputs.artifact_id }}
+        run: |
+          python3 -I - <<'PY_CONTEXT'
+          import json, os, pathlib, re
+          fields = {
+              'run_id': ('GITHUB_RUN_ID', r'[1-9][0-9]{0,19}'),
+              'run_attempt': ('GITHUB_RUN_ATTEMPT', r'[1-9][0-9]{0,9}'),
+              'workflow_commit': ('BOOPA_WORKFLOW_COMMIT', r'[0-9a-f]{40}'),
+              'saved_commit': ('BOOPA_SAVED_COMMIT', r'[0-9a-f]{40}'),
+              'collector_artifact_id': ('BOOPA_ARTIFACT_ID', r'[1-9][0-9]{0,19}'),
+          }
+          report = {'schema': 'boopa-candidate-failure-context-v1',
+                    'stage': 'acquire-generate-validate',
+                    'outcome': 'failure', 'diagnosis': None,
+                    'publication_accepted': False}
+          for key, (name, pattern) in fields.items():
+              value = os.environ.get(name, '')
+              if not re.fullmatch(pattern, value):
+                  raise SystemExit('Invalid failure context; refusing artifact')
+              report[key] = value
+          # No raw logs, runtime inputs, environment dump or candidate files are copied.
+          root = pathlib.Path(os.environ['RUNNER_TEMP']).resolve(strict=True)
+          folder = root / 'boopa-failure-context'
+          folder.mkdir(mode=0o700, exist_ok=False)
+          raw = (json.dumps(report, sort_keys=True) + '\n').encode()
+          if len(raw) > 2048: raise SystemExit('Failure context too large')
+          fd = os.open(folder / 'failure-context.json', os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600)
+          with os.fdopen(fd, 'wb') as out:
+              out.write(raw)
+              out.flush()
+              os.fsync(out.fileno())
+          PY_CONTEXT
+
+      - name: Retain failed candidate context only
+        if: ${{ failure() && steps.failure_context.outcome == 'success' }}
+        timeout-minutes: 2
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: boopadb-failure-context-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/boopa-failure-context/failure-context.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 7
+
+      - name: Retain validated candidate for read-only inspection (publication off)
+        if: ${{ success() }}
+        timeout-minutes: 5
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: boopadb-candidate-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/boopa-generated/retained-candidate/
+          # The exporter only allows the existing 724 public paths and safe receipts.
+          # This is necessary for the existing public .nojekyll marker.
+          include-hidden-files: true
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 7
+          compression-level: 6
