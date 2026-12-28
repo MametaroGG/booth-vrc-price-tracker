@@ -41,7 +41,7 @@ def bootstrap(pipeline_pin,bindings_path,bindings_pin):
     freeze=bootstrap_json(pinned(GEN/'CONSUMER-FREEZE.json',b['consumer_freeze_sha256']))
     need({'verified_source.py','saved_snapshot_policy.py','visibility_policy.py','build_site.py'} <= set(freeze['files']),'Incomplete consumer freeze')
     for name,entry in freeze['files'].items():pinned(local_member(GEN,name),entry['sha256'])
-    dependency=bootstrap_json(pinned(DEPENDENCIES,'75967b9c2d85b5ede70b59cf9d3a8fbae545387613961a35aca7a196c6e0cc9a'))['generator_inventory']
+    dependency=bootstrap_json(pinned(DEPENDENCIES,'b007734f145920bd4a039c67f5b71ff673ea016652bbe64c5158b3363ed1c642'))['generator_inventory']
     for name,pin in dependency.items():
         if name not in freeze['files'] and name!='scripts/apply_current_price_projection.py':pinned(local_member(ASSETS,name),pin)
     return bindings_pin
@@ -65,7 +65,7 @@ def run(handoff_path,handoff_pin,prior,bindings_path,bindings_pin,approval_dir,o
     q=Path(h['quarantine_path']);ov=Path(h['overlay_path'])
     pinned(q,b['quarantine_proof_sha256']);pinned(ov,b['latest_negative_overlay_sha256'])
     approval_dir=Path(approval_dir)
-    approvals={'relation.json':'7bb85045072621c51279a42094c6d4dfc0b34a6957b562c9548171094704bbf3','relation-search.json':'698ad3be50ed4eb9e5dc7e81ff37c09eab585a620575a8b5fa94781af18160a2','supplement.json':'a240888dc6ff3d917b4eab4b747a5e9fb54a76280ba218801d7b65b7137f9ad4'}
+    approvals={'relation.json':'81d80c8e6a4ba6773df89aab3f4135c124aacba921f115b643843309bdfd6c95','relation-search.json':'e6413f4645adddd517cb4d771771d61694ac15f972ba5c3d9d9699f0e4badd0d','supplement.json':'a79489ec4a801f27e59b03cbd8569ace2228c6f9496c7d9cb3c16db4c023dd44'}
     for n,p in approvals.items():pinned(approval_dir/n,p)
     output=destination(output,[source,prior,GEN,ASSETS,HERE,approval_dir,Path(handoff_path).parent,Path(bindings_path).parent,Path(h['source_receipt_path']).parent,q.parent,ov.parent]);output.mkdir(mode=0o700)
     overlay=LatestNegativeOverlay(ov,b['latest_negative_overlay_sha256'],retained,run_bindings=b)
