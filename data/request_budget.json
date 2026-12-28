@@ -11,7 +11,7 @@
     "mode": "unlimited",
     "limit": null,
     "used": 0,
-    "completed": false
+    "completed": true
   },
   "recoveryHistory": [
     {
@@ -117,6 +117,39 @@
         ],
         "maximumKnownBlockedUntil": 1795754423934,
         "note": "Close only the abandoned price reservation under owner-approved maintenance. Final responses remain unknown. Scraper completed locally but the data push failed (runner DNS resolution failure); no data was saved. No collection or publication is initiated by this repair."
+      },
+      "accounting": "incomplete-observation-no-refund",
+      "collectionSucceeded": false
+    },
+    {
+      "type": "abandoned-reservation-closed",
+      "originalBudgetSha256": "d3b1eee2697cb6a50cffd642418f47d7d2a94ff6046879e249228344682ccf79",
+      "originalReservation": {
+        "id": "52259238323-1",
+        "mode": "unlimited",
+        "limit": null,
+        "used": 0,
+        "completed": false
+      },
+      "originalDate": "2026-12-28",
+      "originalRequests": 95841,
+      "originalBlockedUntil": 1795754423934,
+      "review": {
+        "reservationId": "52259238323-1",
+        "expectedBudgetSha256": "d3b1eee2697cb6a50cffd642418f47d7d2a94ff6046879e249228344682ccf79",
+        "priorRunStatus": "completed",
+        "activeWriters": 0,
+        "responseEvidence": "unknown",
+        "decision": "close-abandoned-reservation-with-unknown-outcome",
+        "acknowledgeLostResponseRisk": true,
+        "preserveAccounting": true,
+        "approvedBy": "repository owner",
+        "approvedAt": "2026-12-28T18:26:09.958831Z",
+        "evidenceRefs": [
+          "https://github.com/MametaroGG/booth-vrc-price-tracker/actions/runs/52259238323"
+        ],
+        "maximumKnownBlockedUntil": 1795754423934,
+        "note": "Daily Scrape run cancelled before collection completed; reservation unresolved blocks new runs. Preserve accounting, no refund. No collection initiated by repair."
       },
       "accounting": "incomplete-observation-no-refund",
       "collectionSucceeded": false
