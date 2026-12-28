@@ -383,7 +383,11 @@ def audit(source_root, completion_sha, candidate, prior, prior_sha, require_runt
         require((site/'catalog-cache.js').read_bytes()==(prior/'catalog-cache.js').read_bytes(),'Preserved guarded catalog reader differs')
         engine=(prior/'image-search-engine.js').read_text()
         require(engine.count('window.addEventListener("boopa:visibility",()=>{ lvRefreshCatalog(); });')==1,'Prior guarded image refresh listener differs')
-        require((site/'image-search-engine.js').read_bytes()==engine.encode(),'Image runtime refresh delta differs')
+        require(engine.count('https://mametarogg.github.io/booth-vrc-price-tracker/') in (0,1),'Prior image runtime domain mismatch')
+        engine=engine.replace('https://mametarogg.github.io/booth-vrc-price-tracker/','https://mametaro.link/booth-vrc-price-tracker/')
+        site_engine=(site/'image-search-engine.js').read_text()
+        require(site_engine.count('https://mametaro.link/booth-vrc-price-tracker/')==1 and 'mametarogg.github.io' not in site_engine,'Image runtime domain migration mismatch')
+        require(site_engine==engine,'Image runtime refresh delta differs')
         require(composition['image_engine_sha256']==digest(engine.encode()) and composition['image_visibility_refresh_added'] is True,'Image engine pin differs')
         require(snapshot['visibility_overlay']['final_image_search_engine_sha256']==snapshot['files']['image-search-engine.js']==digest(engine.encode()),'Final image metadata pin differs')
     average_result=None
