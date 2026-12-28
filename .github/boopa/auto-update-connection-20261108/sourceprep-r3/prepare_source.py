@@ -254,7 +254,7 @@ def validate_prior_backend(args,b):
         need(actual==ids and inventory_data_tree(inventory)==b['prior_backend_data_tree'],'Prior Git data tree/ID membership differs')
     return ids
 
-SAME_RUN_SELECTION_FIELDS={'schema','repository','saved_commit','saved_root','run_id','run_attempt','workflow_file_commit','collector_checkout_commit','artifact_id','artifact_wrapper_sha256','saved_collection_sha256','collection_receipt_sha256','bounded_segment_eligible','whole_catalog_complete','collection_completion_verified','price_source_is_latest','workflow_run_completion_claimed','authenticated_context_verified','publication_authorized','scope','evidence'}
+SAME_RUN_SELECTION_FIELDS={'schema','repository','saved_commit','saved_root','run_id','run_attempt','current_run_id','current_run_attempt','workflow_ref','workflow_file_commit','collector_checkout_commit','artifact_id','artifact_wrapper_sha256','saved_collection_sha256','collection_receipt_sha256','bounded_segment_eligible','whole_catalog_complete','collection_completion_verified','price_source_is_latest','workflow_run_completion_claimed','authenticated_context_verified','publication_authorized','scope','evidence'}
 
 def validate_selection_scope(selection, receipt_sha256):
     """Accept only the explicit completed or same-run assertion receipt contract."""
@@ -267,8 +267,10 @@ def validate_selection_scope(selection, receipt_sha256):
     need(set(selection)==SAME_RUN_SELECTION_FIELDS,'Closed same-run selection fields required')
     need(selection['repository']=='MametaroGG/booth-vrc-price-tracker','Same-run repository differs')
     need(all(selection[k] is False for k in ('workflow_run_completion_claimed','authenticated_context_verified','publication_authorized')),'Same-run assertions are not workflow completion/authentication/publication authority')
-    need(all(type(selection[k]) is str and re.fullmatch('[1-9][0-9]*',selection[k]) for k in ('run_id','run_attempt','artifact_id')),'Same-run canonical IDs required')
+    need(all(type(selection[k]) is str and re.fullmatch('[1-9][0-9]*',selection[k]) for k in ('run_id','run_attempt','current_run_id','current_run_attempt','artifact_id')),'Same-run canonical IDs required')
     need(all(type(selection[k]) is str and re.fullmatch('[0-9a-f]{40}',selection[k]) for k in ('saved_commit','saved_root','workflow_file_commit','collector_checkout_commit')),'Same-run OIDs required')
+    need(selection['workflow_ref'] in ('MametaroGG/booth-vrc-price-tracker/.github/workflows/daily_scrape.yml@refs/heads/main','MametaroGG/booth-vrc-price-tracker/.github/workflows/boopadb_build_only.yml@refs/heads/main'),'Same-run workflow ref differs')
+    need(selection['workflow_ref'].endswith('boopadb_build_only.yml@refs/heads/main') or (selection['current_run_id']==selection['run_id'] and selection['current_run_attempt']==selection['run_attempt']),'Daily selection producer/current identity differs')
     need(all(type(selection[k]) is str and SHA.fullmatch(selection[k]) for k in ('artifact_wrapper_sha256','saved_collection_sha256','collection_receipt_sha256')),'Same-run digest fields required')
     evidence=selection['evidence']
     need(type(evidence) is dict and set(evidence)=={'context.json','artifact.json','receipt.zip','collection_receipt.json','saved-commit.json','workflow.yml','saved-collection.json'},'Same-run exact evidence set required')
