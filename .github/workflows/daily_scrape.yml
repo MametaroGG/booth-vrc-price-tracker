@@ -236,7 +236,7 @@ jobs:
                   raise SystemExit('Deployment code differs; stop')
           recovery_root = root / 'capacity-recovery-r2'
           recovery_manifest = recovery_root / 'CODE-INVENTORY.json'
-          if recovery_manifest.is_symlink() or hashlib.sha256(recovery_manifest.read_bytes()).hexdigest() != 'eddff02a56eb875b8dcdfc71f734fb4a187c45731d442a4cd383244f0b84b2d8':
+          if recovery_manifest.is_symlink() or hashlib.sha256(recovery_manifest.read_bytes()).hexdigest() != 'a246f1201a6c8cf944ec023ea1a0e4c8f25a35e7f4160298edd09cd8c2a30e66':
               raise SystemExit('Recovery code inventory differs; stop')
           for name, entry in json.loads(recovery_manifest.read_bytes())['files'].items():
               path = recovery_root / name
