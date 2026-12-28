@@ -28,7 +28,7 @@ jobs:
     name: Verify and generate BoopaDB candidate (publication off)
     if: ${{ github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 180
     permissions:
       actions: read
       contents: read
@@ -44,7 +44,7 @@ jobs:
             .github/workflows
       - name: Acquire, generate and validate privately on runner
         id: generate_candidate
-        timeout-minutes: 70
+        timeout-minutes: 170
         env:
           GITHUB_TOKEN: ${{ github.token }}
           BOOPA_SCRAPE_RESULT: success
