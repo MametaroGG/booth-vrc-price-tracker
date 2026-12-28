@@ -4,8 +4,8 @@ All returned records are evidence, not self-authentication or publication author
 import datetime,email.utils,hashlib,importlib.util,json,math,re,time
 from pathlib import Path
 BASE='https://api.github.com/repos/MametaroGG/booth-vrc-price-tracker'
-ADAPTER_PIN='1214d8c4b1cfdc1441de395ca81a84c6061deb99e39bde557eb4e7a17350f7ba'
-SELECTOR_PIN='de5d1929249e92ebc8949448a5f839bb2893c5067b2484c916a7ba38c94fece5'
+ADAPTER_PIN='8ee69d7d31f1f62a112c0d3da1d6be4d84b57c0d7817e4ee3121c4c91c7e36da'
+SELECTOR_PIN='2ab41c8c6dcc5392374a473c8efbd6ff25b233118c95feae645ba90d3223103c'
 LIMIT=2*1024*1024
 UTC=datetime.timezone.utc
 

@@ -13,8 +13,8 @@ from pathlib import Path
 import sys
 
 PINS = {
-    'acquire_saved_handoff.py': '1214d8c4b1cfdc1441de395ca81a84c6061deb99e39bde557eb4e7a17350f7ba',
-    'verify_saved_handoff.py': 'de5d1929249e92ebc8949448a5f839bb2893c5067b2484c916a7ba38c94fece5',
+    'acquire_saved_handoff.py': '8ee69d7d31f1f62a112c0d3da1d6be4d84b57c0d7817e4ee3121c4c91c7e36da',
+    'verify_saved_handoff.py': '2ab41c8c6dcc5392374a473c8efbd6ff25b233118c95feae645ba90d3223103c',
 }
 
 

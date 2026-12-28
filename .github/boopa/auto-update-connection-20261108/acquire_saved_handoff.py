@@ -18,7 +18,8 @@ def capture(env,needs):
     require(c['server_url']=='https://github.com' and c['actions']=='true' and c['repository']==selector.REPO,'runner origin')
     require(c['repository_id']==str(selector.REPO_ID),'repository ID');c['repository_id']=selector.REPO_ID
     require(all(selector.ident(c[k]) for k in ('run_id','run_attempt')),'run identity')
-    require(c['workflow_ref']==selector.REPO+'/'+selector.PATH+'@refs/heads/main' and selector.digest(c['workflow_sha'],40),'workflow identity')
+    require(c['workflow_ref'] in {selector.REPO+'/'+p+'@refs/heads/main' for p in selector.PATHS} and selector.digest(c['workflow_sha'],40),'workflow identity')
+    c['producer_run_id']=c['run_id'];c['producer_run_attempt']=c['run_attempt']
     require(needs['result']=='success' and selector.ident(needs['artifact_id']) and selector.digest(needs['saved_commit'],40),'scrape output identity')
     require(type(needs['artifact_digest']) is str and re.fullmatch('sha256:[0-9a-f]{64}',needs['artifact_digest']),'artifact digest')
     c.update(schema='boopa-same-workflow-context-r2',scrape_job_result=needs['result'],**{k:needs[k] for k in ('saved_commit','artifact_id','artifact_digest')})
@@ -76,6 +77,12 @@ def acquire(env,needs,workflow_sha256,transport,*,clock=time.monotonic):
         return h,b
     _,a=get(API+'/actions/artifacts/'+c['artifact_id'])
     artifact=selector.strict(a)
+    if c['workflow_ref']!=selector.REPO+'/'+selector.PATH+'@refs/heads/main':
+        m=re.fullmatch(r'boopadb-collector-([1-9][0-9]*)-([1-9][0-9]*)',artifact.get('name') or '') if type(artifact) is dict else None
+        ar=artifact.get('workflow_run') if type(artifact) is dict else None
+        require(m is not None and type(ar) is dict and ar.get('id')==int(m.group(1)) and ar.get('repository_id')==selector.REPO_ID,'build-only producer relation')
+        require(selector.ident(m.group(1)) and selector.ident(m.group(2)),'build-only producer identity')
+        c['producer_run_id']=m.group(1);c['producer_run_attempt']=m.group(2)
     base=API+'/actions/artifacts/'+c['artifact_id']
     require(type(artifact) is dict and artifact.get('url')==base and artifact.get('archive_download_url')==base+'/zip','artifact endpoint relation')
     h,_=get(base+'/zip',status=302)

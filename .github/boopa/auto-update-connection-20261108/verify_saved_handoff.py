@@ -8,10 +8,11 @@ import hashlib, io, json, re, stat, zipfile
 REPO='MametaroGG/booth-vrc-price-tracker'
 REPO_ID=1134883798
 PATH='.github/workflows/daily_scrape.yml'
+PATHS={PATH,'.github/workflows/boopadb_build_only.yml'}
 LIMIT=65536
 MAX_ID=9007199254740991
 METRICS={'searchPages','searchFailures','itemSuccess','itemFailures','unavailable','retries','duplicatesAvoided','chargedHttpAttempts','dailyChargedRequests'}
-CONTEXT={'schema','server_url','actions','repository','repository_id','run_id','run_attempt','workflow_ref','workflow_sha','scrape_job_result','artifact_id','artifact_digest','saved_commit'}
+CONTEXT={'schema','server_url','actions','repository','repository_id','run_id','run_attempt','workflow_ref','workflow_sha','producer_run_id','producer_run_attempt','scrape_job_result','artifact_id','artifact_digest','saved_commit'}
 SAVED={'schema','repository','run_id','scraper_outcome','save_outcome','run_attempt','tracker_commit','collection_receipt_sha256'}
 COLLECTION={'status','failed','metrics','continueCollection','started_at_ms','stopped_at_ms','deadline_ms','blocked_until_ms','reservation_completed','pending_retry_count','schema','repository','run_id','run_attempt','source_commit','reservation_id','scope','whole_catalog_complete'}
 def need(x,m):
@@ -50,17 +51,18 @@ def verify(context_raw,artifact_raw,wrapper,collection_raw,commit_raw,workflow_r
     need(type(c) is dict and set(c)==CONTEXT and c['schema']=='boopa-same-workflow-context-r2','closed context')
     need(c['server_url']=='https://github.com' and c['actions']=='true','public GitHub Actions context')
     need(c['repository']==REPO and type(c['repository_id']) is int and c['repository_id']==REPO_ID,'repository identity')
-    need(all(ident(c[k]) for k in ('run_id','run_attempt','artifact_id')),'canonical IDs')
-    need(c['workflow_ref']==REPO+'/'+PATH+'@refs/heads/main' and digest(c['workflow_sha'],40),'workflow identity')
+    need(all(ident(c[k]) for k in ('run_id','run_attempt','producer_run_id','producer_run_attempt','artifact_id')),'canonical IDs')
+    need(c['workflow_ref'] in {REPO+'/'+p+'@refs/heads/main' for p in PATHS} and digest(c['workflow_sha'],40),'workflow identity')
+    if c['workflow_ref']==REPO+'/'+PATH+'@refs/heads/main':need(c['producer_run_id']==c['run_id'] and c['producer_run_attempt']==c['run_attempt'],'same-workflow producer identity')
     need(c['scrape_job_result']=='success' and digest(c['saved_commit'],40),'producer job/save')
     need(digest(expected_workflow_sha256) and type(workflow_raw) is bytes and 0<len(workflow_raw)<=LIMIT and sha(workflow_raw)==expected_workflow_sha256,'reviewed workflow bytes')
     need(type(c['artifact_digest']) is str and c['artifact_digest'].startswith('sha256:') and digest(c['artifact_digest'][7:]),'action wrapper digest')
     need(type(a) is dict,'artifact object')
-    need(type(a.get('id')) is int and a['id']==int(c['artifact_id']) and a.get('name')=='boopadb-collector-'+c['run_id']+'-'+c['run_attempt'],'artifact ID/name')
+    need(type(a.get('id')) is int and a['id']==int(c['artifact_id']) and a.get('name')=='boopadb-collector-'+c['producer_run_id']+'-'+c['producer_run_attempt'],'artifact ID/name')
     need(a.get('expired') is False and a.get('digest')==c['artifact_digest'],'artifact expiration/digest')
     base='https://api.github.com/repos/'+REPO+'/actions/artifacts/'+c['artifact_id']
     need(a.get('url')==base and a.get('archive_download_url')==base+'/zip','exact artifact URLs')
-    ar=a.get('workflow_run');need(type(ar) is dict and type(ar.get('id')) is int and ar['id']==int(c['run_id']) and type(ar.get('repository_id')) is int and ar['repository_id']==REPO_ID,'artifact producer relation')
+    ar=a.get('workflow_run');need(type(ar) is dict and type(ar.get('id')) is int and ar['id']==int(c['producer_run_id']) and type(ar.get('repository_id')) is int and ar['repository_id']==REPO_ID,'artifact producer relation')
     # head_sha is an event commit, never a substitute for workflow_sha or saved_commit.
     need(type(wrapper) is bytes and 0<len(wrapper)<=LIMIT and type(a.get('size_in_bytes')) is int and len(wrapper)==a['size_in_bytes'] and 'sha256:'+sha(wrapper)==c['artifact_digest'],'actual wrapper digest/size')
     with zipfile.ZipFile(io.BytesIO(wrapper)) as z:
@@ -69,10 +71,10 @@ def verify(context_raw,artifact_raw,wrapper,collection_raw,commit_raw,workflow_r
         need(not r.flag_bits&1 and (stat.S_IFMT(mode) in (0,stat.S_IFREG)) and r.file_size<=LIMIT,'ordinary bounded unencrypted receipt')
         saved_raw=z.read(r)
     s=strict(saved_raw);need(type(s) is dict and set(s)==SAVED,'closed saved receipt')
-    need(s['schema']=='boopa-saved-collection-v1' and s['repository']==REPO and s['run_id']==c['run_id'] and s['run_attempt']==c['run_attempt'],'saved producer identity')
+    need(s['schema']=='boopa-saved-collection-v1' and s['repository']==REPO and s['run_id']==c['producer_run_id'] and s['run_attempt']==c['producer_run_attempt'],'saved producer identity')
     need(s['scraper_outcome']==s['save_outcome']=='success' and s['tracker_commit']==c['saved_commit'],'saved original outcomes/commit')
     need(s['collection_receipt_sha256']==sha(collection_raw),'saved exact collection receipt')
-    col=strict(collection_raw);eligible(col,c)
+    col=strict(collection_raw);eligible(col,{'run_id':c['producer_run_id'],'run_attempt':c['producer_run_attempt']})
     need(type(cm) is dict and cm.get('sha')==c['saved_commit'] and type(cm.get('tree')) is dict and digest(cm['tree'].get('sha'),40),'saved commit/root observation')
     evidence={name:{'bytes':len(raw),'sha256':sha(raw)} for name,raw in [('context.json',context_raw),('artifact.json',artifact_raw),('receipt.zip',wrapper),('collection_receipt.json',collection_raw),('saved-commit.json',commit_raw),('workflow.yml',workflow_raw),('saved-collection.json',saved_raw)]}
-    return {'schema':'boopa-same-workflow-saved-selection-r2','repository':REPO,'saved_commit':c['saved_commit'],'saved_root':cm['tree']['sha'],'run_id':c['run_id'],'run_attempt':c['run_attempt'],'workflow_file_commit':c['workflow_sha'],'collector_checkout_commit':col['source_commit'],'artifact_id':c['artifact_id'],'artifact_wrapper_sha256':sha(wrapper),'saved_collection_sha256':sha(saved_raw),'collection_receipt_sha256':sha(collection_raw),'bounded_segment_eligible':True,'whole_catalog_complete':False,'collection_completion_verified':False,'price_source_is_latest':False,'workflow_run_completion_claimed':False,'authenticated_context_verified':False,'publication_authorized':False,'scope':'Exact same-workflow assertions and receipt bytes only; trusted runner/API acquisition remains a separate required adapter boundary.','evidence':evidence}
+    return {'schema':'boopa-same-workflow-saved-selection-r2','repository':REPO,'saved_commit':c['saved_commit'],'saved_root':cm['tree']['sha'],'run_id':c['producer_run_id'],'run_attempt':c['producer_run_attempt'],'current_run_id':c['run_id'],'current_run_attempt':c['run_attempt'],'workflow_ref':c['workflow_ref'],'workflow_file_commit':c['workflow_sha'],'collector_checkout_commit':col['source_commit'],'artifact_id':c['artifact_id'],'artifact_wrapper_sha256':sha(wrapper),'saved_collection_sha256':sha(saved_raw),'collection_receipt_sha256':sha(collection_raw),'bounded_segment_eligible':True,'whole_catalog_complete':False,'collection_completion_verified':False,'price_source_is_latest':False,'workflow_run_completion_claimed':False,'authenticated_context_verified':False,'publication_authorized':False,'scope':'Exact same-workflow assertions and receipt bytes only; trusted runner/API acquisition remains a separate required adapter boundary.','evidence':evidence}
