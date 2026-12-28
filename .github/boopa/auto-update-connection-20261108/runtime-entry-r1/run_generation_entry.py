@@ -3,8 +3,8 @@ Caller verifies this entry SHA and portable dependency closure before invoking i
 """
 import argparse,copy,datetime,hashlib,importlib.util,json,os,re,sys
 from pathlib import Path
-ACQUISITION_ENTRY_PIN='7601f188b0e003637cd4f330bb7ebb1786b777ce004a7acc5d33034c4fa3a4fe'
-SELECTOR_PIN='de5d1929249e92ebc8949448a5f839bb2893c5067b2484c916a7ba38c94fece5'
+ACQUISITION_ENTRY_PIN='963a39b757938f3dd35f3cb67649461e88ccf65ce52c4a162c1eb11e77f2e0ef'
+SELECTOR_PIN='2ab41c8c6dcc5392374a473c8efbd6ff25b233118c95feae645ba90d3223103c'
 
 def need(v,m):
  if not v:raise ValueError('generation entry: '+m)
