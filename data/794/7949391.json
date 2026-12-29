@@ -597,10 +597,23 @@
         "date": "2026-12-28",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-30",
+        "price": 500,
+        "is_sale": true
+      }
+    ],
+    "年末年始セール": [
+      {
+        "date": "2026-12-30",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "13313128": "default"
+    "13313128": "default",
+    "15879072": "年末年始セール"
   }
 }
