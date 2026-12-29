@@ -20,11 +20,11 @@ SALE_TEMPLATE = r"""<!DOCTYPE html>
 <meta property="og:title" content="セール中の商品 | BoopaDB">
 <meta property="og:description" content="BOOTHのVRChat向け商品の価格推移・セール・値下げを追えるデータベース">
 <meta property="og:url" content="https://boopadb.com/sale.html">
-<meta property="og:image" content="https://boopadb.com/ogp-16x9.png">
+<meta property="og:image" content="https://boopadb.com/ogp-16x9.png?v=20261230">
 <meta property="og:image:width" content="1920">
 <meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://boopadb.com/ogp-16x9.png">
+<meta name="twitter:image" content="https://boopadb.com/ogp-16x9.png?v=20261230">
 <link rel="icon" href="favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" href="favicon-192.png?v=3" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -86,7 +86,6 @@ SALE_TEMPLATE = r"""<!DOCTYPE html>
   <a class="logo" href="index.html" style="text-decoration:none;color:inherit">Boopa<span>DB</span></a>
   <nav><a href="index.html#sale" data-i="nav_sale">セール中の商品</a><a href="index.html#feat" data-i="nav_feat">注目の商品</a><a href="index.html#browse2" data-i="nav_browse">新着・値下げ</a></nav>
   <button id="themeBtn" class="themebtn" type="button" data-i-al="th_toggle" aria-label="テーマ切替"><svg class="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic-moon" viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg></button><div class="langsw"><button id="langBtn" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg><span id="langCur">日本語</span><svg class="lchev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><div class="langmenu" id="langMenu"></div></div>
-  <div class="badge">PROTOTYPE</div>
   </div>
 </header>
 <main>

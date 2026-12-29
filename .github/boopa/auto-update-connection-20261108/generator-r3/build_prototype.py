@@ -236,17 +236,17 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#101012"><script>try{var t=localStorage.getItem("boopadb_theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content=t;}catch(e){document.documentElement.dataset.theme="dark"}</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap" rel="stylesheet"><link rel="preconnect" href="https://booth.pximg.net"><link rel="preconnect" href="https://nucbox-m7.tailb48431.ts.net:8443">
 <meta name="color-scheme" content="dark">
-<title>BoopaDB — BOOTHのVRChat向け価格データベース（プロトタイプ）</title>
+<title>BoopaDB — BOOTHのVRChat向け価格データベース</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BoopaDB">
-<meta property="og:title" content="BoopaDB — BOOTHのVRChat向け価格データベース（プロトタイプ）">
+<meta property="og:title" content="BoopaDB — BOOTHのVRChat向け価格データベース">
 <meta property="og:description" content="BOOTHのVRChat向け商品の価格推移・セール・値下げを追えるデータベース">
 <meta property="og:url" content="https://boopadb.com/">
-<meta property="og:image" content="https://boopadb.com/ogp-16x9.png">
+<meta property="og:image" content="https://boopadb.com/ogp-16x9.png?v=20261230">
 <meta property="og:image:width" content="1920">
 <meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://boopadb.com/ogp-16x9.png">
+<meta name="twitter:image" content="https://boopadb.com/ogp-16x9.png?v=20261230">
 <link rel="icon" href="favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" href="favicon-192.png?v=3" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -1236,7 +1236,6 @@ function displayChangePercent(from, to){
   <a class="logo" href="index.html" style="text-decoration:none;color:inherit">Boopa<span>DB</span></a>
   <nav><a href="#sale" data-i="nav_sale">セール中の商品</a><a href="#feat" data-i="nav_feat">注目の商品</a><a href="#browse2" data-i="nav_browse">新着・値下げ</a></nav>
   <button id="themeBtn" class="themebtn" type="button" data-i-al="th_toggle" aria-label="テーマ切替"><svg class="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic-moon" viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg></button><div class="langsw"><button id="langBtn" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg><span id="langCur">日本語</span><svg class="lchev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><div class="langmenu" id="langMenu"></div></div>
-  <div class="badge">PROTOTYPE</div>
   </div>
 </header>
 <main>
@@ -1408,7 +1407,7 @@ const P = /*__PAYLOAD__*/;
 const LANGS = [["ja", "日本語"], ["en", "English"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["zh-Hant", "繁體中文"]];
 const I18N = {
 ja: {
-  doc_title: "BoopaDB — BOOTHのVRChat向け価格データベース（プロトタイプ）",
+  doc_title: "BoopaDB — BOOTHのVRChat向け価格データベース",
   nav_sale: "セール中の商品", nav_feat: "注目の商品", nav_browse: "新着・値下げ", cat_title: "カテゴリー別に閲覧", upd_title: "最近のアップデート", img_search: "画像検索", img_page_entry: "画像から商品を探す →", img_page_back: "戻る", img_page_title: "画像から、気になる商品を。", img_page_intro: "画像を選んで、似ているBOOTH商品を探しましょう。画像全体でも、気になる部分を囲んでも検索できます。", img_page_upload: "画像をアップロード", img_page_hint: "ここにドラッグ＆ドロップ、またはクリックして選択", img_page_formats: "PNG・JPEG・WebPなどの画像 ／ 1枚・20MBまで", img_drop: "画像をここにドロップ、またはクリックして選択（1枚・20MBまで）", img_file_empty: "画像ファイルを1枚選択してください", img_file_one: "一度に選択できる画像は1枚です", img_file_type: "画像ファイルを選択してください", img_file_size: "画像は空でない20MB以下のファイルを選択してください", img_file_decode: "この画像を読み込めません。PNG・JPEG・WebPなど別の形式で試してください", img_similar: "似た画像を探す", img_trace_hint: "探したいものを指やマウスでなぞって囲んでください", img_use_area: "この範囲で検索", img_use_whole: "画像全体で検索", img_retake: "選び直す", img_searching: "画像で検索中…", img_limit: "本日の無料上限（5回）に達しました。明日また利用できます", img_error: "画像検索に失敗しました。時間をおいてお試しください", img_notindexed: "この商品の画像はまだ収録されていません", lv_fit: "全体を表示", upd_newvar: "新バリエーション", shops_title: "知っているショップの作品", shops_n: "{n} 商品",
   hero_title: "注目＆おすすめ",
   feat_note: "セール中かどうかではなく、価格の動きの活発さと新着から選んでいます。",
@@ -1441,7 +1440,7 @@ ja: {
   price_drop_label: "値下げ",
 },
 en: {
-  doc_title: "BoopaDB — BOOTH Price Database for VRChat (Prototype)",
+  doc_title: "BoopaDB — BOOTH Price Database for VRChat",
   nav_sale: "On Sale", nav_feat: "Featured", nav_browse: "New & Price Drops", cat_title: "Browse by Category", upd_title: "Recent Updates", img_search: "Image Search", img_page_entry: "Search products by image →", img_page_back: "Back", img_page_title: "Find your next discovery by image.", img_page_intro: "Choose an image to find similar BOOTH products. Search the whole image or draw around the part you like.", img_page_upload: "Upload an image", img_page_hint: "Drag and drop here, or click to choose", img_page_formats: "Images such as PNG, JPEG and WebP / one image, up to 20 MB", img_drop: "Drop an image here, or click to choose (one image, up to 20 MB)", img_file_empty: "Choose one image file", img_file_one: "Choose only one image at a time", img_file_type: "Please choose an image file", img_file_size: "Choose a non-empty image up to 20 MB", img_file_decode: "This image could not be opened. Try PNG, JPEG or WebP", img_similar: "Find Similar Images", img_trace_hint: "Trace around what you're looking for", img_use_area: "Search This Area", img_use_whole: "Search Whole Image", img_retake: "Choose Another", img_searching: "Searching by image…", img_limit: "You've reached today's free limit (5). Please try again tomorrow", img_error: "Image search failed. Please try again later", img_notindexed: "This item's images aren't indexed yet", lv_fit: "Show all", upd_newvar: "New variation", shops_title: "Works from Shops You Know", shops_n: "{n} items",
   hero_title: "Featured & Recommended",
   feat_note: "Chosen for active price movement and freshness, not just whether they are on sale.",
@@ -1474,7 +1473,7 @@ en: {
   price_drop_label: "Price drop",
 },
 ko: {
-  doc_title: "BoopaDB — BOOTH의 VRChat용 가격 데이터베이스(프로토타입)",
+  doc_title: "BoopaDB — BOOTH의 VRChat용 가격 데이터베이스",
   nav_sale: "할인 중인 상품", nav_feat: "주목 상품", nav_browse: "신착·가격 인하", cat_title: "카테고리별 둘러보기", upd_title: "최근 업데이트", img_search: "이미지 검색", img_page_entry: "이미지로 상품 찾기 →", img_page_back: "뒤로", img_page_title: "이미지로 마음에 드는 상품을.", img_page_intro: "이미지와 비슷한 BOOTH 상품을 찾아보세요. 전체 이미지 또는 원하는 부분을 둘러싸서 검색할 수 있어요.", img_page_upload: "이미지 업로드", img_page_hint: "여기로 끌어 놓거나 클릭하여 선택", img_page_formats: "PNG, JPEG, WebP 등의 이미지 / 1개, 최대 20MB", img_drop: "이미지를 여기에 놓거나 클릭하여 선택 (1개, 최대 20MB)", img_file_empty: "이미지 파일을 선택해 주세요", img_file_one: "한 번에 이미지 1개만 선택해 주세요", img_file_type: "이미지 파일을 선택해 주세요", img_file_size: "비어 있지 않은 20MB 이하 이미지를 선택해 주세요", img_file_decode: "이미지를 열 수 없어요. PNG, JPEG, WebP 등으로 시도해 주세요", img_similar: "비슷한 이미지 찾기", img_trace_hint: "찾고 싶은 것을 손가락으로 따라 그어 주세요", img_use_area: "이 범위로 검색", img_use_whole: "이미지 전체로 검색", img_retake: "다시 선택", img_searching: "이미지로 검색 중…", img_limit: "오늘의 무료 한도(5회)에 도달했어요. 내일 다시 이용해 주세요", img_error: "이미지 검색에 실패했어요. 잠시 후 다시 시도해 주세요", img_notindexed: "이 상품의 이미지는 아직 수록되지 않았어요", lv_fit: "전체 보기", upd_newvar: "새 배리에이션", shops_title: "아는 숍의 작품", shops_n: "{n}개 상품",
   hero_title: "주목 & 추천",
   feat_note: "할인 여부가 아니라 가격 변동의 활발함과 신착을 기준으로 골랐습니다.",
@@ -1507,7 +1506,7 @@ ko: {
   price_drop_label: "가격 인하",
 },
 "zh-Hans": {
-  doc_title: "BoopaDB — BOOTH 的 VRChat 价格数据库（原型）",
+  doc_title: "BoopaDB — BOOTH 的 VRChat 价格数据库",
   nav_sale: "促销中的商品", nav_feat: "精选商品", nav_browse: "新品·降价", cat_title: "按类别浏览", upd_title: "最近更新", img_search: "图像搜索", img_page_entry: "以图搜索商品 →", img_page_back: "返回", img_page_title: "用图片，寻找心仪商品。", img_page_intro: "选择图片以寻找相似的 BOOTH 商品。可搜索整张图片，也可圈选感兴趣的部分。", img_page_upload: "上传图片", img_page_hint: "拖放到这里，或点击选择", img_page_formats: "PNG、JPEG、WebP 等图片 / 1张，最大20MB", img_drop: "将图片拖到这里，或点击选择（1张，最大20MB）", img_file_empty: "请选择一张图片", img_file_one: "一次只能选择一张图片", img_file_type: "请选择图片文件", img_file_size: "请选择非空且不超过20MB的图片", img_file_decode: "无法打开这张图片，请尝试PNG、JPEG或WebP格式", img_similar: "查找相似图片", img_trace_hint: "用手指圈出要查找的物品", img_use_area: "搜索此区域", img_use_whole: "搜索整张图片", img_retake: "重新选择", img_searching: "正在用图像搜索…", img_limit: "已达到今日免费上限（5次），请明天再试", img_error: "图像搜索失败，请稍后再试", img_notindexed: "此商品的图片尚未收录", lv_fit: "显示全部", upd_newvar: "新增规格", shops_title: "认识的店铺作品", shops_n: "{n} 件商品",
   hero_title: "精选与推荐",
   feat_note: "并非按是否促销，而是按价格变动活跃度和上新来挑选。",
@@ -1540,7 +1539,7 @@ ko: {
   price_drop_label: "降价",
 },
 "zh-Hant": {
-  doc_title: "BoopaDB — BOOTH 的 VRChat 價格數據庫（原型）",
+  doc_title: "BoopaDB — BOOTH 的 VRChat 價格數據庫",
   nav_sale: "促銷中的商品", nav_feat: "精選商品", nav_browse: "新品·降價", cat_title: "按類別瀏覽", upd_title: "最近更新", img_search: "圖片搜尋", img_page_entry: "以圖搜尋商品 →", img_page_back: "返回", img_page_title: "用圖片，尋找心儀商品。", img_page_intro: "選擇圖片以尋找相似的 BOOTH 商品。可搜尋整張圖片，也可圈選感興趣的部分。", img_page_upload: "上傳圖片", img_page_hint: "拖放到這裡，或點擊選擇", img_page_formats: "PNG、JPEG、WebP 等圖片 / 1張，最大20MB", img_drop: "將圖片拖到這裡，或點擊選擇（1張，最大20MB）", img_file_empty: "請選擇一張圖片", img_file_one: "一次只能選擇一張圖片", img_file_type: "請選擇圖片檔案", img_file_size: "請選擇非空且不超過20MB的圖片", img_file_decode: "無法開啟這張圖片，請嘗試PNG、JPEG或WebP格式", img_similar: "尋找相似圖片", img_trace_hint: "用手指圈出要尋找的物品", img_use_area: "搜尋此區域", img_use_whole: "搜尋整張圖片", img_retake: "重新選擇", img_searching: "正在用圖片搜尋…", img_limit: "已達到今日免費上限（5次），請明天再試", img_error: "圖片搜尋失敗，請稍後再試", img_notindexed: "此商品的圖片尚未收錄", lv_fit: "顯示全部", upd_newvar: "新增規格", shops_title: "認識的店鋪作品", shops_n: "{n} 件商品",
   hero_title: "精選與推薦",
   feat_note: "並非按是否促銷，而是按價格變動活躍度和上新來挑選。",

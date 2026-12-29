@@ -60,7 +60,7 @@ def build_item(src):
     if legacy not in src:
         src = src.replace('</head>', legacy + '\n</head>', 1)
     html = src.replace(
-        "<title>BoopaDB — BOOTHのVRChat向け価格データベース（プロトタイプ）</title>",
+        "<title>BoopaDB — BOOTHのVRChat向け価格データベース</title>",
         "<title>BoopaDB</title>",
     )
     assert html != src, "title anchor not found"
