@@ -7,11 +7,21 @@
         "date": "2026-12-27",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1500,
+        "is_sale": false
       }
     ],
     "キプフェル": [
       {
         "date": "2026-12-27",
+        "price": 700,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 700,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-27",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "スクロル": [
       {
         "date": "2026-12-27",
+        "price": 700,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 700,
         "is_sale": false
       }
@@ -35,6 +55,11 @@
         "date": "2026-12-27",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "フィユエ": [
@@ -42,8 +67,20 @@
         "date": "2026-12-27",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 700,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15395295": "FullPack",
+    "15814844": "キプフェル",
+    "15814845": "えも研",
+    "15814846": "スクロル",
+    "15814847": "ちびノエル",
+    "15814848": "フィユエ"
+  }
 }

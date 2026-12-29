@@ -7,11 +7,21 @@
         "date": "2026-12-27",
         "price": 1800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1800,
+        "is_sale": false
       }
     ],
     "Mens(SALE)": [
       {
         "date": "2026-12-27",
+        "price": 1200,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 1200,
         "is_sale": false
       }
@@ -21,8 +31,17 @@
         "date": "2026-12-27",
         "price": 1200,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15827754": "Fullset(SALE)",
+    "15828105": "Mens(SALE)",
+    "15828106": "Ladies(SALE)"
+  }
 }

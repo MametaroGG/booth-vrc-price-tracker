@@ -17,6 +17,11 @@
         "date": "2026-12-27",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "tree for all avators": [
@@ -33,6 +38,11 @@
       {
         "date": "2026-12-27",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 100,
         "is_sale": false
       }
     ],
@@ -68,6 +78,11 @@
         "date": "2026-12-27",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 100,
+        "is_sale": false
       }
     ],
     "tree for uzuruha": [
@@ -85,8 +100,25 @@
         "date": "2026-12-27",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 100,
+        "is_sale": false
+      }
+    ],
+    "tree for isanai": [
+      {
+        "date": "2026-12-29",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15776345": "tree for all avators",
+    "15776346": "tree for isanai",
+    "15776347": "tree for kipfel",
+    "15776348": "tree for uzuruha"
+  }
 }

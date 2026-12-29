@@ -332,10 +332,23 @@
         "date": "2026-12-27",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 300,
+        "is_sale": true
+      }
+    ],
+    "Lapwing": [
+      {
+        "date": "2026-12-29",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "14883258": "default"
+    "14883258": "default",
+    "15874524": "Lapwing"
   }
 }

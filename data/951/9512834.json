@@ -21,6 +21,11 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "マヌカ (Manuka)": [
@@ -28,11 +33,21 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "ミルティナ (Milltina)": [
       {
         "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 1000,
         "is_sale": false
       }
@@ -70,11 +85,21 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "ソルト (Salt)": [
       {
         "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 1000,
         "is_sale": false
       }
@@ -84,11 +109,21 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "しお (Sio)": [
       {
         "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 1000,
         "is_sale": false
       }
@@ -98,6 +133,11 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "萌 (Moe)": [
@@ -105,11 +145,21 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "イチゴ (Ichigo)": [
       {
         "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 1000,
         "is_sale": false
       }
@@ -126,6 +176,11 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ],
     "真央 (Mao)": [
@@ -138,6 +193,11 @@
     "凪 (Nagi)": [
       {
         "date": "2026-12-27",
+        "price": 1000,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
         "price": 1000,
         "is_sale": false
       }
@@ -154,8 +214,99 @@
         "date": "2026-12-27",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "フルパック（全28アバター対応） Full Pack": [
+      {
+        "date": "2026-12-29",
+        "price": 2800,
+        "is_sale": false
+      }
+    ],
+    "髪型のみ（全28アバター対応） Hair Only": [
+      {
+        "date": "2026-12-29",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "キプフェル・まめひなた (Kipfel / Mamehinata)": [
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "ルルネ・瑞希・輝夜 (Rurune / Mizuki / Kaguya)": [
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "ショコラ・シフォン・プラム (Chocolat / Chiffon / Plum)": [
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "ミルフィ・エク (Milfy / Eku)": [
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "ライム・シフォン・プラム (Lime / Chiffon / Plum)": [
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "真央・りりか (Mao / Ririka)": [
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
+      }
+    ],
+    "リーファ・ルーナリット (Leefa / Lunalitt)": [
+      {
+        "date": "2026-12-29",
+        "price": 1000,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15804050": "フルパック（全28アバター対応） Full Pack",
+    "15821225": "髪型のみ（全28アバター対応） Hair Only",
+    "15821226": "しなの (Shinano)",
+    "15821227": "マヌカ (Manuka)",
+    "15821228": "ミルティナ (Milltina)",
+    "15821229": "キプフェル・まめひなた (Kipfel / Mamehinata)",
+    "15821230": "ルルネ・瑞希・輝夜 (Rurune / Mizuki / Kaguya)",
+    "15821231": "ショコラ・シフォン・プラム (Chocolat / Chiffon / Plum)",
+    "15821232": "ミルフィ・エク (Milfy / Eku)",
+    "15821233": "ルミナ (Lumina)",
+    "15821234": "ソルト (Salt)",
+    "15821235": "愛莉 (Airi)",
+    "15821236": "しお (Sio)",
+    "15821237": "まよ (Mayo)",
+    "15821238": "萌 (Moe)",
+    "15821239": "イチゴ (Ichigo)",
+    "15821240": "ライム・シフォン・プラム (Lime / Chiffon / Plum)",
+    "15821241": "舞夜 (Maya)",
+    "15821242": "真央・りりか (Mao / Ririka)",
+    "15821243": "凪 (Nagi)",
+    "15821244": "リーファ・ルーナリット (Leefa / Lunalitt)",
+    "15821245": "カリン (Karin)"
+  }
 }
