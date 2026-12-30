@@ -28,8 +28,31 @@
         "date": "2026-12-29",
         "price": 250,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 250,
+        "is_sale": false
+      }
+    ],
+    "【SALE】FULL PACK（PNG＋ PSD)": [
+      {
+        "date": "2026-12-31",
+        "price": 500,
+        "is_sale": false
+      }
+    ],
+    "【SALE】PNG ONLY(Makeup+Body+Eye)": [
+      {
+        "date": "2026-12-31",
+        "price": 350,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15817908": "【SALE】FULL PACK（PNG＋ PSD)",
+    "15839182": "【SALE】PNG ONLY(Makeup+Body+Eye)",
+    "15839183": "Face BlendShape"
+  }
 }

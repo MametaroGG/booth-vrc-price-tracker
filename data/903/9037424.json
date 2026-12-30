@@ -237,10 +237,23 @@
         "date": "2026-12-29",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "DLC 食べて膨らむギミック": [
+      {
+        "date": "2026-12-31",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15095622": "default"
+    "15095622": "default",
+    "15900770": "DLC 食べて膨らむギミック"
   }
 }

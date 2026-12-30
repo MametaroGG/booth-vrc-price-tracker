@@ -7,11 +7,21 @@
         "date": "2026-12-29",
         "price": 2400,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 2400,
+        "is_sale": false
       }
     ],
     "Kipfel": [
       {
         "date": "2026-12-29",
+        "price": 1300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 1300,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-29",
         "price": 1300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1300,
+        "is_sale": false
       }
     ],
     "Azuki": [
       {
         "date": "2026-12-29",
+        "price": 1300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 1300,
         "is_sale": false
       }
@@ -35,11 +55,21 @@
         "date": "2026-12-29",
         "price": 1300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1300,
+        "is_sale": false
       }
     ],
     "Savarum": [
       {
         "date": "2026-12-29",
+        "price": 1300,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 1300,
         "is_sale": false
       }
@@ -49,8 +79,21 @@
         "date": "2026-12-29",
         "price": 1300,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1300,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15809621": "Full set",
+    "15817548": "Kipfel",
+    "15856052": "Powari",
+    "15856053": "Azuki",
+    "15856054": "Ryumii",
+    "15856055": "Savarum",
+    "15856056": "Fyuett"
+  }
 }

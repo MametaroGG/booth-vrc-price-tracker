@@ -282,6 +282,11 @@
         "date": "2026-12-29",
         "price": 500,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 400,
+        "is_sale": true
       }
     ],
     "【free】001 HEART": [
@@ -562,6 +567,11 @@
       },
       {
         "date": "2026-12-29",
+        "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 0,
         "is_sale": false
       }
@@ -846,6 +856,11 @@
         "date": "2026-12-29",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "003 DOUBLEHEART": [
@@ -1128,6 +1143,11 @@
         "date": "2026-12-29",
         "price": 150,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 100,
+        "is_sale": true
       }
     ],
     "004 SPIDER": [
@@ -1410,6 +1430,11 @@
         "date": "2026-12-29",
         "price": 150,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 100,
+        "is_sale": true
       }
     ],
     "005 WOLF": [
@@ -1692,6 +1717,11 @@
         "date": "2026-12-29",
         "price": 150,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 100,
+        "is_sale": true
       }
     ],
     "006 AQUARIUMSATURN": [
@@ -1974,6 +2004,18 @@
         "date": "2026-12-29",
         "price": 150,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 100,
+        "is_sale": true
+      }
+    ],
+    "たばこ代-FULLSETと同じ内容です-": [
+      {
+        "date": "2026-12-31",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
@@ -1982,6 +2024,7 @@
     "15026881": "003 DOUBLEHEART",
     "15026882": "004 SPIDER",
     "15026883": "005 WOLF",
-    "15026884": "006 AQUARIUMSATURN"
+    "15026884": "006 AQUARIUMSATURN",
+    "15901686": "たばこ代-FULLSETと同じ内容です-"
   }
 }

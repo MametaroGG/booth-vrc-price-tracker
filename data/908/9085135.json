@@ -7,11 +7,21 @@
         "date": "2026-12-29",
         "price": 2000,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 2000,
+        "is_sale": false
       }
     ],
     "Grus対応(Aポーズ)": [
       {
         "date": "2026-12-29",
+        "price": 800,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 800,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-29",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "しなの対応": [
       {
         "date": "2026-12-29",
+        "price": 800,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 800,
         "is_sale": false
       }
@@ -35,6 +55,11 @@
         "date": "2026-12-29",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 800,
+        "is_sale": false
       }
     ],
     "Mevica対応": [
@@ -42,8 +67,20 @@
         "date": "2026-12-29",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 800,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15168414": "フルセット(5アバター)",
+    "15388172": "Grus対応(Aポーズ)",
+    "15388173": "Lapwing対応(Aポーズ)",
+    "15388174": "しなの対応",
+    "15388175": "輝-Tell-対応",
+    "15388176": "Mevica対応"
+  }
 }

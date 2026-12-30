@@ -7,11 +7,21 @@
         "date": "2026-12-29",
         "price": 1100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1100,
+        "is_sale": false
       }
     ],
     "kipfel素体": [
       {
         "date": "2026-12-29",
+        "price": 700,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 700,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-29",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "Elusion.Nemesis素体": [
       {
         "date": "2026-12-29",
+        "price": 700,
+        "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
         "price": 700,
         "is_sale": false
       }
@@ -35,6 +55,11 @@
         "date": "2026-12-29",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 700,
+        "is_sale": false
       }
     ],
     "Cornet素体": [
@@ -42,8 +67,20 @@
         "date": "2026-12-29",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 700,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15870273": "フルセット対応",
+    "15870597": "kipfel素体",
+    "15870598": "Hikarun.Ryumii素体",
+    "15870599": "Elusion.Nemesis素体",
+    "15870600": "Melvii素体",
+    "15870601": "Cornet素体"
+  }
 }

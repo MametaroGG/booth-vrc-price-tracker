@@ -154,6 +154,11 @@
         "date": "2026-12-29",
         "price": 100,
         "is_sale": false
+      },
+      {
+        "date": "2026-12-31",
+        "price": 100,
+        "is_sale": false
       }
     ],
     "製品版（セール）": [
@@ -221,6 +226,18 @@
         "date": "2026-12-29",
         "price": 2000,
         "is_sale": true
+      },
+      {
+        "date": "2026-12-31",
+        "price": 2000,
+        "is_sale": false
+      }
+    ],
+    "無料版": [
+      {
+        "date": "2026-12-31",
+        "price": 0,
+        "is_sale": false
       }
     ]
   },
