@@ -1094,6 +1094,8 @@ window.addEventListener("boopa:visibility", bmRender);
 # ==== Rich list pages (new / rising): same construction as sale.html ====
 _RICH_CSS = _LIST_CSS + """
   .capgrid .card{border-radius:0}
+  #pgGrid{grid-template-columns:repeat(2,1fr)}
+  @media (min-width:900px){#pgGrid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
   .moswrap{position:relative}
   .mosvp{overflow:hidden}
   .mostrack{display:flex;transition:transform .45s cubic-bezier(.4,0,.2,1)}
@@ -1142,11 +1144,11 @@ _RICH_BODY = """
 """
 
 _RICH_SCRIPT = r"""
-Object.assign(I18N.ja, {sort_rising: "急上昇順", new_all: "すべての新着", rising_all: "すべての急上昇", new_list: "新着リスト", rising_list: "急上昇リスト", pg_count: "{n} 件（全 {m} 件）"});
-Object.assign(I18N.en, {sort_rising: "Fastest rising", new_all: "All new", rising_all: "All trending", new_list: "New list", rising_list: "Trending list", pg_count: "{n} items (of {m})"});
-Object.assign(I18N.ko, {sort_rising: "급상승순", new_all: "모든 신착", rising_all: "모든 급상승", new_list: "신착 목록", rising_list: "급상승 목록", pg_count: "{n}건 (전체 {m}건)"});
-Object.assign(I18N["zh-Hans"], {sort_rising: "急升优先", new_all: "全部新品", rising_all: "全部急升", new_list: "新品列表", rising_list: "急升列表", pg_count: "{n} 件（共 {m} 件）"});
-Object.assign(I18N["zh-Hant"], {sort_rising: "急升優先", new_all: "全部新品", rising_all: "全部急升", new_list: "新品列表", rising_list: "急升列表", pg_count: "{n} 件（共 {m} 件）"});
+Object.assign(I18N.ja, {sort_rising: "急上昇順", new_all: "すべての新着", rising_all: "すべての急上昇", new_list: "人気の新着", rising_list: "新着で急上昇中", pg_count: "{n} 件（全 {m} 件）"});
+Object.assign(I18N.en, {sort_rising: "Fastest rising", new_all: "All new", rising_all: "All trending", new_list: "Popular new", rising_list: "New & trending", pg_count: "{n} items (of {m})"});
+Object.assign(I18N.ko, {sort_rising: "급상승순", new_all: "모든 신착", rising_all: "모든 급상승", new_list: "인기 신착", rising_list: "신착 급상승 중", pg_count: "{n}건 (전체 {m}건)"});
+Object.assign(I18N["zh-Hans"], {sort_rising: "急升优先", new_all: "全部新品", rising_all: "全部急升", new_list: "热门新品", rising_list: "新品急升中", pg_count: "{n} 件（共 {m} 件）"});
+Object.assign(I18N["zh-Hant"], {sort_rising: "急升優先", new_all: "全部新品", rising_all: "全部急升", new_list: "熱門新品", rising_list: "新品急升中", pg_count: "{n} 件（共 {m} 件）"});
 const PG_KIND = "__KIND__";
 document.title = tr(PG_KIND === "new" ? "bt_new" : "bt_rising") + " | BoopaDB";
 document.getElementById("pgH1").textContent = tr(PG_KIND === "new" ? "bt_new" : "bt_rising");
@@ -1277,8 +1279,21 @@ function renderGrid(){
   document.getElementById("pgGrid").innerHTML = arr.slice(0, gridShown).map(capCard).join("") || '<div class="nempty">' + tr("empty_none") + '</div>';
   document.getElementById("pgMore").style.display = arr.length > gridShown ? "" : "none";
 }
+function pgRowSorted(){
+  const arr = visibleItems(PG_ITEMS);
+  if (PG_KIND === "new") arr.sort((a, b) => (b.likes || 0) - (a.likes || 0));
+  else {
+    const maxD = arr.reduce((m, x) => String(x.first_date || "") > m ? String(x.first_date || "") : m, "");
+    const cut = new Date(maxD + "T00:00:00Z"); cut.setUTCDate(cut.getUTCDate() - 14);
+    const cutS = cut.toISOString().slice(0, 10);
+    const recent = arr.filter(x => String(x.first_date || "") >= cutS);
+    (recent.length >= 60 ? recent : arr).sort((a, b) => (b.per_day || 0) - (a.per_day || 0));
+    return recent.length >= 60 ? recent : arr;
+  }
+  return arr;
+}
 function renderList(){
-  const arr = pgSorted();
+  const arr = pgRowSorted();
   document.getElementById("pgList").innerHTML = arr.slice(0, listShown).map(x => listRow(x, pgNote(x), pgPrice(x))).join("") || '<div class="nempty">' + tr("empty_none") + '</div>';
   document.getElementById("pgListMore").style.display = arr.length > listShown ? "" : "none";
 }
