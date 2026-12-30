@@ -1278,7 +1278,7 @@ function displayChangePercent(from, to){
     <div class="btabs" id="bTabs">
       <button class="btab on" data-bt="new" data-i="bt_new">新着</button>
       <button class="btab" data-bt="rising" data-i="bt_rising">急上昇</button>
-      <button class="btab" data-bt="sale" data-i="bt_special">スペシャル</button>
+      <button class="btab" data-bt="sale" data-i="bt_special">セール</button>
       <button class="btab" data-bt="drop" data-i="bt_drop">値下げ</button>
       <button class="btab" data-bt="free" data-i="free">無料</button>
 
@@ -1415,7 +1415,7 @@ ja: {
   chip_all: "すべて", chip_lowest: "過去最安値", rng_1d: "1日", rng_5d: "5日", rng_1m: "1か月", rng_6m: "6か月", rng_ytd: "年来初", rng_1y: "1年", rng_5y: "5年", rng_max: "最大", chip_half: "50%OFF以上", chip_onsale: "セール中",
   empty_none: "該当する商品がありません", loading: "読み込み中…", more: "もっと見る",
   sale_note: "※ 通常価格は観測期間中の最高価格。セール判定はBoopaの収集データに基づく推定を含みます。",
-  bt_new: "新着", bt_special: "スペシャル", bt_drop: "値下げ", bt_active: "価格変更が活発", bt_rising: "急上昇", rising_note: "{likes} · +{g}/日",
+  bt_new: "新着", bt_special: "セール", bt_drop: "値下げ", bt_active: "価格変更が活発", bt_rising: "急上昇", rising_note: "{likes} · +{g}/日",
   ft_data: "データは Boopa（BOOTH Price Tracker for VRChat）の収集基盤による実データです。価格は観測時点のもので、現在のBOOTH上の価格と異なる場合があります。",
   ft_legal: "BoopaDB は BOOTH および pixiv株式会社とは関係のない非公式プロジェクトです。表示される時刻はすべて日本時間（JST）です。",
   ft_terms: "利用規約", ft_priv: "プライバシー", ft_app: "アプリ", app_promo_t: "BoopaDBをアプリとして使う", app_promo_b: "ホーム画面に追加すると、全画面で開けるようになります",
@@ -1448,7 +1448,7 @@ en: {
   chip_all: "All", chip_lowest: "Lowest ever", rng_1d: "1D", rng_5d: "5D", rng_1m: "1M", rng_6m: "6M", rng_ytd: "YTD", rng_1y: "1Y", rng_5y: "5Y", rng_max: "Max", chip_half: "50% off or more", chip_onsale: "On sale",
   empty_none: "No matching products", loading: "Loading…", more: "See more",
   sale_note: "* Regular price is the highest observed price. Sale status includes estimates based on Boopa's collected data.",
-  bt_new: "New", bt_special: "Specials", bt_drop: "Price drops", bt_active: "Frequent price changes", bt_rising: "Trending", rising_note: "{likes} · +{g}/day",
+  bt_new: "New", bt_special: "Sale", bt_drop: "Price drops", bt_active: "Frequent price changes", bt_rising: "Trending", rising_note: "{likes} · +{g}/day",
   ft_data: "Data is real, collected by Boopa (BOOTH Price Tracker for VRChat). Prices are as observed and may differ from current BOOTH prices.",
   ft_legal: "BoopaDB is an unofficial project, not affiliated with BOOTH or pixiv Inc. All times are Japan Standard Time (JST).",
   ft_terms: "Terms", ft_priv: "Privacy", ft_app: "App", app_promo_t: "Use BoopaDB as an app", app_promo_b: "Add it to your home screen to open it full-screen",
@@ -1481,7 +1481,7 @@ ko: {
   chip_all: "전체", chip_lowest: "역대 최저가", rng_1d: "1일", rng_5d: "5일", rng_1m: "1개월", rng_6m: "6개월", rng_ytd: "연초부터", rng_1y: "1년", rng_5y: "5년", rng_max: "전체", chip_half: "50% 이상 할인", chip_onsale: "할인 중",
   empty_none: "해당하는 상품이 없습니다", loading: "불러오는 중…", more: "더 보기",
   sale_note: "※ 통상 가격은 관측 기간 중 최고가입니다. 할인 판정은 Boopa의 수집 데이터에 기반한 추정을 포함합니다.",
-  bt_new: "신착", bt_special: "스페셜", bt_drop: "가격 인하", bt_active: "가격 변동 활발", bt_rising: "급상승", rising_note: "{likes} · +{g}/일",
+  bt_new: "신착", bt_special: "세일", bt_drop: "가격 인하", bt_active: "가격 변동 활발", bt_rising: "급상승", rising_note: "{likes} · +{g}/일",
   ft_data: "데이터는 Boopa(BOOTH Price Tracker for VRChat)의 수집 인프라로 모은 실제 데이터입니다. 가격은 관측 시점 기준이며 현재 BOOTH 가격과 다를 수 있습니다.",
   ft_legal: "BoopaDB는 BOOTH 및 pixiv 주식회사와 관계없는 비공식 프로젝트입니다. 모든 시간은 일본 시간(JST)입니다.",
   ft_terms: "이용약관", ft_priv: "개인정보", ft_app: "앱", app_promo_t: "BoopaDB를 앱으로 사용하기", app_promo_b: "홈 화면에 추가하면 전체 화면으로 열 수 있습니다",
