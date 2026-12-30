@@ -197,7 +197,7 @@ jobs:
     needs: scrape
     if: ${{ needs.scrape.result == 'success' && needs.scrape.outputs.boopadb_artifact_id != '' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 180
     permissions:
       actions: read
       contents: read
@@ -213,7 +213,7 @@ jobs:
             .github/workflows
       - name: Acquire, generate and validate privately on runner
         id: generate_candidate
-        timeout-minutes: 70
+        timeout-minutes: 170
         env:
           GITHUB_TOKEN: ${{ github.token }}
           BOOPA_SCRAPE_RESULT: ${{ needs.scrape.result }}
