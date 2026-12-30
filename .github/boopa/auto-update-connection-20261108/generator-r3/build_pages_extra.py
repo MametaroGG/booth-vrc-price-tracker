@@ -1090,8 +1090,235 @@ window.addEventListener("boopa:visibility", bmRender);
 """
 
 
+
+# ==== Rich list pages (new / rising): same construction as sale.html ====
+_RICH_CSS = _LIST_CSS + """
+  .capgrid .card{border-radius:0}
+  .moswrap{position:relative}
+  .mosvp{overflow:hidden}
+  .mostrack{display:flex;transition:transform .45s cubic-bezier(.4,0,.2,1)}
+  .mpage{flex:0 0 100%;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;min-width:0}
+  .mosdots{display:none}
+  @media (min-width:900px){
+    .moswrap{margin:0 54px}
+    .mosdots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+    .mosdots span{width:22px;height:4px;border-radius:2px;background:#33333a;cursor:pointer}
+    .mosdots span.on{background:#e8e8ec}
+  }
+  html[data-theme="light"] .mosdots span{background:#cfcfd8}
+  html[data-theme="light"] .mosdots span.on{background:#55555f}
+  @media (max-width:899px){
+    .mosvp{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+    .mosvp::-webkit-scrollbar{display:none}
+    .mostrack{transition:none}
+    .mpage{flex-basis:calc(100% - 22px);grid-template-columns:1fr 1fr}
+    .mpage.clone{display:none}
+  }
+  .scount{font-size:12.5px;color:var(--faint);margin:10px 0 2px}
+  .capnote{font-size:11.5px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+"""
+
+_RICH_BODY = """
+  <div class="moswrap"><button class="sarrow prev" id="mosPrev" data-i-al="al_prev" aria-label="前へ">‹</button><div class="salepanel"><div class="mosvp" id="pgMosVp"><div class="mostrack" id="pgMosaic"></div></div></div><button class="sarrow next" id="mosNext" data-i-al="al_next" aria-label="次へ">›</button></div>
+  <div class="mosdots" id="mosDots"></div>
+  <div class="railbar" id="mosBar"><span></span></div>
+  <div class="catbar">
+    <div class="chips" id="pgChips">
+      <button class="chip on" data-pf="all" data-i="chip_all">すべて</button>
+      <button class="chip" data-pf="free" data-i="free">無料</button>
+      <button class="chip" data-pf="onsale" data-i="chip_onsale">セール中</button>
+      <button class="chip" data-pf="lowest" data-i="chip_lowest">過去最安値</button>
+    </div>
+  </div>
+  <div class="shead"><h2 id="pgAllH"></h2>
+    <div class="stabs" id="pgSort"></div>
+  </div>
+  <div class="scount" id="pgCount"></div>
+  <div class="capgrid" id="pgGrid"></div>
+  <div class="smore"><button id="pgMore" type="button"></button></div>
+  <div class="shead"><h2 id="pgListH"></h2></div>
+  <div id="pgList"></div>
+  <div class="smore"><button id="pgListMore" type="button"></button></div>
+"""
+
+_RICH_SCRIPT = r"""
+Object.assign(I18N.ja, {sort_rising: "急上昇順", new_all: "すべての新着", rising_all: "すべての急上昇", new_list: "新着リスト", rising_list: "急上昇リスト", pg_count: "{n} 件（全 {m} 件）"});
+Object.assign(I18N.en, {sort_rising: "Fastest rising", new_all: "All new", rising_all: "All trending", new_list: "New list", rising_list: "Trending list", pg_count: "{n} items (of {m})"});
+Object.assign(I18N.ko, {sort_rising: "급상승순", new_all: "모든 신착", rising_all: "모든 급상승", new_list: "신착 목록", rising_list: "급상승 목록", pg_count: "{n}건 (전체 {m}건)"});
+Object.assign(I18N["zh-Hans"], {sort_rising: "急升优先", new_all: "全部新品", rising_all: "全部急升", new_list: "新品列表", rising_list: "急升列表", pg_count: "{n} 件（共 {m} 件）"});
+Object.assign(I18N["zh-Hant"], {sort_rising: "急升優先", new_all: "全部新品", rising_all: "全部急升", new_list: "新品列表", rising_list: "急升列表", pg_count: "{n} 件（共 {m} 件）"});
+const PG_KIND = "__KIND__";
+document.title = tr(PG_KIND === "new" ? "bt_new" : "bt_rising") + " | BoopaDB";
+document.getElementById("pgH1").textContent = tr(PG_KIND === "new" ? "bt_new" : "bt_rising");
+document.getElementById("crumbHere").textContent = tr(PG_KIND === "new" ? "bt_new" : "bt_rising");
+document.getElementById("pgAllH").textContent = tr(PG_KIND === "new" ? "new_all" : "rising_all");
+document.getElementById("pgListH").textContent = tr(PG_KIND === "new" ? "new_list" : "rising_list");
+""" + _ROW_COMMON + r"""
+const fmtGain = v => { const n = Number(v) || 0; return n >= 10 ? Math.round(n).toLocaleString() : String(Math.round(n * 10) / 10); };
+const pgPct = x => x.base > x.cur ? Math.round((1 - x.cur / x.base) * 100) : 0;
+const pgNote = x => PG_KIND === "new" ? tr("added_on", {d: x.first_date}) : HEART12 + tr("rising_note", {likes: (x.likes || 0).toLocaleString(), g: fmtGain(x.per_day)});
+function pgPrice(x){
+  const pct = pgPct(x);
+  const badge = x.on_sale && pct > 0 ? `<span class="discst">-${pct}%</span>` : "";
+  const stack = x.base > x.cur ? `<span class="bstack"><span class="was${wCls(x.base)}">${yen(x.base)}</span><span class="price">${x.cur === 0 ? tr("free") : yen(x.cur)}</span></span>` : `<span class="price">${x.cur === 0 ? tr("free") : yen(x.cur)}</span>`;
+  return `<span class="bprice">${badge}${stack}</span>`;
+}
+function mosaicCell(x, i){
+  const lab = x.cur === 0 ? tr("free") : (PG_KIND === "new" ? tr("bt_new") : tr("bt_rising"));
+  return `<a class="card mcell m${i + 1}" href="${itemLink(x.id)}">
+    <span class="mimg">${x.image ? `<img decoding="async" src="${esc(x.image)}" alt="" loading="lazy" onerror="imgPh(this,'phcard')">` : `<span class="phcard" data-fill="${x.id}">${PH_ICON}</span>`}</span>
+    <span class="mlab">${lab}</span>${bmFlag(x.id).replace("bmflag", "bmflag u2")}
+    <span class="scrim"><span class="price">${x.cur === 0 ? tr("free") : yen(x.cur)}</span></span>
+  </a>`;
+}
+function capCard(x){
+  if (hiddenItem(x.id)) return "";
+  return `<div class="card">
+    <a class="capimg" href="${itemLink(x.id)}">${x.image ? `<img decoding="async" src="${esc(x.image)}" alt="" loading="lazy" onerror="imgPh(this,'phcard')">` : `<span class="phcard" data-fill="${x.id}">${PH_ICON}</span>`}${bmFlag(x.id)}</a>
+    <div class="capbody">
+      <div class="capname"><a href="${itemLink(x.id)}">${esc(x.name)}</a></div>
+      <div class="capshop">${esc(x.shop || "")}</div>
+      <div class="capnote">${pgNote(x)}</div>
+      <div class="capbtm">${x.at_lowest && x.base > x.cur ? '<div class="lowtx">' + tr("chip_lowest") + '</div>' : ""}<div class="caprow">${pgPrice(x)}</div></div>
+    </div>
+  </div>`;
+}
+let PG_ITEMS = [];
+const featPick = arr => {
+  const sane = arr.filter(x => x.image && x.cur <= 100000);
+  const rest = arr.filter(x => !sane.includes(x));
+  return [...sane, ...rest].slice(0, 12);
+};
+function bindRailBar(railId, barId){
+  const rail = document.getElementById(railId), bar = document.getElementById(barId);
+  if (!rail || !bar) return () => {};
+  const thumb = bar.querySelector("span");
+  function update(){
+    if (window.innerWidth >= 900) return;
+    const sw = rail.scrollWidth, cw = rail.clientWidth;
+    if (sw <= cw + 1) { bar.style.display = "none"; return; }
+    bar.style.display = "";
+    const bw = bar.clientWidth;
+    const tw = Math.max(28, bw * cw / sw);
+    const maxX = bw - tw;
+    thumb.style.width = tw + "px";
+    thumb.style.transform = `translateX(${maxX * (rail.scrollLeft / (sw - cw))}px)`;
+  }
+  rail.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
+  window.addEventListener("resize", () => setTimeout(update, 160));
+  return update;
+}
+let mosPage = 0, mosPos = 1, mosJumpT = null;
+const mosBarUpdate = bindRailBar("pgMosVp", "mosBar");
+function mosNPages(){ return document.getElementById("pgMosaic").querySelectorAll(".mpage:not(.clone)").length; }
+function mosApply(anim){
+  const track = document.getElementById("pgMosaic");
+  track.style.transition = anim ? "" : "none";
+  track.style.transform = window.innerWidth >= 900 ? `translateX(${-mosPos * 100}%)` : "";
+  if (!anim) requestAnimationFrame(() => { track.style.transition = ""; });
+}
+function mosSync(){
+  const n = mosNPages(); if (!n) return;
+  mosPage = ((mosPos - 1) % n + n) % n;
+  document.querySelectorAll("#mosDots span").forEach((d, i) => d.classList.toggle("on", i === mosPage));
+}
+function mosSnap(){
+  const n = mosNPages();
+  if (mosPos === 0) { mosPos = n; mosApply(false); }
+  else if (mosPos === n + 1) { mosPos = 1; mosApply(false); }
+}
+function mosStep(dir){
+  const n = mosNPages(); if (n <= 1) return;
+  clearTimeout(mosJumpT); mosSnap(); mosPos += dir; mosApply(true); mosSync();
+  mosJumpT = setTimeout(mosSnap, 480);
+}
+function renderMosaic(){
+  const items = featPick(visibleItems(PG_ITEMS));
+  const pages = [];
+  for (let i = 0; i < items.length; i += 4) pages.push(items.slice(i, i + 4));
+  const pageHTML = (pg, pi, clone) => `<div class="mpage${clone ? " clone" : ""}">${pg.map((x, i) => mosaicCell(x, pi * 4 + i)).join("")}</div>`;
+  let html = pages.map((pg, pi) => pageHTML(pg, pi, false)).join("");
+  if (pages.length > 1) html = pageHTML(pages[pages.length - 1], pages.length - 1, true) + html + pageHTML(pages[0], 0, true);
+  document.getElementById("pgMosaic").innerHTML = html;
+  document.getElementById("mosDots").innerHTML = pages.map((_, i) => `<span data-p="${i}"></span>`).join("");
+  const multi = pages.length > 1;
+  document.getElementById("mosPrev").style.display = multi ? "" : "none";
+  document.getElementById("mosNext").style.display = multi ? "" : "none";
+  document.getElementById("mosDots").style.display = multi ? "" : "none";
+  mosPos = 1; mosPage = 0; mosApply(false); mosSync(); mosBarUpdate();
+}
+document.getElementById("mosPrev").addEventListener("click", () => mosStep(-1));
+document.getElementById("mosNext").addEventListener("click", () => mosStep(1));
+document.getElementById("mosDots").addEventListener("click", e => { const d = e.target.closest("[data-p]"); if (d) { clearTimeout(mosJumpT); mosSnap(); mosPos = +d.dataset.p + 1; mosApply(true); mosSync(); } });
+window.addEventListener("resize", () => mosApply(false));
+const PG_SORTS = PG_KIND === "new"
+  ? [["new", "sort_new"], ["pop", "sort_pop"], ["cheap", "sort_cheap"], ["pct", "sort_pct"]]
+  : [["rising", "sort_rising"], ["pop", "sort_pop"], ["new", "sort_new"], ["cheap", "sort_cheap"]];
+let pgSf = "all", pgSort = PG_SORTS[0][0], gridShown = 60, listShown = 60;
+document.getElementById("pgSort").innerHTML = PG_SORTS.map(([k, label], i) => `<button class="${i === 0 ? "on" : ""}" data-s="${k}">${tr(label)}</button>`).join("");
+function pgHit(x){
+  if (pgSf === "free") return x.cur === 0;
+  if (pgSf === "onsale") return !!x.on_sale;
+  if (pgSf === "lowest") return !!x.at_lowest && x.base > x.cur;
+  return true;
+}
+function pgSorted(){
+  const arr = visibleItems(PG_ITEMS).filter(pgHit);
+  if (pgSort === "pop") arr.sort((a, b) => (b.likes || 0) - (a.likes || 0));
+  else if (pgSort === "cheap") arr.sort((a, b) => a.cur - b.cur);
+  else if (pgSort === "pct") arr.sort((a, b) => pgPct(b) - pgPct(a));
+  else if (pgSort === "rising") arr.sort((a, b) => (b.per_day || 0) - (a.per_day || 0));
+  else arr.sort((a, b) => String(b.first_date || "").localeCompare(String(a.first_date || "")) || Number(b.id) - Number(a.id));
+  return arr;
+}
+function renderGrid(){
+  const arr = pgSorted();
+  document.getElementById("pgCount").textContent = tr("pg_count", {n: arr.length, m: PG_ITEMS.length});
+  document.getElementById("pgGrid").innerHTML = arr.slice(0, gridShown).map(capCard).join("") || '<div class="nempty">' + tr("empty_none") + '</div>';
+  document.getElementById("pgMore").style.display = arr.length > gridShown ? "" : "none";
+}
+function renderList(){
+  const arr = pgSorted();
+  document.getElementById("pgList").innerHTML = arr.slice(0, listShown).map(x => listRow(x, pgNote(x), pgPrice(x))).join("") || '<div class="nempty">' + tr("empty_none") + '</div>';
+  document.getElementById("pgListMore").style.display = arr.length > listShown ? "" : "none";
+}
+function renderAll(){ renderMosaic(); renderGrid(); renderList(); }
+document.getElementById("pgMore").textContent = tr("more");
+document.getElementById("pgMore").onclick = () => { gridShown += 60; renderGrid(); };
+document.getElementById("pgListMore").textContent = tr("more");
+document.getElementById("pgListMore").onclick = () => { listShown += 60; renderList(); };
+document.getElementById("pgChips").addEventListener("click", e => {
+  const b = e.target.closest("[data-pf]"); if (!b) return;
+  pgSf = b.dataset.pf;
+  document.querySelectorAll("#pgChips .chip").forEach(c => c.classList.toggle("on", c === b));
+  gridShown = 60; listShown = 60; renderGrid(); renderList();
+});
+document.getElementById("pgSort").addEventListener("click", e => {
+  const b = e.target.closest("[data-s]"); if (!b) return;
+  pgSort = b.dataset.s;
+  document.querySelectorAll("#pgSort button").forEach(c => c.classList.toggle("on", c === b));
+  gridShown = 60; listShown = 60; renderGrid(); renderList();
+});
+document.addEventListener("click", e => {
+  const sh = e.target.closest && e.target.closest("[data-shop]");
+  if (sh && sh.dataset.shop) { e.preventDefault(); e.stopPropagation(); location.href = "index.html?shop=" + encodeURIComponent(sh.dataset.shop); }
+}, true);
+function pgSub(){
+  document.getElementById("subStats").textContent = PG_KIND === "new"
+    ? tr("pg_new_sub", {d: P.stats.max_date})
+    : tr("pg_rising_sub", {n: PG_ITEMS.length});
+}
+PG_ITEMS = (PG_KIND === "new" ? P.newest : P.rising) || [];
+pgSub(); renderAll();
+loadFull().then(f => {
+  const key = PG_KIND === "new" ? "newest" : "rising";
+  if (f && f[key]) { PG_ITEMS = f[key]; gridShown = 60; listShown = 60; pgSub(); renderAll(); }
+});
+window.addEventListener("boopa:visibility", renderAll);
+"""
+
 def build_newpg(out_path, css, payload_json):
-    out_path.write_text(_render("新着", "新着", "新着", _LIST_CSS, _LIST_BODY, _NEWPG_SCRIPT, css, payload_json), encoding="utf-8")
+    out_path.write_text(_render("新着", "新着", "新着", _RICH_CSS, _RICH_BODY, _RICH_SCRIPT.replace("__KIND__", "new"), css, payload_json), encoding="utf-8")
     print(f"wrote {out_path} ({out_path.stat().st_size / 1024:.0f} KB)")
 
 
@@ -1139,7 +1366,7 @@ _RISING_STUB = """<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><ti
 
 
 def build_risingpg(out_path, stub_path, css, payload_json):
-    out_path.write_text(_render("急上昇", "急上昇", "急上昇", _LIST_CSS, _LIST_BODY, _RISINGPG_SCRIPT, css, payload_json), encoding="utf-8")
+    out_path.write_text(_render("急上昇", "急上昇", "急上昇", _RICH_CSS, _RICH_BODY, _RICH_SCRIPT.replace("__KIND__", "rising"), css, payload_json), encoding="utf-8")
     print(f"wrote {out_path} ({out_path.stat().st_size / 1024:.0f} KB)")
     stub_path.write_text(_RISING_STUB, encoding="utf-8")
     print(f"wrote {stub_path} (redirect stub)")
