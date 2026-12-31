@@ -39,6 +39,8 @@ def transform(s):
                 elif func=='shopPriceHTML':pair='t.base, t.cur'
                 elif func=='clusterCB':pair='base, cur'
                 elif func=='clusterDrop':pair='x.from, x.to'
+                elif func=='pgPrice':pair='x.base, x.cur'
+                elif func=='cluster':pair='f.from, f.to'
                 elif 'now.base' in line:pair='now.base, cur'
                 elif 'x.base' in line:pair='x.base, x.cur'
                 else:raise ValueError(f'Unknown percent context {func}: {line[:140]}')

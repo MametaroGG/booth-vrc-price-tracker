@@ -1161,7 +1161,7 @@ const pgPct = x => x.base > x.cur ? Math.round((1 - x.cur / x.base) * 100) : 0;
 const pgNote = x => PG_KIND === "new" ? tr("added_on", {d: x.first_date}) : HEART12 + tr("rising_note", {likes: (x.likes || 0).toLocaleString(), g: fmtGain(x.per_day)});
 function pgPrice(x){
   const pct = pgPct(x);
-  const badge = x.on_sale && pct > 0 ? `<span class="discst">-${pct}%</span>` : "";
+  const badge = x.on_sale && x.base > x.cur && pct > 0 ? `<span class="discst">-${pct}%</span>` : "";
   const stack = x.base > x.cur ? `<span class="bstack"><span class="was${wCls(x.base)}">${yen(x.base)}</span><span class="price">${x.cur === 0 ? tr("free") : yen(x.cur)}</span></span>` : `<span class="price">${x.cur === 0 ? tr("free") : yen(x.cur)}</span>`;
   return `<span class="bprice">${badge}${stack}</span>`;
 }
