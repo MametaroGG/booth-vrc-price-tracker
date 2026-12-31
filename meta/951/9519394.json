@@ -50,8 +50,12 @@
     "name": "3Dキャラクター",
     "parent": "3Dモデル"
   },
-  "likes": 33,
-  "refs": [],
+  "likes": 37,
+  "refs": [
+    "9565939",
+    "9470878",
+    "9470839"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -72,7 +76,11 @@
     {
       "date": "2026-12-30",
       "count": 33
+    },
+    {
+      "date": "2026-12-31",
+      "count": 37
     }
   ],
-  "fetched_at": "2026-12-30"
+  "fetched_at": "2026-12-31"
 }
