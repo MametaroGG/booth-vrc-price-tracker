@@ -184,6 +184,11 @@
         "date": "2026-12-30",
         "price": 2500,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 2500,
+        "is_sale": true
       }
     ],
     "VRM版": [
@@ -309,6 +314,11 @@
       },
       {
         "date": "2026-12-30",
+        "price": 1500,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
         "price": 1500,
         "is_sale": false
       }
@@ -479,8 +489,17 @@
         "date": "2026-12-30",
         "price": 3000,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 3000,
+        "is_sale": true
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "9201925": "FULL SET",
+    "9642882": "VRChat版",
+    "9642883": "VRM版"
+  }
 }
