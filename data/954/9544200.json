@@ -7,10 +7,47 @@
         "date": "2026-12-31",
         "price": 600,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "ショコラ用（Chocolat）全6色": [
+      {
+        "date": "2027-01-01",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "ミルティナ用（Milltina）全6色": [
+      {
+        "date": "2027-01-01",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "しお用（Sio）全6色": [
+      {
+        "date": "2027-01-01",
+        "price": 600,
+        "is_sale": false
+      }
+    ],
+    "4体フルセット（各6色）": [
+      {
+        "date": "2027-01-01",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15850208": "default"
+    "15850208": "default",
+    "15914978": "ショコラ用（Chocolat）全6色",
+    "15914979": "ミルティナ用（Milltina）全6色",
+    "15914980": "しお用（Sio）全6色",
+    "15914981": "4体フルセット（各6色）"
   }
 }

@@ -67,6 +67,11 @@
         "date": "2026-12-31",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 280,
+        "is_sale": false
       }
     ],
     "VRM Edition_VRM汎用": [
@@ -134,8 +139,16 @@
         "date": "2026-12-31",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 280,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15595121": "VRChat Edition_真冬対応",
+    "15596863": "VRM Edition_VRM汎用"
+  }
 }

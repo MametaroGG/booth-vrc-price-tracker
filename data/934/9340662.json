@@ -82,6 +82,11 @@
         "date": "2026-12-31",
         "price": 700,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 550,
+        "is_sale": true
       }
     ],
     "Eyeのみ": [
@@ -163,6 +168,11 @@
       {
         "date": "2026-12-31",
         "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 300,
         "is_sale": false
       }
     ],
@@ -246,6 +256,11 @@
         "date": "2026-12-31",
         "price": 400,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 300,
+        "is_sale": true
       }
     ],
     "Full pack(Makeup＋Eye)＋Donate【内容は同じです】": [
@@ -328,11 +343,17 @@
         "date": "2026-12-31",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 600,
+        "is_sale": true
       }
     ]
   },
   "variation_keys": {
     "15557533": "Full pack(Makeup＋Eye)",
+    "15557672": "Eyeのみ",
     "15557673": "Makeupのみ",
     "15557674": "Full pack(Makeup＋Eye)＋Donate【内容は同じです】"
   }

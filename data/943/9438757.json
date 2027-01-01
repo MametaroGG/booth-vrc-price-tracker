@@ -42,6 +42,11 @@
         "date": "2026-12-31",
         "price": 1800,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 2400,
+        "is_sale": false
       }
     ],
     "説明書PDF": [
@@ -82,6 +87,18 @@
       },
       {
         "date": "2026-12-31",
+        "price": 0,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 0,
+        "is_sale": false
+      }
+    ],
+    "無料版": [
+      {
+        "date": "2027-01-01",
         "price": 0,
         "is_sale": false
       }

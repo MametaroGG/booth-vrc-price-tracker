@@ -17,10 +17,31 @@
         "date": "2026-12-31",
         "price": 950,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-01",
+        "price": 950,
+        "is_sale": false
+      }
+    ],
+    "フルパック / Full Pack": [
+      {
+        "date": "2027-01-01",
+        "price": 1400,
+        "is_sale": false
+      }
+    ],
+    "ラシューシャ / Lasyusha": [
+      {
+        "date": "2027-01-01",
+        "price": 950,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15829366": "default"
+    "15829366": "default",
+    "15905758": "ラシューシャ / Lasyusha",
+    "15905759": "フルパック / Full Pack"
   }
 }

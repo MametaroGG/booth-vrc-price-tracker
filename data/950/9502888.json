@@ -7,11 +7,21 @@
         "date": "2026-12-31",
         "price": 4480,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 4480,
+        "is_sale": false
       }
     ],
     "まめふれんず": [
       {
         "date": "2026-12-31",
+        "price": 2980,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
         "price": 2980,
         "is_sale": false
       }
@@ -21,11 +31,21 @@
         "date": "2026-12-31",
         "price": 2980,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 2980,
+        "is_sale": false
       }
     ],
     "くるるんキッズ": [
       {
         "date": "2026-12-31",
+        "price": 2980,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
         "price": 2980,
         "is_sale": false
       }
@@ -35,8 +55,19 @@
         "date": "2026-12-31",
         "price": 2980,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 2980,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15790084": "まめふれんず",
+    "15833281": "えも研",
+    "15833282": "くるるんキッズ",
+    "15833283": "ネメシス／エルシオン",
+    "15833284": "フルセット"
+  }
 }

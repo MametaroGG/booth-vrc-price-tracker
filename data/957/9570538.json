@@ -7,10 +7,23 @@
         "date": "2026-12-31",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "応援版（中身は同じです）": [
+      {
+        "date": "2027-01-01",
+        "price": 500,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15887113": "default"
+    "15887113": "default",
+    "15910772": "応援版（中身は同じです）"
   }
 }

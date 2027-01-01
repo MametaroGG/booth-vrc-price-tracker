@@ -27,6 +27,11 @@
         "date": "2026-12-31",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1200,
+        "is_sale": true
       }
     ],
     "商用版 Commercial use": [
@@ -54,6 +59,11 @@
         "date": "2026-12-31",
         "price": 4900,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 4900,
+        "is_sale": false
       }
     ],
     "解析用途版 Non-Commercial / Analysis Use": [
@@ -79,6 +89,11 @@
       },
       {
         "date": "2026-12-31",
+        "price": 48000,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
         "price": 48000,
         "is_sale": false
       }

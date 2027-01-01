@@ -37,6 +37,11 @@
         "date": "2026-12-31",
         "price": 3800,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 3500,
+        "is_sale": true
       }
     ],
     "Pochi": [
@@ -74,6 +79,11 @@
         "date": "2026-12-31",
         "price": 2000,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1700,
+        "is_sale": true
       }
     ],
     "Fyuett": [
@@ -111,12 +121,25 @@
         "date": "2026-12-31",
         "price": 2000,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1700,
+        "is_sale": true
+      }
+    ],
+    "HoneyChu": [
+      {
+        "date": "2027-01-01",
+        "price": 1700,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15734639": "Full set",
     "15734903": "Pochi",
-    "15734904": "Fyuett"
+    "15734904": "Fyuett",
+    "15917082": "HoneyChu"
   }
 }
