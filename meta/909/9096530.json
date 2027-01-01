@@ -31,13 +31,13 @@
     "ワールドギミック"
   ],
   "category": {
-    "id": 215,
-    "name": "3Dツール・システム",
+    "id": 211,
+    "name": "3D環境・ワールド",
     "parent": "3Dモデル"
   },
   "likes": 50,
   "refs": [],
-  "adult": false,
+  "adult": true,
   "sold_out": false,
   "end_of_sale": false,
   "published_at": "2026-11-04T19:47:57.000+09:00",
@@ -221,7 +221,11 @@
     {
       "date": "2026-12-30",
       "count": 50
+    },
+    {
+      "date": "2027-01-01",
+      "count": 50
     }
   ],
-  "fetched_at": "2026-12-30"
+  "fetched_at": "2027-01-01"
 }
