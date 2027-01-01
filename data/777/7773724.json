@@ -167,6 +167,11 @@
         "date": "2026-02-28",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-02",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "Alué（+head)": [
@@ -334,6 +339,11 @@
         "date": "2026-02-28",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-02",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "Mao": [
@@ -501,6 +511,11 @@
         "date": "2026-02-28",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-02",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "支援版Donate Ver（ALL）": [
@@ -668,7 +683,15 @@
         "date": "2026-02-28",
         "price": 400,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-02",
+        "price": 400,
+        "is_sale": false
       }
     ]
+  },
+  "variation_keys": {
+    "13023519": "支援版Donate Ver（ALL）"
   }
 }
