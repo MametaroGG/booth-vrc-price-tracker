@@ -232,6 +232,11 @@
         "date": "2026-05-03",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-01",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "Alué（+head)": [
@@ -464,6 +469,11 @@
         "date": "2026-05-03",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-01",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "Mao-真央": [
@@ -696,6 +706,11 @@
         "date": "2026-05-03",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-01",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "雫峰 -Shizune": [
@@ -928,6 +943,11 @@
         "date": "2026-05-03",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-01",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "支援版Donate Ver（ALL）": [
@@ -1160,7 +1180,15 @@
         "date": "2026-05-03",
         "price": 400,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-01",
+        "price": 400,
+        "is_sale": false
       }
     ]
+  },
+  "variation_keys": {
+    "13460765": "支援版Donate Ver（ALL）"
   }
 }

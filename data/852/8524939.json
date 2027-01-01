@@ -577,6 +577,11 @@
         "date": "2026-12-31",
         "price": 100,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 100,
+        "is_sale": false
       }
     ],
     "| コーヒー代 - [支援版 / 同じ内容です]": [
@@ -1153,6 +1158,18 @@
       {
         "date": "2026-12-31",
         "price": 200,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "| New Year 無料枠": [
+      {
+        "date": "2027-01-01",
+        "price": 0,
         "is_sale": false
       }
     ]

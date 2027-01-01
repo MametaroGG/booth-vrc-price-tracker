@@ -777,6 +777,11 @@
         "date": "2026-12-31",
         "price": 2500,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 2500,
+        "is_sale": false
       }
     ],
     "Pochi": [
@@ -1552,6 +1557,11 @@
       },
       {
         "date": "2026-12-31",
+        "price": 1500,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
         "price": 1500,
         "is_sale": false
       }
@@ -3068,6 +3078,11 @@
         "date": "2026-12-31",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1500,
+        "is_sale": false
       }
     ],
     "SiuSiu": [
@@ -3615,6 +3630,18 @@
         "date": "2026-12-31",
         "price": 1500,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1500,
+        "is_sale": false
+      }
+    ],
+    "HoneyChu": [
+      {
+        "date": "2027-01-01",
+        "price": 1300,
+        "is_sale": false
       }
     ]
   },
@@ -3623,6 +3650,7 @@
     "13676092": "Pochi",
     "13676093": "Fuwaripopondette",
     "13753902": "Fyuett",
-    "14301065": "SiuSiu"
+    "14301065": "SiuSiu",
+    "15931826": "HoneyChu"
   }
 }
