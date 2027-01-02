@@ -222,6 +222,11 @@
         "date": "2027-01-01",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-02",
+        "price": 0,
+        "is_sale": false
       }
     ],
     "True Fovea": [
@@ -442,6 +447,11 @@
       },
       {
         "date": "2027-01-01",
+        "price": 2500,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-02",
         "price": 2500,
         "is_sale": false
       }
@@ -666,11 +676,24 @@
         "date": "2027-01-01",
         "price": 2000,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1500,
+        "is_sale": true
+      }
+    ],
+    "True Fovea（応援 or 学割へのカンパ） / Support Development or Help Fund Student Discount": [
+      {
+        "date": "2027-01-02",
+        "price": 3000,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15150652": "True Fovea",
-    "15150653": "True Fovea 学割 - Student discount（自己申告制です）"
+    "15150653": "True Fovea 学割 - Student discount（自己申告制です）",
+    "15926091": "True Fovea（応援 or 学割へのカンパ） / Support Development or Help Fund Student Discount"
   }
 }
