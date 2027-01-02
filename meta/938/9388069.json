@@ -6,10 +6,10 @@
     "subdomain": "yutopialab",
     "url": "https://yutopialab.booth.pm/"
   },
-  "image": "https://booth.pximg.net/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/87c70a81-2381-449a-8a2f-3f376631302a_base_resized.jpg",
-  "image_resized": "https://booth.pximg.net/c/620x620/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/87c70a81-2381-449a-8a2f-3f376631302a_base_resized.jpg",
+  "image": "https://booth.pximg.net/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/71e29b6f-7f2c-450c-8b83-f241303d1af0_base_resized.jpg",
+  "image_resized": "https://booth.pximg.net/c/620x620/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/71e29b6f-7f2c-450c-8b83-f241303d1af0_base_resized.jpg",
   "images": [
-    "https://booth.pximg.net/c/620x620/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/87c70a81-2381-449a-8a2f-3f376631302a_base_resized.jpg",
+    "https://booth.pximg.net/c/620x620/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/71e29b6f-7f2c-450c-8b83-f241303d1af0_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/4e26c72f-39eb-41a0-b74d-34f38b886307_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/8bd8b216-a786-406e-b54a-bd0fd0b87014_base_resized.jpg",
     "https://booth.pximg.net/c/620x620/441a0b61-e2ee-4a49-b2c6-166f75c2eba4/i/9388069/0d19befa-9b0c-453f-a09f-834febcfa941_base_resized.jpg",
@@ -54,12 +54,17 @@
     "マスク作成"
   ],
   "category": {
-    "id": 201,
-    "name": "ソフトウェア",
-    "parent": "ソフトウェア・ハードウェア"
+    "id": 215,
+    "name": "3Dツール・システム",
+    "parent": "3Dモデル"
   },
   "likes": 1,
-  "refs": [],
+  "refs": [
+    "9045997",
+    "9580199",
+    "9598332",
+    "9037125"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -72,7 +77,11 @@
     {
       "date": "2027-01-01",
       "count": 1
+    },
+    {
+      "date": "2027-01-02",
+      "count": 1
     }
   ],
-  "fetched_at": "2027-01-01"
+  "fetched_at": "2027-01-02"
 }

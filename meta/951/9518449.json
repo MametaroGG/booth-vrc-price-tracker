@@ -17,7 +17,9 @@
     "Unity",
     "ローグライク",
     "VRChat",
-    "UdonSharp"
+    "UdonSharp",
+    "ワールドギミック",
+    "UdonChips"
   ],
   "category": {
     "id": 215,
@@ -25,7 +27,9 @@
     "parent": "3Dモデル"
   },
   "likes": 1,
-  "refs": [],
+  "refs": [
+    "3060394"
+  ],
   "adult": false,
   "sold_out": false,
   "end_of_sale": false,
@@ -54,7 +58,11 @@
     {
       "date": "2027-01-01",
       "count": 1
+    },
+    {
+      "date": "2027-01-02",
+      "count": 1
     }
   ],
-  "fetched_at": "2027-01-01"
+  "fetched_at": "2027-01-02"
 }
