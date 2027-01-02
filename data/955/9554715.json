@@ -17,6 +17,11 @@
         "date": "2027-01-01",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "応援版（内容は通常版と同じ）": [
@@ -29,11 +34,40 @@
         "date": "2027-01-01",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "Android(Quest)追加版（要PC版）": [
+      {
+        "date": "2027-01-03",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "PC＋Android(Quest)セット": [
+      {
+        "date": "2027-01-03",
+        "price": 550,
+        "is_sale": false
+      }
+    ],
+    "色違い3種パック（茶トラ・黒猫・白猫／PC&Quest対応・要PC版）": [
+      {
+        "date": "2027-01-03",
+        "price": 300,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15865240": "default",
-    "15876592": "応援版（内容は通常版と同じ）"
+    "15876592": "応援版（内容は通常版と同じ）",
+    "15943221": "Android(Quest)追加版（要PC版）",
+    "15943222": "PC＋Android(Quest)セット",
+    "15944229": "色違い3種パック（茶トラ・黒猫・白猫／PC&Quest対応・要PC版）"
   }
 }

@@ -12,6 +12,11 @@
         "date": "2027-01-01",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 300,
+        "is_sale": false
       }
     ],
     "応援版（内容は通常版と同じ）": [
@@ -24,11 +29,32 @@
         "date": "2027-01-01",
         "price": 800,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 800,
+        "is_sale": false
+      }
+    ],
+    "Android(Quest)追加版（要PC版）": [
+      {
+        "date": "2027-01-03",
+        "price": 300,
+        "is_sale": false
+      }
+    ],
+    "PC＋Android(Quest)セット": [
+      {
+        "date": "2027-01-03",
+        "price": 550,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15885689": "通常版",
-    "15885858": "応援版（内容は通常版と同じ）"
+    "15885858": "応援版（内容は通常版と同じ）",
+    "15943306": "Android(Quest)追加版（要PC版）",
+    "15943307": "PC＋Android(Quest)セット"
   }
 }

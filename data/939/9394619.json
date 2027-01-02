@@ -32,10 +32,55 @@
         "date": "2027-01-01",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 700,
+        "is_sale": true
+      }
+    ],
+    "キプフェル用 OdiEtAmo": [
+      {
+        "date": "2027-01-03",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "Lapwing用 OdiEtAmo": [
+      {
+        "date": "2027-01-03",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "SiuSiu用 OdiEtAmo": [
+      {
+        "date": "2027-01-03",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "ミルティナ用 OdiEtAmo": [
+      {
+        "date": "2027-01-03",
+        "price": 700,
+        "is_sale": false
+      }
+    ],
+    "フルセット": [
+      {
+        "date": "2027-01-03",
+        "price": 1200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
-    "15636145": "default"
+    "15636145": "default",
+    "15937782": "キプフェル用 OdiEtAmo",
+    "15937783": "Lapwing用 OdiEtAmo",
+    "15937784": "SiuSiu用 OdiEtAmo",
+    "15937785": "ミルティナ用 OdiEtAmo",
+    "15937786": "フルセット"
   }
 }

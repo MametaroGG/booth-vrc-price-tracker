@@ -22,6 +22,11 @@
         "date": "2027-01-01",
         "price": 1000,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "ソルト / Salt": [
@@ -44,6 +49,11 @@
         "date": "2027-01-01",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": true
       }
     ],
     "エク / Eku": [
@@ -66,6 +76,11 @@
         "date": "2027-01-01",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": true
       }
     ],
     "キプフェル / Kipfel": [
@@ -88,6 +103,11 @@
         "date": "2027-01-01",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": true
       }
     ],
     "コードたん / Codetan": [
@@ -110,6 +130,11 @@
         "date": "2027-01-01",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": true
       }
     ],
     "しらつめ / Shiratsume": [
@@ -132,6 +157,32 @@
         "date": "2027-01-01",
         "price": 300,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": true
+      }
+    ],
+    "輝夜 / kaguya": [
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "マヌカ / Manuka": [
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": false
+      }
+    ],
+    "プラチナ / Platinum": [
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": false
       }
     ]
   },
@@ -141,6 +192,9 @@
     "15787976": "エク / Eku",
     "15809852": "キプフェル / Kipfel",
     "15809853": "コードたん / Codetan",
-    "15836560": "しらつめ / Shiratsume"
+    "15836560": "しらつめ / Shiratsume",
+    "15955154": "輝夜 / kaguya",
+    "15955155": "マヌカ / Manuka",
+    "15955156": "プラチナ / Platinum"
   }
 }

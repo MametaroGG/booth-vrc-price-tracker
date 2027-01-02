@@ -12,6 +12,11 @@
         "date": "2027-01-01",
         "price": 350,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 500,
+        "is_sale": false
       }
     ],
     "【SALE】✧︎makeup only": [
@@ -23,6 +28,11 @@
       {
         "date": "2027-01-01",
         "price": 200,
+        "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 350,
         "is_sale": false
       }
     ],
@@ -43,6 +53,11 @@
         "date": "2027-01-01",
         "price": 100,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 150,
+        "is_sale": false
       }
     ],
     "✧︎eye texture only": [
@@ -50,12 +65,18 @@
         "date": "2027-01-01",
         "price": 0,
         "is_sale": false
+      },
+      {
+        "date": "2027-01-03",
+        "price": 200,
+        "is_sale": false
       }
     ]
   },
   "variation_keys": {
     "15740452": "【SALE】✧︎fullpack",
     "15740654": "【SALE】✧︎makeup only",
+    "15740655": "✧︎eye texture only",
     "15872840": "【SALE】✧︎Blendshape only"
   }
 }

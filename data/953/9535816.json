@@ -17,8 +17,15 @@
         "date": "2027-01-01",
         "price": 0,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-03",
+        "price": 100,
+        "is_sale": false
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "15838041": "default"
+  }
 }

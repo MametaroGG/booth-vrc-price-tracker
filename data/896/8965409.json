@@ -17,6 +17,11 @@
         "date": "2027-01-01",
         "price": 500,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-03",
+        "price": 500,
+        "is_sale": true
       }
     ],
     "モデルのみ版": [
@@ -34,8 +39,16 @@
         "date": "2027-01-01",
         "price": 400,
         "is_sale": true
+      },
+      {
+        "date": "2027-01-03",
+        "price": 400,
+        "is_sale": true
       }
     ]
   },
-  "variation_keys": {}
+  "variation_keys": {
+    "14980441": "完全版",
+    "15776294": "モデルのみ版"
+  }
 }
